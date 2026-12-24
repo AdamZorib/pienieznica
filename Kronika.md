@@ -302,6 +302,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 833 | 114 domów. 642 katolików, 183 ewangelików, 7 Żydów. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 850 | 123 domy. 659 katolików, 186 ewangelików, 5 Żydów. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 762 | 577 katolików, 185 ewangelików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) |
+| 1933 | 684 | Spis powszechny. Cała gmina. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 620 | 157 gospodarstw domowych. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) |
 | 1947 | 140 rodzin | 59 polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) |
 | 2010 | 395 | Wieś bez Kniei. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) |
@@ -347,7 +348,7 @@ W niemieckich wykazach szukaj zestawu *Penkuhl, Kreis Schlochau*. Nazwa jest rz
 
 W 1910 roku katolicy należeli do parafii w Brzeziu, po niemiecku Eickfier. Tam był też urząd stanu cywilnego. Ewangelicy należeli do Białego Boru, po niemiecku Baldenburg. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Starszych katolików, sprzed 1864 roku, szukaj w parafii Koczała, po niemiecku Flötenstein. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [67](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -651,7 +652,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 69 „Penkuhl”: 748 osób, 95 domów, 563 urodzone na miejscu; w 1867 roku 733 osoby. — Odczyt ze skanu · XII 2026
 
-67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+67. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Penkuhl: 1925: 770, 1933: 684, 1939: 620. — Sprawdzono ze źródłem · XII 2026
+
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
