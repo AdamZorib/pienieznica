@@ -32,7 +32,7 @@ Wieś leży po obu stronach rzeki. Bagno zaznaczono na zachodzie. [11](http://ma
 
 ### Dwa wieprze co roku
 
-Mleć jeżdżono do młyna Hammer. W 1635 roku młynarz Nicolauß Hinze umówił się z zamkiem. Od ludzi z Pieniężnicy, Brzezia i wsi Lancken brał za mielenie o połowę mniej niż od innych. Za to każdy z nich dawał zboże zamkowi. Młynarz płacił jeszcze 30 złotych i musiał utuczyć dwa wieprze. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Mleć jeżdżono do młyna Hammer. W 1635 roku młynarz Nicolauß Hinze umówił się z zamkiem. Od ludzi z Pieniężnicy, [Brzezia](https://adamzorib.github.io/brzezie/) i wsi Lancken brał za mielenie o połowę mniej niż od innych. Za to każdy z nich dawał zboże zamkowi. Młynarz płacił jeszcze 30 złotych i musiał utuczyć dwa wieprze. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Pusty kościół
 
@@ -360,7 +360,7 @@ Sąsiednia wieś za lasem. [34](http://maps.mapywig.org/m/German_maps/series/025
 
 Wieś po drugiej stronie torów. [34](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Ma [własną kronikę](https://adamzorib.github.io/drzonowo/).
 
-**Kroniki okolicy** [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Pieniężnicy z mapy
 
@@ -465,7 +465,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Penkuhl-Eickfier Meliorations-Verband, statut z 12 VII 1858. — Tekst rozpoznany maszynowo · XII 2026
 
 17. [Danziger Dampfboot, r. 31, nr 208, 6 IX 1861](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67608840) · DE  
-   Dzierżawca wieczysty Fr. Machalski z Wilhelmshof zabity i obrabowany w drodze z jarmarku w Hammerstein. — Tekst rozpoznany maszynowo · XII 2026
+   Obraz n2: dzierżawca wieczysty Fr. Machalski z Wilhelmshof zabity i obrabowany w drodze z jarmarku w Hammerstein. — Odczyt ze skanu · XII 2026
 
 18. [Jahresbericht, gimnazjum w Chojnicach, 1862/1863](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49) · DE  
    Maturzysta z Penkuhl, 22 lata, katolik; idzie na teologię do Wrocławia. — Tekst rozpoznany maszynowo · XII 2026
