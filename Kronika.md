@@ -78,7 +78,7 @@ Ogłoszenie sołtysa Vierkego w urzędowej gazecie z Koszalina. [15](https://w
 
 ### Siedmiuset ludzi
 
-W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte z nich było katolikami. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49)
+W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49)
 
 ## 1871–1918 · Wieś, o której czytano w Bawarii
 
@@ -306,7 +306,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1939 | 620 | 157 gospodarstw domowych. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) |
 | 1947 | 140 rodzin | 59 polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) |
 | 2002 | 384 | Spis powszechny. [69](https://www.polskawliczbach.pl/wies_Pienieznica) |
-| 2010 | 395 | Wieś bez Kniei. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) |
+| 2010 | 395 | Bez osady Knieja. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) |
 | 2021 | 306 | Spis powszechny. [69](https://www.polskawliczbach.pl/wies_Pienieznica) |
 | 2025 | 306 | Wieś. [1](https://pl.wikipedia.org/wiki/Pieni%C4%99%C5%BCnica) |
 
