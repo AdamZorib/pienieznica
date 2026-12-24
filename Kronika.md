@@ -400,7 +400,7 @@ Sąsiednia wieś za lasem. [39](http://maps.mapywig.org/m/German_maps/series/025
 
 Wieś po drugiej stronie torów. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Ma [własną kronikę](https://adamzorib.github.io/drzonowo/).
 
-**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Starzno](https://adamzorib.github.io/starzno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Pieniężnicy z mapy
 
