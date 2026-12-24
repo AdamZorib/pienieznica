@@ -78,7 +78,7 @@ Ogłoszenie sołtysa Vierkego w urzędowej gazecie z Koszalina. [15](https://w
 
 ### Siedmiuset ludzi
 
-W 1868 roku wieś miała 87 domów i 715 mieszkańców. Trzy czwarte z nich było katolikami. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) Pięć lat wcześniej jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49)
+W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte z nich było katolikami. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49)
 
 ## 1871–1918 · Wieś, o której czytano w Bawarii
 
@@ -293,7 +293,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1818 | 277 | 49 dymów. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) |
-| 1868 | 715 | 87 domów. 545 katolików, 163 ewangelików. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
+| przed 1867 | 715 | 87 domów. 545 katolików, 163 ewangelików. Druk z 1868 roku. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
+| 1867 | 733 | Spis powszechny. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 748 | 95 domów. 559 katolików, 189 ewangelików. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 889 | 106 domów. 521 katolików, 260 ewangelików, 108 „innych chrześcijan”. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1890 | 871 | 637 katolików, 223 ewangelików, 11 Żydów. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) |
 | 1895 | 891 | 101 domów. 658 katolików, 219 ewangelików, 14 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
@@ -345,7 +347,7 @@ W niemieckich wykazach szukaj zestawu *Penkuhl, Kreis Schlochau*. Nazwa jest rz
 
 W 1910 roku katolicy należeli do parafii w Brzeziu, po niemiecku Eickfier. Tam był też urząd stanu cywilnego. Ewangelicy należeli do Białego Boru, po niemiecku Baldenburg. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Starszych katolików, sprzed 1864 roku, szukaj w parafii Koczała, po niemiecku Flötenstein. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [67](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -443,7 +445,7 @@ Pieniężnica, bis 1945 Penkuhl, wurde 1590 gegründet. Hauptmann Stanislaus Lat
 
 1895 berichteten Zeitungen bis nach Bayern über einen Sohn, der aus Aberglauben das Grab seines Vaters öffnete. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_199_257491) [28](https://www.digitale-sammlungen.de/de/view/bsb11482750?page=210) Am 27. Februar 1945 besetzte die Rote Armee das Dorf. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-Einwohner: 277 im Jahr 1818, 715 im Jahr 1868, 891 im Jahr 1895, 850 im Jahr 1910, 620 im Jahr 1939. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+Einwohner: 277 im Jahr 1818, 748 im Jahr 1871, 891 im Jahr 1895, 850 im Jahr 1910, 620 im Jahr 1939. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
 Zur Familienforschung: 1910 katholisches Kirchspiel und Standesamt Eickfier, evangelisches Kirchspiel Baldenburg. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Vor 1864 katholisch zu Flötenstein. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
@@ -646,7 +648,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 65. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
    S. 224–227. Relacja dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej: punkt obserwacyjny i sztab dywizji w Pieniężnicy. — Sprawdzono ze źródłem · XII 2026
 
-66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+66. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486–487, nr 69 „Penkuhl”: 748 osób, 95 domów, 563 urodzone na miejscu; w 1867 roku 733 osoby. — Odczyt ze skanu · XII 2026
+
+67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
