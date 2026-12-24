@@ -148,7 +148,7 @@ Domy stały w dwóch rzędach, po obu stronach rzeki. [39](http://maps.mapywig.
 
 ### Luty 1945 roku
 
-27 lutego 1945 roku wieś zajęła radziecka 19. Armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Jej natarcie na chwilę ugrzęzło. Od strony Przechlewa zebrały się niemieckie czołgi. Generał Chariton Chudałow przyjechał do Pieniężnicy z jednym oficerem i stąd przez radio zawracał swoje pułki na wschód. Był zły, że sztab został w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). W końcu dojechał i sztab. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Dwaj mężczyźni z Pieniężnicy, urodzeni w 1901 i 1903 roku, zaginęli w Volkssturmie. Do tych oddziałów wcielano pod koniec wojny starszych mężczyzn i chłopców. [40](https://archive.org/details/vc-vermiss)
+27 lutego 1945 roku wieś zajęła radziecka 19. Armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Wtedy przyszedł nowy rozkaz: skręcić na Miastko. Od strony Przechlewa zbierały się niemieckie czołgi i mogły uderzyć z boku. Generał Chariton Chudałow przyjechał do Pieniężnicy z jednym oficerem i stąd przez radio obracał swoje pułki na wschód. Był zły, że sztab został w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). W końcu dojechał i sztab. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Dwaj mężczyźni z Pieniężnicy, urodzeni w 1901 i 1903 roku, zaginęli w Volkssturmie. Do tych oddziałów wcielano pod koniec wojny starszych mężczyzn i chłopców. [40](https://archive.org/details/vc-vermiss)
 
 ## 1945–1989 · Myśliwce i tysiąc świń
 
