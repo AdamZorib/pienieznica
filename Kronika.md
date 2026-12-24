@@ -32,7 +32,7 @@ Wieś leży po obu stronach rzeki. Bagno zaznaczono na zachodzie. [12](http://ma
 
 ### Dwa wieprze co roku
 
-Mleć jeżdżono do młyna Hammer. W 1635 roku młynarz Nicolauß Hinze umówił się z zamkiem. Od ludzi z Pieniężnicy, Brzezia i Łękini, po niemiecku Lanken, brał za mielenie o połowę mniej niż od innych. Za to każdy z nich dawał zboże zamkowi. Młynarz płacił jeszcze 30 złotych i musiał utuczyć dwa wieprze. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Mleć jeżdżono do młyna Hammer. W 1635 roku młynarz Nicolauß Hinze umówił się z zamkiem. Od ludzi z Pieniężnicy, Brzezia i [Łękini](https://adamzorib.github.io/lekinia/), po niemiecku Lanken, brał za mielenie o połowę mniej niż od innych. Za to każdy z nich dawał zboże zamkowi. Młynarz płacił jeszcze 30 złotych i musiał utuczyć dwa wieprze. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Pusty kościół
 
@@ -58,7 +58,7 @@ Umowę powtórzono w 1696 roku. Pisarz zapomniał wpisać, ile płaci się od 
 
 ### Kościół świętego Marcina
 
-Dzisiejszy kościół zbudowano w 1814 roku, a poświęcono trzy lata później. Ma drewniany szkielet, białe ściany i starsze od siebie wyposażenie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Niektóre opisy mówią, że zbudowali go ewangelicy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Starsze źródła temu przeczą. W 1789 roku stał tu katolicki kościół, filia parafii w Koczale. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) Ewangelicy mieli swoją parafię w Białym Borze. [21](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=606)
+Dzisiejszy kościół zbudowano w 1814 roku, a poświęcono trzy lata później. Ma drewniany szkielet, białe ściany i starsze od siebie wyposażenie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Niektóre opisy mówią, że zbudowali go ewangelicy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Starsze źródła temu przeczą. W 1789 roku stał tu katolicki kościół, filia parafii w [Koczale](https://adamzorib.github.io/koczala/). [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) Ewangelicy mieli swoją parafię w Białym Borze. [21](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=606)
 
 ### Przykład z podręcznika
 
@@ -104,7 +104,7 @@ Ta sama historia w złośliwej gazecie z Monachium. [29](https://www.digitale-
 
 ### Nauczyciel i organista
 
-Klatecki uczył dzieci 34 lata, a w kościele grał na organach. W 1895 roku był już na emeryturze i uznał, że policzono mu ją za nisko. Napisał aż do sejmu w Berlinie. Posłowie prośbę odrzucili. Nikt nie poprosił o głos. [25](https://www.digitale-sammlungen.de/de/view/bsb11502435?page=604)
+Klatecki uczył dzieci 34 lata, a w kościele grał na organach. W 1887 roku miał 54 lata. Razem z młodszym Karlem Klaggem uczył 203 dzieci, katolickich i ewangelickich. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W 1895 roku był już na emeryturze i uznał, że policzono mu ją za nisko. Napisał aż do sejmu w Berlinie. Posłowie prośbę odrzucili. Nikt nie poprosił o głos. [25](https://www.digitale-sammlungen.de/de/view/bsb11502435?page=604)
 
 ### Ozdoba pokoju
 
@@ -302,12 +302,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 833 | 114 domów. 642 katolików, 183 ewangelików, 7 Żydów. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 850 | 123 domy. 659 katolików, 186 ewangelików, 5 Żydów. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 762 | 577 katolików, 185 ewangelików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) |
-| 1933 | 684 | Spis powszechny. Cała gmina. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 684 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 620 | 157 gospodarstw domowych. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) |
 | 1947 | 140 rodzin | 59 polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) |
-| 2002 | 384 | Spis powszechny. [68](https://www.polskawliczbach.pl/wies_Pienieznica) |
+| 2002 | 384 | Spis powszechny. [69](https://www.polskawliczbach.pl/wies_Pienieznica) |
 | 2010 | 395 | Wieś bez Kniei. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) |
-| 2021 | 306 | Spis powszechny. [68](https://www.polskawliczbach.pl/wies_Pienieznica) |
+| 2021 | 306 | Spis powszechny. [69](https://www.polskawliczbach.pl/wies_Pienieznica) |
 | 2025 | 306 | Wieś. [1](https://pl.wikipedia.org/wiki/Pieni%C4%99%C5%BCnica) |
 
 ### Imiona i nazwiska
@@ -350,7 +350,7 @@ W niemieckich wykazach szukaj zestawu *Penkuhl, Kreis Schlochau*. Nazwa jest rz
 
 W 1910 roku katolicy należeli do parafii w Brzeziu, po niemiecku Eickfier. Tam był też urząd stanu cywilnego. Ewangelicy należeli do Białego Boru, po niemiecku Baldenburg. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Starszych katolików, sprzed 1864 roku, szukaj w parafii Koczała, po niemiecku Flötenstein. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -400,7 +400,7 @@ Sąsiednia wieś za lasem. [39](http://maps.mapywig.org/m/German_maps/series/025
 
 Wieś po drugiej stronie torów. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Ma [własną kronikę](https://adamzorib.github.io/drzonowo/).
 
-**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Starzno](https://adamzorib.github.io/starzno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Pieniężnicy z mapy
 
@@ -654,13 +654,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 69 „Penkuhl”: 748 osób, 95 domów, 563 urodzone na miejscu; w 1867 roku 733 osoby. — Odczyt ze skanu · XII 2026
 
-67. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+67. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+   S. 125, nr 35: szkoła wspólna dla wyznań, 3 klasy, 2 nauczycieli, 203 uczniów; Thomas Klatetzki, ur. 17 XII 1832, i Karl Klagge. — Odczyt ze skanu · XII 2026
+
+68. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Penkuhl: 1925: 770, 1933: 684, 1939: 620. — Sprawdzono ze źródłem · XII 2026
 
-68. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Pienieznica) · PL  
+69. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Pienieznica) · PL  
    Mieszkańcy w spisach powszechnych: 384 w 2002 roku i 306 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
