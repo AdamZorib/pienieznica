@@ -148,7 +148,7 @@ Domy stały w dwóch rzędach, po obu stronach rzeki. [39](http://maps.mapywig.
 
 ### Luty 1945 roku
 
-27 lutego 1945 roku wieś zajęła radziecka 19. Armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Dwaj mężczyźni z Pieniężnicy, urodzeni w 1901 i 1903 roku, zaginęli w Volkssturmie. Do tych oddziałów wcielano pod koniec wojny starszych mężczyzn i chłopców. [40](https://archive.org/details/vc-vermiss)
+27 lutego 1945 roku wieś zajęła radziecka 19. Armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Jej natarcie na chwilę ugrzęzło. Od strony Przechlewa zebrały się niemieckie czołgi. Generał Chariton Chudałow przyjechał do Pieniężnicy z jednym oficerem i stąd przez radio zawracał swoje pułki na wschód. Był zły, że sztab został w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). W końcu dojechał i sztab. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Dwaj mężczyźni z Pieniężnicy, urodzeni w 1901 i 1903 roku, zaginęli w Volkssturmie. Do tych oddziałów wcielano pod koniec wojny starszych mężczyzn i chłopców. [40](https://archive.org/details/vc-vermiss)
 
 ## 1945–1989 · Myśliwce i tysiąc świń
 
@@ -345,7 +345,7 @@ W niemieckich wykazach szukaj zestawu *Penkuhl, Kreis Schlochau*. Nazwa jest rz
 
 W 1910 roku katolicy należeli do parafii w Brzeziu, po niemiecku Eickfier. Tam był też urząd stanu cywilnego. Ewangelicy należeli do Białego Boru, po niemiecku Baldenburg. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Starszych katolików, sprzed 1864 roku, szukaj w parafii Koczała, po niemiecku Flötenstein. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -643,7 +643,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [Głos Pomorza, I 2020, obwieszczenie sądu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594) · PL  
    Końcowy podział masy upadłości Pomeranian Mushrooms sp. z o.o. w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+65. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
+   S. 224–227. Relacja dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej: punkt obserwacyjny i sztab dywizji w Pieniężnicy. — Sprawdzono ze źródłem · XII 2026
+
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
