@@ -64,6 +64,8 @@ Dzisiejszy kościół zbudowano w 1814 roku, a poświęcono trzy lata późni
 
 W 1833 roku ukazał się podręcznik dla rzeczoznawców od ziemi. Pieniężnica i Brzezie trafiły do niego jako przykład „najnędzniejszej gleby”. Całą słomę zjadało tu bydło. Pod nogi ścielono mu torf i mech. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243) Ludzie dorabiali więc w lesie. Chłop Joseph Arndt miał pozwolenie na handel smołą, deskami i gontem. W 1828 roku zgubił je na szosie między Koszalinem a Białym Borem. Kosztowało cztery talary. Urząd wystawił mu nowe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=698)
 
+To samo spotkało Johanna Arendta z Pieniężnicy. Handlował bydłem, chodząc od wsi do wsi. We wrześniu 1851 roku zgubił pozwolenie, które wydano mu 12 września. [74](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=308) W 1863 roku handlarz bydłem Johann Arndt z Pieniężnicy, najpewniej ten sam człowiek, już nie żył. Sąd szukał przez gazetę jego „nieznanych spadkobierców”. [75](https://archive.org/details/pbc.gda.pl.Nr_08_74603) Czy był krewnym Josepha, nie wiemy.
+
 ### Z powodu okoliczności
 
 9 marca 1844 roku sołtys Vierke dał ogłoszenie do gazety. „Z powodu okoliczności” chce sprzedać sołectwo i świeżo zbudowany folwark. Jakie to były okoliczności, nie napisał. [15](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=167) Czy znalazł kupca, nie wiemy. Czternaście lat później sołtysem był już Albert Wittstock. [16](https://www.digitale-sammlungen.de/de/view/bsb10014930?page=63) W tym samym 1858 roku Pieniężnica i Brzezie założyły spółkę, żeby osuszać bagna. [17](https://www.digitale-sammlungen.de/de/view/bsb11001852?page=528)
@@ -74,13 +76,31 @@ Ogłoszenie sołtysa Vierkego w urzędowej gazecie z Koszalina. [15](https://w
 
 ### Osiemdziesiąt pięć talarów
 
-19 sierpnia 1861 roku w [Czarnem](https://adamzorib.github.io/czarne/miasto/) był jarmark. Machalski, dzierżawca z powiatu miasteckiego, sprzedał tam parę wołów i ruszył do domu z 85 talarami. Rano znaleziono go koło Pieniężnicy. Był zabity i okradziony. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67608840) Czy sprawcę złapano, nie wiemy.
+19 sierpnia 1861 roku w [Czarnem](https://adamzorib.github.io/czarne/miasto/) był jarmark. Machalski, dzierżawca z powiatu miasteckiego, sprzedał tam parę wołów i ruszył do domu z 85 talarami. Rano znaleziono go koło Pieniężnicy. Był zabity i okradziony. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67608840)
+
+### Plotka i wyrok
+
+Długo prawie nie było śladów mordercy z drogi pod Pieniężnicą. Wiedziano tylko, że ofiara broniła się długo i zginęła od uderzenia polnym kamieniem. W końcu ludzie zaczęli powtarzać jedno nazwisko: Hardtke, robotnik z Georgendorfu w powiecie miasteckim. Podawali tak trafne szczegóły, że sąd w Białym Borze wezwał go na przesłuchanie, a potem aresztował. Hardtke plątał się w zeznaniach. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
+
+![Wiadomość o wyroku](assets/wyrok1862.webp)
+
+Gazeta z Torunia o skazaniu Hardtkego, 14 sierpnia 1862 roku. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
+
+11 i 12 lipca 1862 roku stanął przed sądem przysięgłych w Chojnicach. Nie było ani jednego świadka zbrodni. Mimo to przysięgli po dwóch dniach uznali go za winnego. Sąd skazał go na śmierć. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) Czy wyrok wykonano, nie wiemy.
 
 ### Siedmiuset ludzi
 
 W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49)
 
 ## 1871–1918 · Wieś, o której czytano w Bawarii
+
+### Orzeł z liczbą 50
+
+24 kwietnia 1874 roku nauczyciel Rook z Pieniężnicy dostał od króla order, orła z liczbą 50. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) Liczba oznaczała pewnie pięćdziesiąt lat pracy. Zaczynał więc około 1824 roku. Na liście przy niektórych nazwiskach stoi „emerytowany”. Przy nim nie, więc może nadal uczył. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) Czy cały ten czas spędził w Pieniężnicy, nie wiemy.
+
+![Lista odznaczonych](assets/order1874.webp)
+
+W piątym wierszu „Rook (m. 50) Schullehrer zu Penkuhl”. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
 
 ### Puste ławki
 
@@ -120,6 +140,16 @@ W 1889 roku gazeta cieszyła się, że do lasów koło Pieniężnicy wróciły
 
 Inny jeleń wyrównał rachunki. W grudniu 1911 roku handlarz maszyn do szycia wracał wieczorem z Pieniężnicy do Rzeczenicy. Jechał rowerem i miał jasną latarnię. Jeleń wybiegł z ciemności prosto na światło. Handlarz spadł z roweru. Jelenia słychać było potem jeszcze kilka razy, jak krzyczał w ciemnym lesie. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_299_166461)
 
+### Wrona numer 783
+
+W styczniu 1912 roku W. Gehrke napisał, że zastrzelił wronę z obrączką. Był na niej numer 783. List trafił do stacji badania ptaków w Rossitten na Mierzei Kurońskiej, 288 kilometrów stąd. Tam sprawdzono numer. Wronę zaobrączkowano 21 października 1905 roku, razem z 35 innymi. Minęło ponad sześć lat. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+
+![Wrona numer 783](assets/wrona1912.webp)
+
+Historia wrony z Pieniężnicy w sprawozdaniu stacji ptaków. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+
+W marcu Gehrke wysłał uczonym ptaka razem z obrączką. Był już tak zepsuty, że nie dało się go wypchać. Badacz zapisał, że obrączka mocno się starła, a noga była zdrowa. Nie miał wątpliwości: wrona co roku jesienią i wiosną leciała przez mierzeję tam i z powrotem. W Pieniężnicy pewnie zimowała albo była w drodze. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+
 ### Wiatrak Taubego
 
 W grudniu 1898 roku spłonął wiatrak młynarza Taubego, stojący za wsią. Razem z nim spaliło się zboże, które ludzie przywieźli do zmielenia. Młyn był ubezpieczony nisko, więc strata była duża. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
@@ -146,6 +176,8 @@ Szkoła w Penkuhl w urzędowym spisie. [38](https://archive.org/details/dlibra
 
 Domy stały w dwóch rzędach, po obu stronach rzeki. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Przed wojną było tu 75 gospodarstw. Najwięcej, bo czterdzieści, miało od 20 do 100 hektarów. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Ziemia była jednak słaba, a mniejsi gospodarze musieli dorabiać. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
+W 1935 roku badacz gwary zapisał, jak mówiono w Pieniężnicy po niemiecku. Dom to był „hous”, kciuk „doume”, a na dworze mówiło się „bouten”. Tak samo mówiono w kilku wsiach koło Szczecinka. [76](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
+
 ### Luty 1945 roku
 
 27 lutego 1945 roku wieś zajęła radziecka 19. Armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Wtedy przyszedł nowy rozkaz: skręcić na Miastko. Od strony [Przechlewa](https://adamzorib.github.io/przechlewo/) zbierały się niemieckie czołgi i mogły uderzyć z boku. Generał Chariton Chudałow przyjechał do Pieniężnicy z jednym oficerem i stąd przez radio obracał swoje pułki na wschód. Był zły, że sztab został w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). W końcu dojechał i sztab. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Dwaj mężczyźni z Pieniężnicy, urodzeni w 1901 i 1903 roku, zaginęli w Volkssturmie. Do tych oddziałów wcielano pod koniec wojny starszych mężczyzn i chłopców. [40](https://archive.org/details/vc-vermiss)
@@ -163,6 +195,8 @@ Przed wojną we wsi była olejarnia Hedwig Tede. W 1947 roku trafiła na list�
 ### Pułk przyjeżdża pociągiem
 
 Koło wsi było zapasowe lotnisko wojskowe. Betonowy pas miał dwa kilometry. Znali go też Amerykanie. Wywiad CIA opisał go na podstawie zdjęć jako „Penkuhl Airfield”. [44](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5)
+
+Według strony miłośników lotnictwa lotnisko powstało w połowie lat pięćdziesiątych. Około 1955 roku doprowadzono do niego tory z Łękini, długie na mniej więcej cztery kilometry. Przylatywały tu na jakiś czas pułki z innych lotnisk, między innymi z Piły i Zegrza Pomorskiego. [77](https://polot.net/?p=2725)
 
 Wiosną 1969 roku w Redzikowie pod Słupskiem remontowano pas. 28. Pułk Lotnictwa Myśliwskiego musiał się wyprowadzić. W pięć dni zapakowano go na wagony kolejowe i przewieziono do Pieniężnicy. Wrócił w październiku. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857)
 
@@ -194,9 +228,19 @@ Kilka rodzin dostało telefony, które działały przez nadajnik radiowy. Jesien
 
 Najstarszym człowiekiem w powiecie był Eugeniusz Baranowski z Pieniężnicy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Zmarł w 2006 roku. Miał 109 lat. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
+### „Tego to znam”
+
+Nieczynnego lotniska ktoś nadal pilnował. Kiedyś strażnik zatrzymał tam dwóch ludzi z gazety: fotografa Jana Maziejuka i reportera Konrada Remelskiego. Pokazał na Remelskiego, wziął go za Maziejuka i zameldował przełożonemu: „Tego Maziejuka to znam, a tego drugiego na oczy nie widziałem”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69200) W którym roku to było, reporter nie powiedział.
+
 ### Pieczarki zamiast samolotów
 
 W 2006 roku na dawnym lotnisku miały stanąć hale z pieczarkami i siedemset miejsc pracy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Rok później pieczarki już wożono, ale obijały się na dziurawej drodze. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) W 2020 roku sąd dzielił majątek po upadłej firmie. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
+
+Ostatni cywilny samolot wylądował tu prawdopodobnie w 2004 roku. Dwa lata później rozebrano tory, a w 2019 roku resztę pasa i betonowe schrony na samoloty. [77](https://polot.net/?p=2725)
+
+### Wóz na flakach
+
+Strażacy z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) dostali od Rafinerii Gdańskiej wielki wóz gaśniczy, Steyra z 1979 roku. Nie mieli go gdzie trzymać. Na zimę 2006/2007 wcisnęli go do remizy w Pieniężnicy. Żeby się zmieścił, musieli spuścić powietrze z kół. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82275)
 
 ### Szkoła w ogniu
 
@@ -205,6 +249,8 @@ W 2006 roku na dawnym lotnisku miały stanąć hale z pieczarkami i siedemse
 ### Siedemdziesiąt przyczep
 
 Wiosną 2009 roku około trzydziestu mieszkańców wzięło się za gruz. Pracowali siedem dni, po kilka godzin. Wywieźli 70 przyczep, razem 350 ton, i uratowali ponad tysiąc cegieł. Gruzem zasypali stary zbiornik przeciwpożarowy. „Niektórzy nie wierzyli, że się uda”, mówił sołtys Bogdan Karepin. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) Dzieci wróciły do swojej szkoły 26 października. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
+
+Niecałe siedem miesięcy po powrocie szkolny kabaret pokazał w Rzeczenicy „Drzwi”. Zajął pierwsze miejsce wśród podstawówek. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
 
 ### Dziś
 
@@ -240,6 +286,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1861** — Morderstwo po jarmarku. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67608840)
 
+**12 VII 1862** — Hardtke skazany na śmierć za morderstwo na drodze. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
+
+**24 IV 1874** — Order dla nauczyciela Rooka. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
+
 **III 1885** — Szkarlatyna zamyka szkołę. [22](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331155)
 
 **1 X 1889** — Jelenie wracają do lasów koło wsi. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431)
@@ -256,6 +306,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 XII 1911** — Handlarz na rowerze zderza się z jeleniem. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_299_166461)
 
+**I 1912** — Wrona z obrączką numer 783. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+
 **1927** — 101 dzieci w szkole. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 **27 II 1945** — Wieś zajmuje Armia Czerwona. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
@@ -263,6 +315,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 III 1947** — Olejarnia na liście zakładów przejętych przez państwo. [43](https://polona.pl/preview/833673eb-99a1-4063-981c-8fc87b95c08c)
 
 **14 IX 1947** — 59 rodzin polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10)
+
+**Około 1955** — Tory z Łękini na lotnisko. [77](https://polot.net/?p=2725)
 
 **II 1968** — Załoga PGR-u chce zbudować łaźnię. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68087)
 
@@ -665,6 +719,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+71. [Thorner Wochenblatt (Toruń), nr 95, 14 VIII 1862](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) · DE  
+   „Von der westpreußisch-pommerschen Grenze”, 7 sierpnia: robotnik dniówkowy Hardtke z Georgendorfu skazany w Chojnicach na śmierć za mord rabunkowy między Brzeziem a Pieniężnicą z sierpnia 1861 roku. Tę samą wiadomość podała Danziger Zeitung nr 1436, 9 VIII 1862. — Odczyt ze skanu · XII 2026
+
+72. [J. Thienemann, XI. Jahresbericht der Vogelwarte Rossitten, Journal für Ornithologie 61, 1913](https://archive.org/details/journalfrornit61deut/page/n760) · DE  
+   S. 5–6: wrona z obrączką nr 783, zaobrączkowana 21 X 1905 koło Rossitten, zastrzelona przez W. Gehrkego z Penkuhl; list z 20 I 1912, ptak przysłany 4 III 1912. — Odczyt ze skanu · XII 2026
+
+73. [Königlich Preussische Ordensliste 1886, t. 1, s. 966](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) · DE  
+   Order domowy Hohenzollernów, orzeł posiadaczy: 24 IV 1874 „Rook (m. 50) Schullehrer zu Penkuhl, Kr. Schlochau”. — Odczyt ze skanu · XII 2026
+
+74. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1851](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=308) · DE  
+   23 IX 1851: zgubione zezwolenie Johanna Arendta z Penkuhl na obwoźny handel bydłem unieważniono. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [Oeffentlicher Anzeiger (dodatek do Amtsblatt, Kwidzyn), nr 8, luty 1863](https://archive.org/details/pbc.gda.pl.Nr_08_74603) · DE  
+   Sąd w Białym Borze wzywa „nieznanych spadkobierców handlarza bydłem Johanna Arndta z Penkuhl”. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [F. Tita, Die Bublitzer Mundart, Unser Pommerland, 1935, z. 3/4, s. 124–126](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262) · DE  
+   Gwara okolic Bobolic. Pieniężnica (Penkuhl) leży na jej południowo-wschodnim skraju. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Polot.net, Lotnisko Pieniężnica, 2021](https://polot.net/?p=2725) · PL  
+   Lotnisko z połowy lat 50. XX wieku, bocznica z Łękini około 1955 roku, pułki z Piły, Zegrza Pomorskiego i Słupska, ostatnie lądowanie pewnie w 2004 roku, rozbiórka pasa i hangarów w 2019 roku. — Opracowanie wtórne · odczyt XII 2026
+
+78. [Głos Pomorza / Głos Koszaliński, 6 XI 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69200) · PL  
+   Rozmowa z reporterem Konradem Remelskim o wyjazdach w teren z fotoreporterem Janem Maziejukiem. — Tekst rozpoznany maszynowo · XII 2026
+
+79. [Dziennik Bałtycki, dodatek człuchowski, 21 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82275) · PL  
+   Wóz strażacki z Rzeczenicy w garażu w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+80. [Dziennik Bałtycki, dodatek człuchowski, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
+   Steyr z 1979 roku, dar Rafinerii Gdańskiej; zima 2006/2007 w remizie w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+81. [Dziennik Bałtycki, dodatek człuchowski, 21 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627) · PL  
+   V Regionalny Przegląd Form Kabaretowych „Kabarettooni” w Rzeczenicy: pierwsze miejsce szkół podstawowych dla kabaretu z Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
