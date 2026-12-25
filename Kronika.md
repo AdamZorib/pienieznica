@@ -150,6 +150,10 @@ Młody Gehrke, syn najważniejszego gospodarza, znalazł jesienią 1896 roku na
 
 Wiadomość w gazecie dla zbieraczy starożytności. [32](https://www.digitale-sammlungen.de/de/view/bsb11786153?page=334)
 
+### Sztandar gimnastyków
+
+Mężczyźni z Pieniężnicy mieli własny związek gimnastyczny. Przewodniczył mu nauczyciel Wollschläger. 20 września 1896 roku związek poświęcił sztandar. Przemówił Wollschläger, a potem gimnastycy pokazali ćwiczenia. Na koniec były pieśni, mowy i taniec. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2)
+
 ### Ktoś po pana poszedł
 
 W 1898 roku telefon miała już poczta w Pieniężnicy. Można było stąd zadzwonić do Białego Boru, Człuchowa i ponad trzydziestu wsi. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
@@ -327,6 +331,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1895** — Gazety piszą o nocy na cmentarzu. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_199_257491)
 
 **1896** — Dwa kamienne dzbany znalezione przy torfowisku. [32](https://www.digitale-sammlungen.de/de/view/bsb11786153?page=334)
+
+**20 IX 1896** — Gimnastycy poświęcają sztandar. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2)
 
 **XII 1898** — Płonie wiatrak Taubego. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
 
@@ -784,6 +790,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+86. [„Der Gesellige”, Grudziądz, nr 225, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2) · DE  
+   Wiadomość z Człuchowa z 21 września: sztandar gimnastyków z Pieniężnicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
