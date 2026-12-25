@@ -150,6 +150,10 @@ Młody Gehrke, syn najważniejszego gospodarza, znalazł jesienią 1896 roku na
 
 Wiadomość w gazecie dla zbieraczy starożytności. [32](https://www.digitale-sammlungen.de/de/view/bsb11786153?page=334)
 
+### Ktoś po pana poszedł
+
+W 1898 roku telefon miała już poczta w Pieniężnicy. Można było stąd zadzwonić do Białego Boru, Człuchowa i ponad trzydziestu wsi. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 ### Rower i jeleń
 
 W 1889 roku gazeta cieszyła się, że do lasów koło Pieniężnicy wróciły jelenie. W następnym zdaniu podała, że Gehrke jednego ustrzelił. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431)
@@ -777,6 +781,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Penkuhl”. — Odczyt ze skanu · XII 2026
+
+85. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
