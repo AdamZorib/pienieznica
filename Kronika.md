@@ -60,6 +60,12 @@ Umowę powtórzono w 1696 roku. Pisarz zapomniał wpisać, ile płaci się od 
 
 Dzisiejszy kościół zbudowano w 1814 roku, a poświęcono trzy lata później. Ma drewniany szkielet, białe ściany i starsze od siebie wyposażenie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Niektóre opisy mówią, że zbudowali go ewangelicy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Starsze źródła temu przeczą. W 1789 roku stał tu katolicki kościół, filia parafii w [Koczale](https://adamzorib.github.io/koczala/). [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) Ewangelicy mieli swoją parafię w [Białym Borze](https://adamzorib.github.io/bialy-bor/). [21](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=606)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Penkuhl”, czyli szkoła wiejska w Pieniężnicy. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Najpewniej właśnie w tamtych latach zaczynał pracę nauczyciel Rook, który pół wieku później dostał order.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Przykład z podręcznika
 
 W 1833 roku ukazał się podręcznik dla rzeczoznawców od ziemi. Pieniężnica i Brzezie trafiły do niego jako przykład „najnędzniejszej gleby”. Całą słomę zjadało tu bydło. Pod nogi ścielono mu torf i mech. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243) Ludzie dorabiali więc w lesie. Chłop Joseph Arndt miał pozwolenie na handel smołą, deskami i gontem. W 1828 roku zgubił je na szosie między Koszalinem a Białym Borem. Kosztowało cztery talary. Urząd wystawił mu nowe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=698)
@@ -93,6 +99,16 @@ Gazeta z Torunia o skazaniu Hardtkego, 14 sierpnia 1862 roku. [71](https://ar
 W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49) Nazywał się Peter Rook i miał dwadzieścia dwa lata. [82](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44)
 
 ## 1871–1918 · Wieś, o której czytano w Bawarii
+
+### Cztery z ośmiu
+
+28 października 1873 roku w Pieniężnicy wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów do pruskiego sejmu. W pierwszej klasie, u tych, którzy płacili najwyższe podatki, głosowało ośmiu. August Wollschläger dostał cztery głosy, Albert Wittstock trzy, a Reinhold Gehrke jeden. [83](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+
+Cztery z ośmiu to połowa, a trzeba było mieć więcej. Powinno się więc głosować drugi raz. Komisja uznała jednak, że cztery głosy wystarczą, i Wollschläger został elektorem. Sam w tej komisji zasiadał. Pomyłkę wytknięto w Berlinie. [83](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+
+![4, 3, 1](assets/cztery-z-osmiu-1874.webp)
+
+Wynik głosowania w Penkuhl, czyli w Pieniężnicy, w druku pruskiego sejmu. [83](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
 
 ### Orzeł z liczbą 50
 
@@ -278,6 +294,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1814** — Staje dzisiejszy kościół. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
+**1823** — Szkoła w Pieniężnicy zamawia kronikę wydaną w Królewcu. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
+
 **1828** — Joseph Arndt gubi pozwolenie na handel. [13](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=698)
 
 **1833** — Wieś w podręczniku o złej ziemi. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243)
@@ -289,6 +307,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1861** — Morderstwo po jarmarku. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67608840)
 
 **12 VII 1862** — Hardtke skazany na śmierć za morderstwo na drodze. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
+
+**28 X 1873** — Cztery głosy z ośmiu uznano za większość. [83](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
 
 **24 IV 1874** — Order dla nauczyciela Rooka. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
 
@@ -757,6 +777,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1863](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44) · DE  
    S. 43: dalszy ciąg tabeli maturzystów z 20 i 21 lipca 1863. — Odczyt ze skanu · XII 2026
+
+83. [Verhandlungen des Hauses der Abgeordneten, sesja 1873–1874, druk nr 220 (23 I 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424) · DE  
+   S. 2: wybory w okręgu Penkuhl. Druk przypisał go przez pomyłkę do powiatu chojnickiego, poprawiono to w sejmie 11 II 1874. — Odczyt ze skanu · XII 2026
+
+84. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Penkuhl”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
