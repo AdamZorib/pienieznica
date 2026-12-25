@@ -16,7 +16,7 @@ Kilometr od wsi, wśród mokrych łąk nad rzeką, leży stare grodzisko, czyli 
 
 ### Jelonek i Rußke
 
-30 czerwca 1590 roku Szymon Jelonek i Kasper Rußke zapłacili na zamku w Człuchowie 200 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [Starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Stanisław Latalski nazwał ich pracowitymi i zaradnymi. Dostali sześć wolnych [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) i zadanie: osadzić „dobrych ludzi” na 54 następnych. Osadnicy przez osiem lat nie płacili nic. Wieś miała już wtedy nazwę, więc może ktoś tu wcześniej mieszkał. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+30 czerwca 1590 roku Szymon Jelonek i Kasper Rußke zapłacili na zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) 200 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [Starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Stanisław Latalski nazwał ich pracowitymi i zaradnymi. Dostali sześć wolnych [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) i zadanie: osadzić „dobrych ludzi” na 54 następnych. Osadnicy przez osiem lat nie płacili nic. Wieś miała już wtedy nazwę, więc może ktoś tu wcześniej mieszkał. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![„W Nowej Wsi, którą zwą Zarnikakus”](assets/przywilej1590.webp)
 
