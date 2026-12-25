@@ -144,7 +144,7 @@ Klatecki uczył dzieci 34 lata, a w kościele grał na organach. W 1887 roku
 
 ### Ozdoba pokoju
 
-Młody Gehrke, syn najważniejszego gospodarza, znalazł przed 1896 rokiem na skraju torfowiska dwa dzbany wykute z kamienia. Każdy ważył ponad pięć kilogramów. Były w tak dobrym stanie, że służyły jako „ładna ozdoba pokoju”. [32](https://www.digitale-sammlungen.de/de/view/bsb11786153?page=334) Co się z nimi stało, nie wiemy.
+Młody Gehrke, syn najważniejszego gospodarza, znalazł jesienią 1896 roku na skraju torfowiska dwa dzbany wykute z kamienia. Każdy ważył ponad pięć kilogramów. Były w tak dobrym stanie, że służyły jako „ładna ozdoba pokoju”. [32](https://www.digitale-sammlungen.de/de/view/bsb11786153?page=334) Co się z nimi stało, nie wiemy.
 
 ![Dwa dzbany z kamienia](assets/dzbany1896.webp)
 
@@ -236,11 +236,11 @@ W 1982 roku mieszkańcy prosili, żeby wrócił niedzielny autobus. Uczniowie,
 
 ### Zeszyt w sklepie
 
-Po upadku PGR-u wieś została bez pracy. Jesienią 2001 roku reporter zajrzał do zeszytu w sklepie Teresy Dmytryk. Był zapisany drobnym pismem. Ludzie brali chleb i mleko na kredyt. Zarabiali głównie latem, na jagodach i grzybach. W dniu wizyty nie było prądu, więc kiełbasę ważono na zwykłej wadze. „Tu jest największa dziura w okolicy. Świat zabity dechami”, powiedziała Maria Woźniak. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
+Po upadku PGR-u wieś została bez pracy. Jesienią 2001 roku reporter zajrzał do zeszytu w wiejskim sklepie. Był zapisany drobnym pismem. Ludzie brali chleb i mleko na kredyt. Zarabiali głównie latem, na jagodach i grzybach. W dniu wizyty nie było prądu, więc kiełbasę ważono na zwykłej wadze. „Tu jest największa dziura w okolicy. Świat zabity dechami”, powiedziała jedna z mieszkanek. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
 
 ### Gorzej niż w BBC
 
-Kilka rodzin dostało telefony, które działały przez nadajnik radiowy. Jesienią 2002 roku okazało się, że ich rozmowy słychać w radiach i telewizorach sąsiadów. Zakładano się, ile razy ktoś przeklnie. „Po mojej rozmowie telefonicznej zdarza mi się słyszeć komentarze w autobusie czy pod sklepem, o czym rozmawiałam. Jest gorzej niż w BBC”, mówiła Alicja Olinek. Pracownicy telekomunikacji przyjechali, posłuchali, pośmiali się i pojechali. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
+Kilka rodzin dostało telefony, które działały przez nadajnik radiowy. Jesienią 2002 roku okazało się, że ich rozmowy słychać w radiach i telewizorach sąsiadów. Zakładano się, ile razy ktoś przeklnie. „Po mojej rozmowie telefonicznej zdarza mi się słyszeć komentarze w autobusie czy pod sklepem, o czym rozmawiałam. Jest gorzej niż w BBC”, mówiła jedna z mieszkanek. Pracownicy telekomunikacji przyjechali, posłuchali, pośmiali się i pojechali. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
 
 ### Sto dziewięć lat
 
@@ -409,12 +409,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Taube** — młynarz, jego wiatrak spłonął w 1898 roku
 
 **Hedwig Tede** — miała olejarnię przed 1945 rokiem
-
-**Teresa Dmytryk** — prowadziła sklep w 2001 roku
-
-**Maria Woźniak** — mówiła o wsi reporterowi w 2001 roku
-
-**Alicja Olinek** — słyszała o swoich rozmowach pod sklepem
 
 **Eugeniusz Baranowski** — dożył 109 lat
 
