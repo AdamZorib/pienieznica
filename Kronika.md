@@ -58,7 +58,7 @@ Umowę powtórzono w 1696 roku. Pisarz zapomniał wpisać, ile płaci się od 
 
 ### Kościół świętego Marcina
 
-Dzisiejszy kościół zbudowano w 1814 roku, a poświęcono trzy lata później. Ma drewniany szkielet, białe ściany i starsze od siebie wyposażenie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Niektóre opisy mówią, że zbudowali go ewangelicy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Starsze źródła temu przeczą. W 1789 roku stał tu katolicki kościół, filia parafii w [Koczale](https://adamzorib.github.io/koczala/). [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) Ewangelicy mieli swoją parafię w Białym Borze. [21](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=606)
+Dzisiejszy kościół zbudowano w 1814 roku, a poświęcono trzy lata później. Ma drewniany szkielet, białe ściany i starsze od siebie wyposażenie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Niektóre opisy mówią, że zbudowali go ewangelicy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Starsze źródła temu przeczą. W 1789 roku stał tu katolicki kościół, filia parafii w [Koczale](https://adamzorib.github.io/koczala/). [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) Ewangelicy mieli swoją parafię w [Białym Borze](https://adamzorib.github.io/bialy-bor/). [21](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=606)
 
 ### Przykład z podręcznika
 
@@ -400,7 +400,7 @@ Sąsiednia wieś za lasem. [39](http://maps.mapywig.org/m/German_maps/series/025
 
 Wieś po drugiej stronie torów. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Ma [własną kronikę](https://adamzorib.github.io/drzonowo/).
 
-**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Pieniężnicy z mapy
 
