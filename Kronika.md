@@ -90,7 +90,7 @@ Gazeta z Torunia o skazaniu Hardtkego, 14 sierpnia 1862 roku. [71](https://ar
 
 ### Siedmiuset ludzi
 
-W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49)
+W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49) Nazywał się Peter Rook i miał dwadzieścia dwa lata. [82](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44)
 
 ## 1871–1918 · Wieś, o której czytano w Bawarii
 
@@ -177,6 +177,8 @@ Szkoła w Penkuhl w urzędowym spisie. [38](https://archive.org/details/dlibra
 Domy stały w dwóch rzędach, po obu stronach rzeki. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Przed wojną było tu 75 gospodarstw. Najwięcej, bo czterdzieści, miało od 20 do 100 hektarów. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Ziemia była jednak słaba, a mniejsi gospodarze musieli dorabiać. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
 W 1935 roku badacz gwary zapisał, jak mówiono w Pieniężnicy po niemiecku. Dom to był „hous”, kciuk „doume”, a na dworze mówiło się „bouten”. Tak samo mówiono w kilku wsiach koło Szczecinka. [76](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
+
+Zamiast „a” wymawiano tu „au”. Ojciec, po niemiecku „Vater”, to był „faudä”. Woda, „Wasser”, to „wautä”. [76](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
 
 ### Luty 1945 roku
 
@@ -752,6 +754,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Dziennik Bałtycki, dodatek człuchowski, 21 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627) · PL  
    V Regionalny Przegląd Form Kabaretowych „Kabarettooni” w Rzeczenicy: pierwsze miejsce szkół podstawowych dla kabaretu z Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1863](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44) · DE  
+   S. 43: dalszy ciąg tabeli maturzystów z 20 i 21 lipca 1863. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
