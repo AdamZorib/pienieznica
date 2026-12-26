@@ -176,6 +176,14 @@ Mężczyźni z Pieniężnicy mieli własny związek gimnastyczny. Przewodniczy�
 
 W 1898 roku telefon miała już poczta w Pieniężnicy. Można było stąd zadzwonić do Białego Boru, Człuchowa i ponad trzydziestu wsi. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
+### Siedemdziesiąt osiem głosów
+
+W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. W Pieniężnicy 78 głosów dostał Otto Böckler z partii antysemitów. Kandydat katolików miał ich 20, liberał jeden, a kandydat związku rolników ani jednego. Tak podała gazeta antysemitów. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2) Böckler wszedł potem do parlamentu. Jego partia powtarzała kłamstwo, że Żydzi zabili ucznia w Chojnicach. Jesienią 1903 roku w sąsiedniej [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) pobito żydowskiego podróżnego i ten człowiek umarł.
+
+### Podoficer Kanthack
+
+W styczniu 1905 roku telegram z Afryki podał nazwiska żołnierzy zabitych w niemieckiej kolonii, dzisiejszej Namibii. Był wśród nich podoficer Hermann Kanthack. Urodził się w 1879 roku na wybudowaniach koło Pieniężnicy. Zginął 5 stycznia pod Gochas, trafiony w serce. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65XEY4SKDTTJAXYS2CJZ4E6GJGX3G3OI?issuepage=6) Była to wojna, w której Niemcy zabijali Herero i Nama, mieszkańców tej ziemi. Zginęły dziesiątki tysięcy ludzi. Dziś nazywa się to ludobójstwem. [98](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama)
+
 ### Trzysta marek z Gdańska
 
 Towarzystwo Gustawa Adolfa wspierało biedne gminy ewangelickie. Pod koniec listopada 1906 roku zarząd na Prusy Zachodnie obradował w Gdańsku i przyznał Pieniężnicy 300 marek. Tyle samo dostało [Sąpolno](https://adamzorib.github.io/sapolno/), a [Przechlewo](https://adamzorib.github.io/przechlewo/) 250. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) W 1912 roku przyznano wsi jeszcze 100 marek. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
@@ -202,6 +210,10 @@ W marcu Gehrke wysłał uczonym ptaka razem z obrączką. Był już tak zepsut
 
 3 czerwca 1912 roku władze prowincji obiecały 4500 marek na poprawę drogi z Pieniężnicy do [Brzezia](https://adamzorib.github.io/brzezie/#droga1912). [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1) Czy i kiedy ją poprawiono, nie wiemy.
 
+### 39 600 marek do podziału
+
+We wrześniu 1913 roku urząd we Wrocławiu szukał ludzi, którym należały się pieniądze z Pieniężnicy. Chodziło o 39 600 marek, najpewniej za sprzedaną wspólną ziemię. Trzeba było ustalić, kto ma prawo do części. Zgłosić się można było najpóźniej 29 listopada o jedenastej, i to we Wrocławiu. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5PRO3FOF4UZ7GRFZIKANTMNFMFX4I6V?issuepage=10) Co sprzedano i kto dostał pieniądze, ogłoszenie nie mówi.
+
 ### Wiatrak Taubego
 
 W grudniu 1898 roku spłonął wiatrak młynarza Taubego, stojący za wsią. Razem z nim spaliło się zboże, które ludzie przywieźli do zmielenia. Młyn był ubezpieczony nisko, więc strata była duża. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
@@ -226,6 +238,10 @@ Otto Klagge miał to samo nazwisko co nauczyciel. Czy był z jego rodziny, nie 
 
 ## 1918–1945 · Ostatnie lata Penkuhl
 
+### Żołnierze idą do lasu
+
+W czerwcu 1920 roku dawni żołnierze założyli w Pieniężnicy spółdzielnię. Chcieli razem ścinać drzewa i wozić drewno. Każdy odpowiadał za jej długi do trzystu marek. Zarządzali nią architekt Friedrich Ludwig i brygadzista robót ziemnych Anton Budzinski. Spółdzielnię wpisał do rejestru sąd w Białym Borze. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBU4UTN7PAVAUDBVFGHBODCHJQARWXTF?issuepage=30) Ilu miała członków i jak długo działała, nie wiemy.
+
 ### Szkoła dla wszystkich
 
 W 1927 roku do szkoły chodziło 101 dzieci: 75 katolickich i 26 ewangelickich. Uczyły się razem. Miały trzech nauczycieli. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
@@ -233,6 +249,10 @@ W 1927 roku do szkoły chodziło 101 dzieci: 75 katolickich i 26 ewangelickic
 ![Sto jeden dzieci](assets/szkoly1927.webp)
 
 Szkoła w Penkuhl w urzędowym spisie. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+### Wieś w pasie granicznym
+
+Od 1920 roku na wschód od powiatu biegła granica z Polską. Wzdłuż niej wyznaczono pas, w którym pilnowano przewozu towarów. Jego linię opisano w 1930 roku. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) W grudniu 1933 roku narysowano ją od nowa. Od 30 grudnia należały do pasa Pieniężnica, [Rzeczenica](https://adamzorib.github.io/rzeczenica/), [Gwieździn](https://adamzorib.github.io/gwiezdzin/) i [Stołczno](https://adamzorib.github.io/stolczno/). [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2)
 
 ### Gospodarze
 
@@ -382,6 +402,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 IX 1899** — Termin licytacji ziemi młynarza Taubego. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5)
 
+**VI 1903** — Większość głosów dostaje kandydat antysemitów. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2)
+
+**5 I 1905** — Podoficer Kanthack ginie w Afryce. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65XEY4SKDTTJAXYS2CJZ4E6GJGX3G3OI?issuepage=6)
+
 **XI 1906** — 300 marek dla ewangelików z Pieniężnicy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4)
 
 **12 XII 1911** — Handlarz na rowerze zderza się z jeleniem. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_299_166461)
@@ -390,11 +414,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 VI 1912** — Prowincja obiecuje pieniądze na drogę do Brzezia. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1)
 
+**IX 1913** — Urząd szuka uprawnionych do 39 600 marek. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5PRO3FOF4UZ7GRFZIKANTMNFMFX4I6V?issuepage=10)
+
 **XI 1913** — Gazeta podaje, że nauczyciel Karl Klagge dostał order. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
 
 **1914–1919** — Listy strat z wojny. Przy 43 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
 
+**17 VI 1920** — Byli żołnierze zakładają spółdzielnię drwali. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBU4UTN7PAVAUDBVFGHBODCHJQARWXTF?issuepage=30)
+
 **1927** — 101 dzieci w szkole. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**30 XII 1933** — Wieś trafia do nowego pasa granicznego. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2)
 
 **27 II 1945** — Wieś zajmuje Armia Czerwona. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -877,6 +907,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [„Die Presse”, Toruń, nr 133, 9 czerwca 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1) · DE  
    Posiedzenie wydziału prowincji: „Penkuhl–Eickfier im Kreise Schlochau 4500 Mark” na przebudowę drogi. — Odczyt ze skanu · XII 2026
+
+97. [Berliner Neueste Nachrichten, 15 I 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65XEY4SKDTTJAXYS2CJZ4E6GJGX3G3OI?issuepage=6) · DE  
+   S. 6: telegram z Windhuk z nazwiskami zabitych pod Gochas — Odczyt ze skanu · XII 2026
+
+98. [Wikipedia, „Ludobójstwo Herero i Nama”](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama) · PL  
+   Wojna w Niemieckiej Afryce Południowo-Zachodniej w latach 1904–1908. — Strona internetowa · XII 2026
+
+99. [Staatsbürger-Zeitung, 18 VI 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2) · DE  
+   S. 2: wyniki wyborów do Reichstagu w kilku wsiach. Gazeta należała do antysemitów — Odczyt ze skanu · XII 2026
+
+100. [Deutscher Reichsanzeiger, 24 IX 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5PRO3FOF4UZ7GRFZIKANTMNFMFX4I6V?issuepage=10) · DE  
+   S. 10: ogłoszenie urzędu z Wrocławia o podziale 39 600 marek — Odczyt ze skanu · XII 2026
+
+101. [Deutscher Reichsanzeiger, 16 VII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBU4UTN7PAVAUDBVFGHBODCHJQARWXTF?issuepage=30) · DE  
+   S. 30: wpis spółdzielni byłych wojskowych do rejestru sądu w Białym Borze — Odczyt ze skanu · XII 2026
+
+102. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   S. 1: rozporządzenie z 25 czerwca 1930 roku o linii celnej przy granicy z Polską — Odczyt ze skanu · XII 2026
+
+103. [Deutscher Reichsanzeiger, 18 XII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2) · DE  
+   S. 2: rozporządzenie z 15 grudnia 1933 roku o nowym przebiegu linii celnej — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
