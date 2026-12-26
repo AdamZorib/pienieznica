@@ -184,6 +184,10 @@ W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. W Pieniężnicy
 
 W styczniu 1905 roku telegram z Afryki podał nazwiska żołnierzy zabitych w niemieckiej kolonii, dzisiejszej Namibii. Był wśród nich podoficer Hermann Kanthack. Urodził się w 1879 roku na wybudowaniach koło Pieniężnicy. Zginął 5 stycznia pod Gochas, trafiony w serce. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65XEY4SKDTTJAXYS2CJZ4E6GJGX3G3OI?issuepage=6) Była to wojna, w której Niemcy zabijali Herero i Nama, mieszkańców tej ziemi. Zginęły dziesiątki tysięcy ludzi. Dziś nazywa się to ludobójstwem. [98](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama)
 
+### Zagadka ze spisu
+
+W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chrześcijan”, ani katolików, ani ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później nie było ani jednego. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Jakaś wspólnota religijna, która się wyprowadziła? Najpewniej ktoś po prostu pomylił kolumny. W 1890 roku katolików było 637, a „innych chrześcijan” już ani jednego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) W 1885 roku katolicy i „inni” dawali razem 629.
+
 ### Trzysta marek z Gdańska
 
 Towarzystwo Gustawa Adolfa wspierało biedne gminy ewangelickie. Pod koniec listopada 1906 roku zarząd na Prusy Zachodnie obradował w Gdańsku i przyznał Pieniężnicy 300 marek. Tyle samo dostało [Sąpolno](https://adamzorib.github.io/sapolno/), a [Przechlewo](https://adamzorib.github.io/przechlewo/) 250. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) W 1912 roku przyznano wsi jeszcze 100 marek. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
@@ -210,23 +214,19 @@ W marcu Gehrke wysłał uczonym ptaka razem z obrączką. Był już tak zepsut
 
 3 czerwca 1912 roku władze prowincji obiecały 4500 marek na poprawę drogi z Pieniężnicy do [Brzezia](https://adamzorib.github.io/brzezie/#droga1912). [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1) Czy i kiedy ją poprawiono, nie wiemy.
 
-### 39 600 marek do podziału
-
-We wrześniu 1913 roku urząd we Wrocławiu szukał ludzi, którym należały się pieniądze z Pieniężnicy. Chodziło o 39 600 marek, najpewniej za sprzedaną wspólną ziemię. Trzeba było ustalić, kto ma prawo do części. Zgłosić się można było najpóźniej 29 listopada o jedenastej, i to we Wrocławiu. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5PRO3FOF4UZ7GRFZIKANTMNFMFX4I6V?issuepage=10) Co sprzedano i kto dostał pieniądze, ogłoszenie nie mówi.
-
 ### Wiatrak Taubego
 
 W grudniu 1898 roku spłonął wiatrak młynarza Taubego, stojący za wsią. Razem z nim spaliło się zboże, które ludzie przywieźli do zmielenia. Młyn był ubezpieczony nisko, więc strata była duża. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
 
 Potem sąd w Białym Borze dwa razy wyznaczał przymusową licytację ziemi młynarza Taubego i jego żony. Za pierwszym razem, we wrześniu 1899 roku, chodziło o ponad sześć hektarów. Za drugim, w sierpniu 1900 roku, o niecały hektar. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5) [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_166_260843/page/n6) To najpewniej właściciel spalonego wiatraka. Czy ktoś tę ziemię kupił, nie wiemy.
 
+### 39 600 marek do podziału
+
+We wrześniu 1913 roku urząd we Wrocławiu szukał ludzi, którym należały się pieniądze z Pieniężnicy. Chodziło o 39 600 marek, najpewniej za sprzedaną wspólną ziemię. Trzeba było ustalić, kto ma prawo do części. Zgłosić się można było najpóźniej 29 listopada o jedenastej, i to we Wrocławiu. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5PRO3FOF4UZ7GRFZIKANTMNFMFX4I6V?issuepage=10) Co sprzedano i kto dostał pieniądze, ogłoszenie nie mówi.
+
 ### Kosze z korzeni
 
 Przed pierwszą wojną światową w wielu domach pleciono kobiałki i kosze na ziemniaki. Robiono je z korzeni sosen, które przywożono aż spod Swornychgaci. Po 1920 roku tamte lasy znalazły się w Polsce, za granicą, a kosze coraz trudniej było sprzedać. Zarobek się skończył. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
-
-### Zagadka ze spisu
-
-W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chrześcijan”, ani katolików, ani ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później nie było ani jednego. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Jakaś wspólnota religijna, która się wyprowadziła? Najpewniej ktoś po prostu pomylił kolumny. W 1890 roku katolików było 637, a „innych chrześcijan” już ani jednego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) W 1885 roku katolicy i „inni” dawali razem 629.
 
 ### Listy strat
 
