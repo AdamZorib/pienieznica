@@ -240,7 +240,17 @@ Otto Klagge miał to samo nazwisko co nauczyciel. Czy był z jego rodziny, nie 
 
 ### Żołnierze idą do lasu
 
-W czerwcu 1920 roku dawni żołnierze założyli w Pieniężnicy spółdzielnię. Chcieli razem ścinać drzewa i wozić drewno. Każdy odpowiadał za jej długi do trzystu marek. Zarządzali nią architekt Friedrich Ludwig i brygadzista robót ziemnych Anton Budzinski. Spółdzielnię wpisał do rejestru sąd w Białym Borze. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBU4UTN7PAVAUDBVFGHBODCHJQARWXTF?issuepage=30) Ilu miała członków i jak długo działała, nie wiemy.
+W czerwcu 1920 roku dawni żołnierze założyli w Pieniężnicy spółdzielnię. Chcieli razem ścinać drzewa i wozić drewno. Każdy odpowiadał za jej długi do trzystu marek. Zarządzali nią architekt Friedrich Ludwig i brygadzista robót ziemnych Anton Budzinski. Spółdzielnię wpisał do rejestru sąd w Białym Borze. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBU4UTN7PAVAUDBVFGHBODCHJQARWXTF?issuepage=30) Ilu miała członków, nie wiemy.
+
+Spółdzielnia przetrwała około roku. Zarząd wykazał, że nie ma ona z czego płacić. 10 czerwca 1921 roku sąd ogłosił upadłość. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7RH7E775RCR4KMTSYVF6EHUTZOIZT273?issuepage=32)
+
+![Koniec spółdzielni drwali](assets/u_drwale1921.webp)
+
+Początek ogłoszenia sądu w Białym Borze o upadłości spółdzielni dawnych żołnierzy, gazeta urzędowa z 15 czerwca 1921 roku. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7RH7E775RCR4KMTSYVF6EHUTZOIZT273?issuepage=32)
+
+### Nowi ludzie w kasie
+
+W maju 1926 roku sąd wpisał do rejestru nowy zarząd kasy oszczędności i pożyczek w Pieniężnicy. Odeszli karczmarz Martin Hackert i trzej gospodarze, w tym jeden z [Brzezia](https://adamzorib.github.io/brzezie/). Na ich miejsce wybrano nauczyciela Johannesa Schwanitza, kowala Reinholda Böltera oraz gospodarzy Franza Krausego i Augusta Blanka. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=30)
 
 ### Szkoła dla wszystkich
 
@@ -249,6 +259,12 @@ W 1927 roku do szkoły chodziło 101 dzieci: 75 katolickich i 26 ewangelickic
 ![Sto jeden dzieci](assets/szkoly1927.webp)
 
 Szkoła w Penkuhl w urzędowym spisie. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+### Firma Paula Wegnera
+
+Paul Wegner z Pieniężnicy był kupcem i rolnikiem. W kwietniu 1929 roku sąd wpisał do rejestru jego firmę. Miała w nazwie Pieniężnicę i [Biały Bór](https://adamzorib.github.io/bialy-bor/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SDLQEJ6VGJXNM66UK2GHKW2NAEDHU4RL?issuepage=22) W lipcu 1931 roku sąd otworzył postępowanie układowe. Wegner miał się dogadać z wierzycielami, żeby nie doszło do bankructwa. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HM6CUZEED4UKRYVQIJO3SDK4R3IVYMLD?issuepage=16) W sierpniu układ zatwierdzono. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Z22FE3R7QL5GYGWIBDYNR3DPETB5WND?issuepage=18)
+
+Jesienią 1938 roku firma nadal działała, ale siedzibę miała już tylko w Białym Borze. Tam mieszkał też właściciel. Handlowała płodami rolnymi, opałem i materiałami budowlanymi, woziła towary. Dostarczała też kamień na drogi, tory i budowle wodne. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6EPNX24QT4ZNNKYG73EA2DYUYXWSJBJ?issuepage=9)
 
 ### Wieś w pasie granicznym
 
@@ -298,6 +314,10 @@ Pod koniec lata 1972 roku do lasów koło Pieniężnicy, Koczały i Brzezia zj
 
 W 1982 roku mieszkańcy prosili, żeby wrócił niedzielny autobus. Uczniowie, którzy przyjeżdżali na weekend do domu, nie mieli jak dojechać z powrotem do internatów. „Czy ma zrezygnować z nauki, czy też przestać odwiedzać rodziców?”, pytała w ich imieniu gazeta. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
+### Biura zamiast przedszkola
+
+W marcu 1983 roku gazeta napisała, że w pegeerze Pieniężnica zlikwidowano przedszkole. Pomieszczenia miały pójść na biura. Według gazety rodziców nie uprzedzono, a mieszkańcy uważali decyzję za nierozsądną. U miejscowych władz interweniował PRON, czyli organizacja popierająca rząd. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3784) Racji pegeeru gazeta nie podała. Kiedy przedszkole wróciło, nie wiemy. W 2003 roku działało. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551)
+
 ## Od 1989 · „Tu jest największa dziura w okolicy”
 
 ### Zeszyt w sklepie
@@ -311,6 +331,14 @@ Warszawska firma chciała postawić w okolicach Pieniężnicy spalarnię odpad�
 ### Gorzej niż w BBC
 
 Kilka rodzin dostało telefony, które działały przez nadajnik radiowy. Jesienią 2002 roku okazało się, że ich rozmowy słychać w radiach i telewizorach sąsiadów. Zakładano się, ile razy ktoś przeklnie. „Po mojej rozmowie telefonicznej zdarza mi się słyszeć komentarze w autobusie czy pod sklepem, o czym rozmawiałam. Jest gorzej niż w BBC”, mówiła jedna z mieszkanek. Pracownicy telekomunikacji przyjechali, posłuchali, pośmiali się i pojechali. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
+
+### Mniej miejsca, więcej dzieci
+
+Wiosną 2003 roku rada gminy spierała się o przedszkole. Chodziło o przeniesienie go do budynku szkoły. W uchwale znalazło się słowo „likwidacja” i radny z Pieniężnicy bał się, że przedszkole naprawdę zniknie. Po dyskusji uchwałę przyjęto. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) Gmina tłumaczyła, że dzieci jest tylko od dziewięciu do jedenastu, a stary budynek trzeba remontować. Wójt uważał, że bez przeprowadzki przedszkole najpewniej przestałoby istnieć. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
+
+Od września przedszkole było w szkole. Jedna z matek mówiła, że jej dziecko wraca do domu nerwowe, a dzieci „gnieżdżą się w dwóch ciasnych pomieszczeniach”. Dyrektorka odpowiadała, że zrobiono wszystko, żeby dobrze je przyjąć. Według niej nie ma nic dziwnego w tym, że dzieci, które przyszły pierwszy raz, są nerwowe. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
+
+Dzieci przyszło więcej niż dawniej. Na początku roku szkolnego było ich osiemnaścioro. Kiedy we wrześniu przyjechała gazeta, było piętnaścioro. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
 
 ### Sto dziewięć lat
 
@@ -330,13 +358,19 @@ Ostatni cywilny samolot wylądował tu prawdopodobnie w 2004 roku. Dwa lata p�
 
 Strażacy z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) dostali od Rafinerii Gdańskiej wielki wóz gaśniczy, Steyra z 1979 roku. Nie mieli go gdzie trzymać. Na zimę 2006/2007 wcisnęli go do remizy w Pieniężnicy. Żeby się zmieścił, musieli spuścić powietrze z kół. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82275)
 
+### Turniej i świetlica
+
+W połowie września 2007 roku w Rzeczenicy były dożynki całej gminy. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261) [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262) Do turnieju sołectw stanęły tylko trzy drużyny: z Rzeczenicy, [Breńska](https://adamzorib.github.io/brensk/) i Pieniężnicy. Rzucano widłami do snopka i toczono oponę. Wygrała Pieniężnica. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262)
+
+W grudniu gazeta opisała otwarcie świetlicy po remoncie. Miała nowy dach, okna i podłogę. Sala była pełna, a po występach niektórzy goście zaczęli tańczyć. Swoją pracę wznawiało koło gospodyń. Koło z Rzeczenicy dało mu w prezencie kronikę. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
+
 ### Szkoła w ogniu
 
 22 grudnia 2008 roku o 16.56 zapaliła się szkoła. Ratowało ją 77 strażaków. Spłonęły biblioteka, kuchnia i stołówka. Małżeństwo, które mieszkało na górze, straciło dom. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321) Winny był nieszczelny komin. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82344) Po feriach dzieci uczyły się w domu myśliwych i w świetlicy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82325)
 
 ### Siedemdziesiąt przyczep
 
-Wiosną 2009 roku około trzydziestu mieszkańców wzięło się za gruz. Pracowali siedem dni, po kilka godzin. Wywieźli 70 przyczep, razem 350 ton, i uratowali ponad tysiąc cegieł. Gruzem zasypali stary zbiornik przeciwpożarowy. „Niektórzy nie wierzyli, że się uda”, mówił sołtys Bogdan Karepin. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) Dzieci wróciły do swojej szkoły 26 października. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
+Wiosną 2009 roku około trzydziestu mieszkańców wzięło się za gruz. Pracowali siedem dni, po kilka godzin. Wywieźli 70 przyczep, razem 350 ton, i uratowali ponad tysiąc cegieł. Gruzem zasypali stary zbiornik przeciwpożarowy. „Niektórzy nie wierzyli, że się uda”, mówił sołtys Bogdan Karepin. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) Dzieci wróciły do swojej szkoły 26 października. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Przez pierwszy miesiąc uczyły się tylko na parterze. Oficjalne otwarcie było 20 listopada. Wstęgę przecinali uczniowie. Odbudowa kosztowała 1,2 miliona złotych. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 Niecałe siedem miesięcy po powrocie szkolny kabaret pokazał w Rzeczenicy „Drzwi”. Zajął pierwsze miejsce wśród podstawówek. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
 
@@ -422,7 +456,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VI 1920** — Byli żołnierze zakładają spółdzielnię drwali. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBU4UTN7PAVAUDBVFGHBODCHJQARWXTF?issuepage=30)
 
+**10 VI 1921** — Upadłość spółdzielni drwali. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7RH7E775RCR4KMTSYVF6EHUTZOIZT273?issuepage=32)
+
 **1927** — 101 dzieci w szkole. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**25 IV 1929** — Sąd wpisuje do rejestru firmę Paula Wegnera. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SDLQEJ6VGJXNM66UK2GHKW2NAEDHU4RL?issuepage=22)
 
 **30 XII 1933** — Wieś trafia do nowego pasa granicznego. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2)
 
@@ -444,15 +482,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1982** — Prośba o niedzielny autobus. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
+**III 1983** — Gazeta pisze o likwidacji przedszkola w pegeerze. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3784)
+
 **2 XI 2001** — Reportaż „Świat zabity dechami”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
 
 **20 XII 2002** — Rozmowy telefoniczne w radiu. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
+
+**IX 2003** — Przedszkole przenosi się do szkoły. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
+
+**IX 2007** — Pieniężnica wygrywa turniej na dożynkach. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262)
+
+**XII 2007** — Gazeta opisuje otwarcie świetlicy po remoncie. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
 
 **22 XII 2008** — Płonie szkoła. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321)
 
 **III 2009** — Mieszkańcy wywieźli 350 ton gruzu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348)
 
 **26 X 2009** — Dzieci wracają do szkoły. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
+
+**20 XI 2009** — Oficjalne otwarcie odbudowanej szkoły. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 ## Liczby, nazwy, osoby
 
@@ -928,6 +976,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Deutscher Reichsanzeiger, 18 XII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2) · DE  
    S. 2: rozporządzenie z 15 grudnia 1933 roku o nowym przebiegu linii celnej — Odczyt ze skanu · XII 2026
+
+104. [Głos Pomorza, nr 66 z 19–20 III 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3784) · PL  
+   S. 3: zebrania w gminie Rzeczenica, sprawa zlikwidowanego przedszkola w pegeerze Pieniężnica. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) · PL  
+   S. 2: sesja rady gminy, spór o przeniesienie przedszkola w Pieniężnicy do szkoły. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) · PL  
+   S. 7: przedszkole w budynku szkoły, głosy matki i dyrektorki. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 IX 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261) · PL  
+   S. 9: zapowiedź dożynek gminy Rzeczenica w najbliższą niedzielę, z turniejem sołectw o 15. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 IX 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262) · PL  
+   S. 8: dożynki w Rzeczenicy, turniej trzech sołectw wygrywa Pieniężnica. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274) · PL  
+   S. 12, „Świetlica jak nowa”: otwarcie świetlicy w Pieniężnicy po remoncie. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
+   S. 14, „Spalona szkoła już odbudowana”: oficjalne otwarcie w poprzedni piątek, koszt 1,2 mln zł. — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 VI 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7RH7E775RCR4KMTSYVF6EHUTZOIZT273?issuepage=32) · DE  
+   S. 32: 10 VI 1921 upadłość spółdzielni drwali z Pieniężnicy, zarządca adwokat Heller z Białego Boru. — Odczyt ze skanu · XII 2026
+
+112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 1 VI 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=30) · DE  
+   S. 30, rejestr spółdzielni, Biały Bór, 25 V: nowy zarząd kasy w Pieniężnicy. — Odczyt ze skanu · XII 2026
+
+113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SDLQEJ6VGJXNM66UK2GHKW2NAEDHU4RL?issuepage=22) · DE  
+   S. 22, rejestr handlowy, 25 IV: firma „Paul Wegner, Penkuhl-Baldenburg”. — Odczyt ze skanu · XII 2026
+
+114. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 16 VII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HM6CUZEED4UKRYVQIJO3SDK4R3IVYMLD?issuepage=16) · DE  
+   S. 16: 11 VII 1931 sąd w Białym Borze otwiera postępowanie układowe Paula Wegnera z Pieniężnicy. — Odczyt ze skanu · XII 2026
+
+115. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 VIII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Z22FE3R7QL5GYGWIBDYNR3DPETB5WND?issuepage=18) · DE  
+   S. 18: 18 VIII 1931 układ zatwierdzony, postępowanie zakończone. — Odczyt ze skanu · XII 2026
+
+116. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6EPNX24QT4ZNNKYG73EA2DYUYXWSJBJ?issuepage=9) · DE  
+   S. 9, rejestr handlowy, 28 X: siedziba firmy tylko w Białym Borze, wykaz towarów i usług. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
