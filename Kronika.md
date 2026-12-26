@@ -142,6 +142,10 @@ W marcu 1885 roku na dzieci spadła szkarlatyna. Zamknięto obie klasy. Gdy pi
 
 W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chrześcijan”, ani katolików, ani ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później nie było ani jednego. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Jakaś wspólnota religijna, która się wyprowadziła? Najpewniej ktoś po prostu pomylił kolumny. W 1890 roku katolików było 637, a „innych chrześcijan” już ani jednego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) W 1885 roku katolicy i „inni” dawali razem 629.
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Pieniężnicę połączono z [Brzeziem](https://adamzorib.github.io/brzezie/#zwiazki1889) i [Koczałą](https://adamzorib.github.io/koczala/#zwiazki1889). Zastępcą przewodniczącego został Gehrke z Pieniężnicy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Zabójca dziewięciu
 
 W marcu 1895 roku zmarł we wsi gospodarz. Wkrótce zaczął chorować jego dorosły syn. „Mądrzy ludzie” wytłumaczyli mu dlaczego. Ojciec jest *Neuntödter*, zabójcą dziewięciu. Pociągnie do grobu dziewięciu krewnych, a syna pierwszego. Ratunek jest jeden. Ktoś z najbliższych musi zmarłemu odciąć głowę. [28](https://www.digitale-sammlungen.de/de/view/bsb11482750?page=210)
@@ -308,6 +312,8 @@ Na 5 sierpnia 1966 roku gazeta zapowiedziała w Pieniężnicy ukraińskie kino
 
 Przed wojną we wsi była olejarnia Hedwig Tede. W 1947 roku trafiła na listę zakładów, które przejęło państwo. Brzezie, dokąd należała Pieniężnica, nazwano w tym spisie Wołowymi Lasami. [43](https://polona.pl/preview/833673eb-99a1-4063-981c-8fc87b95c08c)
 
+Na wykazach z marca 1947 roku są jeszcze trzy zakłady z Pieniężnicy: cegielnia, wiatrak i stolarnia, przy której zapisano „Kontakt Albert”. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [130](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) „Kontakt” to może przekręcony Kanthack. Tak nazywał się podoficer, który urodził się koło wsi w 1879 roku. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65XEY4SKDTTJAXYS2CJZ4E6GJGX3G3OI?issuepage=6) Właściciel wiatraka to według wykazu „Penkul Johann”. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Penkuhl to niemiecka nazwa wsi. Prawdziwego nazwiska młynarza najpewniej więc brakuje. Podobnie zapisano piekarza w [Koczale](https://adamzorib.github.io/koczala/#wykaz1947). [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
+
 ### Pułk przyjeżdża pociągiem
 
 Koło wsi było zapasowe lotnisko wojskowe. Betonowy pas miał dwa kilometry. Znali go też Amerykanie. Wywiad CIA opisał go na podstawie zdjęć jako „Penkuhl Airfield”. [44](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5)
@@ -443,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 I 1877** — Koniec ewangelickiej szkoły wędrownej. [91](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5)
 
 **III 1885** — Szkarlatyna zamyka szkołę. [22](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331155)
+
+**24 I 1889** — Rolnicy z Pieniężnicy, Brzezia i Koczały mają razem kupować nawozy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 **1 X 1889** — Jelenie wracają do lasów koło wsi. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431)
 
@@ -1083,6 +1091,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Berliner Tageblatt, 19 I 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) · DE  
    S. 6: wyrok i sprawozdanie z procesu w Chojnicach 18 stycznia 1904 roku — Odczyt ze skanu · XII 2026
+
+129. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4168: wiatrak, „Penkul Johann”; s. 123, nr 3011: cegielnia; s. 147, nr 3738: piekarnia „Flatenstein” w Koczale. — Odczyt ze skanu · XII 2026
+
+130. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 176, nr 4592: stolarnia, Penkul/Pieniężnica, „Kontakt Albert”. — Odczyt ze skanu · XII 2026
+
+131. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W dziewiątym Eickfier (Brzezie), Pieniężnica i Koczała. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
