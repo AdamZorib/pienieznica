@@ -142,6 +142,12 @@ Ta sama historia w złośliwej gazecie z Monachium. [29](https://www.digitale-
 
 Klatecki uczył dzieci 34 lata, a w kościele grał na organach. W 1887 roku miał 54 lata. Razem z młodszym Karlem Klaggem uczył 203 dzieci, katolickich i ewangelickich. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W 1895 roku był już na emeryturze i uznał, że policzono mu ją za nisko. Napisał aż do sejmu w Berlinie. Posłowie prośbę odrzucili. Nikt nie poprosił o głos. [25](https://www.digitale-sammlungen.de/de/view/bsb11502435?page=604)
 
+W listopadzie 1913 roku gazeta podała, że nauczyciel Karl Klagge z Pieniężnicy dostał order, orła Hohenzollernów. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1) To najpewniej ten sam, który uczył tu z Klateckim. Miałby wtedy 58 lat. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) Prawie czterdzieści lat przed nim taki order, z liczbą 50, dostał nauczyciel Rook. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
+
+![„Dem Lehrer Karl Klagge zu Penkuhl”](assets/u_klagge1913.webp)
+
+Początek listy odznaczonych z 26 listopada 1913 roku. Penkuhl to Pieniężnica. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
+
 ### Ozdoba pokoju
 
 Młody Gehrke, syn najważniejszego gospodarza, znalazł jesienią 1896 roku na skraju torfowiska dwa dzbany wykute z kamienia. Każdy ważył ponad pięć kilogramów. Były w tak dobrym stanie, że służyły jako „ładna ozdoba pokoju”. [32](https://www.digitale-sammlungen.de/de/view/bsb11786153?page=334) Co się z nimi stało, nie wiemy.
@@ -339,6 +345,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **12 XII 1911** — Handlarz na rowerze zderza się z jeleniem. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_299_166461)
 
 **I 1912** — Wrona z obrączką numer 783. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+
+**XI 1913** — Gazeta podaje, że nauczyciel Karl Klagge dostał order. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
 
 **1927** — 101 dzieci w szkole. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -594,7 +602,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Maturzysta z Penkuhl, 22 lata, katolik; idzie na teologię do Wrocławia. — Tekst rozpoznany maszynowo · XII 2026
 
 20. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) · DE  
-   S. 140–143 (obrazy n225–n226): 11 482,76 morgi, 213 budynków, 87 domów, 715 mieszkańców, 163 ewangelików, 545 katolików. — Odczyt ze skanu · XII 2026
+   S. 140–143 (obrazy n225–n226): 11 482,76 morgi, 213 budynków, 87 domów, 715 mieszkańców, 163 ewangelików, 545 katolików. — Odczyt ze skanu · XII 2026
 
 21. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1880](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=606) · DE  
    Dokument o ostatecznym włączeniu Penkuhl i ośmiu innych gmin do parafii ewangelickiej Baldenburg. — Tekst rozpoznany maszynowo · XII 2026
@@ -735,7 +743,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 486–487, nr 69 „Penkuhl”: 748 osób, 95 domów, 563 urodzone na miejscu; w 1867 roku 733 osoby. — Odczyt ze skanu · XII 2026
 
 67. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
-   S. 125, nr 35: szkoła wspólna dla wyznań, 3 klasy, 2 nauczycieli, 203 uczniów; Thomas Klatetzki, ur. 17 XII 1832, i Karl Klagge. — Odczyt ze skanu · XII 2026
+   S. 125, nr 35: szkoła wspólna dla wyznań, 3 klasy, 2 nauczycieli, 203 uczniów; Thomas Klatetzki, ur. 17 XII 1832, i Karl Klagge, ur. 8 VIII 1855. — Odczyt ze skanu · XII 2026
 
 68. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Penkuhl: 1925: 770, 1933: 684, 1939: 620. — Sprawdzono ze źródłem · XII 2026
@@ -793,6 +801,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [„Der Gesellige”, Grudziądz, nr 225, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2) · DE  
    Wiadomość z Człuchowa z 21 września: sztandar gimnastyków z Pieniężnicy — Odczyt ze skanu · XII 2026
+
+87. [„Die Presse”, Toruń, nr 278, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1) · DE  
+   Odznaczenia, 26 listopada 1913: nauczyciel Karl Klagge — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
