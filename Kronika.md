@@ -10,6 +10,8 @@ Pieniężnica leży po obu stronach Czernicy, na północy gminy [Rzeczenica](ht
 
 Kilometr od wsi, wśród mokrych łąk nad rzeką, leży stare grodzisko, czyli resztki dawnego grodu. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Nikt nie podaje, z jakich czasów pochodzi. [33](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f) Rolnik Wilhelm Gehrke przekazał do muzeum w Gdańsku dwa kawałki poroża łosia z torfowiska obok. Trafił tam też kamienny topór z otworem na trzonek. Tuż przy otworze widać ślad drugiego. Ktoś zaczął wiercić i porzucił. [24](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=306)
 
+W 1898 roku przyrodnik Paul Dahms wydrukował listę miejsc, z których muzeum w Gdańsku pokazywało szczątki łosi. Lista obejmuje Prusy Zachodnie. Z powiatu człuchowskiego są na niej tylko dwa miejsca. Jedno to torfowa łąka koło Pieniężnicy. [90](https://www.digitale-sammlungen.de/de/view/bsb11852998?page=259) Chodzi najpewniej o poroże od Gehrkego. Oddał on do muzeum także trzy kawałki skamieniałego drewna, znalezione koło wsi, w miejscu zwanym Spitzenberg. [24](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=306)
+
 ![Grodzisko między łąkami](assets/grodzisko1936.webp)
 
 „Burgwall” znaczy grodzisko, a litery K.D. zabytek. Obok płynie Czernica, po niemiecku Zahne. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
@@ -24,7 +26,7 @@ Początek przywileju w druku z 1935 roku. Nazwiska obu sołtysów są w drug
 
 ### Diabeł w nazwie
 
-W dokumencie wieś ma dwie nazwy: Pennikul i Czarnikakus. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Językoznawca Zenon Lica czyta tę drugą jako „Czarny Kakusz”. Kakusz to po kaszubsku zły duch, błędny ognik, diabeł. [5](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Bagno na zachód od wsi jeszcze około 1800 roku podpisywano na mapie „der Kaks”. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Wieś dostała więc imię najpewniej od bagna. A Pieniężnica? Językoznawca sądzi, że Pennikul skojarzył się komuś z łacińskim słowem *pecunia*, pieniądze. [5](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Nazwa mówi więc o podobnym brzmieniu, a nie o bogactwie. Sąsiednie [Brzezie](https://adamzorib.github.io/brzezie/) też miało kiedyś Kakusza w nazwie: Brieskakus. [5](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+W dokumencie wieś ma dwie nazwy: Pennikul i Czarnikakus. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Językoznawca Zenon Lica czyta tę drugą jako „Czarny Kakusz”. Kakusz to po kaszubsku zły duch, błędny ognik, diabeł. [5](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Bagno na zachód od wsi jeszcze około 1800 roku podpisywano na mapie „der Kaks”. [12](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Wieś dostała więc imię najpewniej od bagna. A Pieniężnica? Językoznawca sądzi, że Pennikul skojarzył się komuś z łacińskim słowem *pecunia*, pieniądze. [5](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Nazwa mówi więc o podobnym brzmieniu, a nie o bogactwie. Sąsiednie Brzezie też miało kiedyś Kakusza w nazwie: Brieskakus. [5](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
 ![Bagno „der Kaks”](assets/mapa1800.webp)
 
@@ -58,19 +60,19 @@ Umowę powtórzono w 1696 roku. Pisarz zapomniał wpisać, ile płaci się od 
 
 ### Kościół świętego Marcina
 
-Dzisiejszy kościół zbudowano w 1814 roku, a poświęcono trzy lata później. Ma drewniany szkielet, białe ściany i starsze od siebie wyposażenie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Niektóre opisy mówią, że zbudowali go ewangelicy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Starsze źródła temu przeczą. W 1789 roku stał tu katolicki kościół, filia parafii w [Koczale](https://adamzorib.github.io/koczala/). [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) Ewangelicy mieli swoją parafię w [Białym Borze](https://adamzorib.github.io/bialy-bor/). [21](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=606)
+Dzisiejszy kościół zbudowano w 1814 roku, a poświęcono trzy lata później. Ma drewniany szkielet, białe ściany i starsze od siebie wyposażenie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Niektóre opisy mówią, że zbudowali go ewangelicy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html) Starsze źródła temu przeczą. W 1789 roku stał tu katolicki kościół, filia parafii w Koczale. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) Ewangelicy mieli swoją parafię w Białym Borze. [21](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=606)
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Penkuhl”, czyli szkoła wiejska w Pieniężnicy. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Najpewniej właśnie w tamtych latach zaczynał pracę nauczyciel Rook, który pół wieku później dostał order.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Penkuhl”, czyli szkoła wiejska w Pieniężnicy. [85](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Najpewniej właśnie w tamtych latach zaczynał pracę nauczyciel Rook, który pół wieku później dostał order.
 
-Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [85](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
 ### Przykład z podręcznika
 
 W 1833 roku ukazał się podręcznik dla rzeczoznawców od ziemi. Pieniężnica i Brzezie trafiły do niego jako przykład „najnędzniejszej gleby”. Całą słomę zjadało tu bydło. Pod nogi ścielono mu torf i mech. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243) Ludzie dorabiali więc w lesie. Chłop Joseph Arndt miał pozwolenie na handel smołą, deskami i gontem. W 1828 roku zgubił je na szosie między Koszalinem a Białym Borem. Kosztowało cztery talary. Urząd wystawił mu nowe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=698)
 
-To samo spotkało Johanna Arendta z Pieniężnicy. Handlował bydłem, chodząc od wsi do wsi. We wrześniu 1851 roku zgubił pozwolenie, które wydano mu 12 września. [74](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=308) W 1863 roku handlarz bydłem Johann Arndt z Pieniężnicy, najpewniej ten sam człowiek, już nie żył. Sąd szukał przez gazetę jego „nieznanych spadkobierców”. [75](https://archive.org/details/pbc.gda.pl.Nr_08_74603) Czy był krewnym Josepha, nie wiemy.
+To samo spotkało Johanna Arendta z Pieniężnicy. Handlował bydłem, chodząc od wsi do wsi. We wrześniu 1851 roku zgubił pozwolenie, które wydano mu 12 września. [75](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=308) W 1863 roku handlarz bydłem Johann Arndt z Pieniężnicy, najpewniej ten sam człowiek, już nie żył. Sąd szukał przez gazetę jego „nieznanych spadkobierców”. [76](https://archive.org/details/pbc.gda.pl.Nr_08_74603) Czy był krewnym Josepha, nie wiemy.
 
 ### Z powodu okoliczności
 
@@ -86,37 +88,47 @@ Ogłoszenie sołtysa Vierkego w urzędowej gazecie z Koszalina. [15](https://w
 
 ### Plotka i wyrok
 
-Długo prawie nie było śladów mordercy z drogi pod Pieniężnicą. Wiedziano tylko, że ofiara broniła się długo i zginęła od uderzenia polnym kamieniem. W końcu ludzie zaczęli powtarzać jedno nazwisko: Hardtke, robotnik z Georgendorfu w powiecie miasteckim. Podawali tak trafne szczegóły, że sąd w Białym Borze wezwał go na przesłuchanie, a potem aresztował. Hardtke plątał się w zeznaniach. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
+Długo prawie nie było śladów mordercy z drogi pod Pieniężnicą. Wiedziano tylko, że ofiara broniła się długo i zginęła od uderzenia polnym kamieniem. W końcu ludzie zaczęli powtarzać jedno nazwisko: Hardtke, robotnik z Georgendorfu w powiecie miasteckim. Podawali tak trafne szczegóły, że sąd w Białym Borze wezwał go na przesłuchanie, a potem aresztował. Hardtke plątał się w zeznaniach. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
 
 ![Wiadomość o wyroku](assets/wyrok1862.webp)
 
-Gazeta z Torunia o skazaniu Hardtkego, 14 sierpnia 1862 roku. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
+Gazeta z Torunia o skazaniu Hardtkego, 14 sierpnia 1862 roku. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
 
-11 i 12 lipca 1862 roku stanął przed sądem przysięgłych w Chojnicach. Nie było ani jednego świadka zbrodni. Mimo to przysięgli po dwóch dniach uznali go za winnego. Sąd skazał go na śmierć. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) Czy wyrok wykonano, nie wiemy.
+11 i 12 lipca 1862 roku stanął przed sądem przysięgłych w Chojnicach. Nie było ani jednego świadka zbrodni. Mimo to przysięgli po dwóch dniach uznali go za winnego. Sąd skazał go na śmierć. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) Czy wyrok wykonano, nie wiemy.
 
 ### Siedmiuset ludzi
 
-W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49) Nazywał się Peter Rook i miał dwadzieścia dwa lata. [82](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44)
+W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49) Nazywał się Peter Rook i miał dwadzieścia dwa lata. [83](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44)
 
 ## 1871–1918 · Wieś, o której czytano w Bawarii
 
 ### Cztery z ośmiu
 
-28 października 1873 roku w Pieniężnicy wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów do pruskiego sejmu. W pierwszej klasie, u tych, którzy płacili najwyższe podatki, głosowało ośmiu. August Wollschläger dostał cztery głosy, Albert Wittstock trzy, a Reinhold Gehrke jeden. [83](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+28 października 1873 roku w Pieniężnicy wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów do pruskiego sejmu. W pierwszej klasie, u tych, którzy płacili najwyższe podatki, głosowało ośmiu. August Wollschläger dostał cztery głosy, Albert Wittstock trzy, a Reinhold Gehrke jeden. [84](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
 
-Cztery z ośmiu to połowa, a trzeba było mieć więcej. Powinno się więc głosować drugi raz. Komisja uznała jednak, że cztery głosy wystarczą, i Wollschläger został elektorem. Sam w tej komisji zasiadał. Pomyłkę wytknięto w Berlinie. [83](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+Cztery z ośmiu to połowa, a trzeba było mieć więcej. Powinno się więc głosować drugi raz. Komisja uznała jednak, że cztery głosy wystarczą, i Wollschläger został elektorem. Sam w tej komisji zasiadał. Pomyłkę wytknięto w Berlinie. [84](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
 
 ![4, 3, 1](assets/cztery-z-osmiu-1874.webp)
 
-Wynik głosowania w Penkuhl, czyli w Pieniężnicy, w druku pruskiego sejmu. [83](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+Wynik głosowania w Penkuhl, czyli w Pieniężnicy, w druku pruskiego sejmu. [84](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
 
 ### Orzeł z liczbą 50
 
-24 kwietnia 1874 roku nauczyciel Rook z Pieniężnicy dostał od króla order, orła z liczbą 50. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) Liczba oznaczała pewnie pięćdziesiąt lat pracy. Zaczynał więc około 1824 roku. Na liście przy niektórych nazwiskach stoi „emerytowany”. Przy nim nie, więc może nadal uczył. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) Czy cały ten czas spędził w Pieniężnicy, nie wiemy.
+24 kwietnia 1874 roku nauczyciel Rook z Pieniężnicy dostał od króla order, orła z liczbą 50. [74](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) Liczba oznaczała pewnie pięćdziesiąt lat pracy. Zaczynał więc około 1824 roku. Na liście przy niektórych nazwiskach stoi „emerytowany”. Przy nim nie, więc może nadal uczył. [74](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) Czy cały ten czas spędził w Pieniężnicy, nie wiemy.
 
 ![Lista odznaczonych](assets/order1874.webp)
 
-W piątym wierszu „Rook (m. 50) Schullehrer zu Penkuhl”. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
+W piątym wierszu „Rook (m. 50) Schullehrer zu Penkuhl”. [74](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
+
+### Koniec szkoły wędrownej
+
+Do końca 1876 roku dzieci ewangelickie miały w Pieniężnicy osobną szkołę. Urząd nazywał ją wędrowną. Nauczyciel takiej szkoły uczył zwykle na zmianę w kilku miejscach. Nadzorował ją pastor Kypke z [Białego Boru](https://adamzorib.github.io/bialy-bor/). [91](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5)
+
+1 stycznia 1877 roku szkoła przestała istnieć. Ewangelickie dzieci przeszły do szkoły publicznej, która już była we wsi. Miała odtąd dwie klasy. Nadzór nad nią dostał ksiądz Welnitz z [Brzezia](https://adamzorib.github.io/brzezie/). [91](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5) Odtąd dzieci obu wyznań uczyły się razem. W 1887 roku było ich 203. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
+![„Evangelische Wanderschule zu Penkuhl”](assets/u_wedrowna1877.webp)
+
+Po polsku: ewangelicka szkoła wędrowna w Pieniężnicy. Ogłoszenie o jej końcu. [91](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5)
 
 ### Puste ławki
 
@@ -140,13 +152,13 @@ Ta sama historia w złośliwej gazecie z Monachium. [29](https://www.digitale-
 
 ### Nauczyciel i organista
 
-Klatecki uczył dzieci 34 lata, a w kościele grał na organach. W 1887 roku miał 54 lata. Razem z młodszym Karlem Klaggem uczył 203 dzieci, katolickich i ewangelickich. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W 1895 roku był już na emeryturze i uznał, że policzono mu ją za nisko. Napisał aż do sejmu w Berlinie. Posłowie prośbę odrzucili. Nikt nie poprosił o głos. [25](https://www.digitale-sammlungen.de/de/view/bsb11502435?page=604)
+Klatecki uczył dzieci 34 lata, a w kościele grał na organach. W 1887 roku miał 54 lata. Razem z młodszym Karlem Klaggem uczył 203 dzieci, katolickich i ewangelickich. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W 1895 roku był już na emeryturze i uznał, że policzono mu ją za nisko. Napisał aż do sejmu w Berlinie. Posłowie prośbę odrzucili. Nikt nie poprosił o głos. [25](https://www.digitale-sammlungen.de/de/view/bsb11502435?page=604)
 
-W listopadzie 1913 roku gazeta podała, że nauczyciel Karl Klagge z Pieniężnicy dostał order, orła Hohenzollernów. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1) To najpewniej ten sam, który uczył tu z Klateckim. Miałby wtedy 58 lat. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) Prawie czterdzieści lat przed nim taki order, z liczbą 50, dostał nauczyciel Rook. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
+W listopadzie 1913 roku gazeta podała, że nauczyciel Karl Klagge z Pieniężnicy dostał order, orła Hohenzollernów. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1) To najpewniej ten sam, który uczył tu z Klateckim. Miałby wtedy 58 lat. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) Prawie czterdzieści lat przed nim taki order, z liczbą 50, dostał nauczyciel Rook. [74](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
 
 ![„Dem Lehrer Karl Klagge zu Penkuhl”](assets/u_klagge1913.webp)
 
-Początek listy odznaczonych z 26 listopada 1913 roku. Penkuhl to Pieniężnica. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
+Początek listy odznaczonych z 26 listopada 1913 roku. Penkuhl to Pieniężnica. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
 
 ### Ozdoba pokoju
 
@@ -158,11 +170,17 @@ Wiadomość w gazecie dla zbieraczy starożytności. [32](https://www.digitale-
 
 ### Sztandar gimnastyków
 
-Mężczyźni z Pieniężnicy mieli własny związek gimnastyczny. Przewodniczył mu nauczyciel Wollschläger. 20 września 1896 roku związek poświęcił sztandar. Przemówił Wollschläger, a potem gimnastycy pokazali ćwiczenia. Na koniec były pieśni, mowy i taniec. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2)
+Mężczyźni z Pieniężnicy mieli własny związek gimnastyczny. Przewodniczył mu nauczyciel Wollschläger. 20 września 1896 roku związek poświęcił sztandar. Przemówił Wollschläger, a potem gimnastycy pokazali ćwiczenia. Na koniec były pieśni, mowy i taniec. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2)
 
 ### Ktoś po pana poszedł
 
-W 1898 roku telefon miała już poczta w Pieniężnicy. Można było stąd zadzwonić do Białego Boru, Człuchowa i ponad trzydziestu wsi. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+W 1898 roku telefon miała już poczta w Pieniężnicy. Można było stąd zadzwonić do Białego Boru, Człuchowa i ponad trzydziestu wsi. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+### Trzysta marek z Gdańska
+
+Towarzystwo Gustawa Adolfa wspierało biedne gminy ewangelickie. Pod koniec listopada 1906 roku zarząd na Prusy Zachodnie obradował w Gdańsku i przyznał Pieniężnicy 300 marek. Tyle samo dostało [Sąpolno](https://adamzorib.github.io/sapolno/), a [Przechlewo](https://adamzorib.github.io/przechlewo/) 250. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) W 1912 roku przyznano wsi jeszcze 100 marek. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
+
+Na co poszły te pieniądze, gazety nie podały. W Pieniężnicy mieszkało wtedy mniej niż dwustu ewangelików. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ### Rower i jeleń
 
@@ -172,17 +190,23 @@ Inny jeleń wyrównał rachunki. W grudniu 1911 roku handlarz maszyn do szycia
 
 ### Wrona numer 783
 
-W styczniu 1912 roku W. Gehrke napisał, że zastrzelił wronę z obrączką. Był na niej numer 783. List trafił do stacji badania ptaków w Rossitten na Mierzei Kurońskiej, 288 kilometrów stąd. Tam sprawdzono numer. Wronę zaobrączkowano 21 października 1905 roku, razem z 35 innymi. Minęło ponad sześć lat. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+W styczniu 1912 roku W. Gehrke napisał, że zastrzelił wronę z obrączką. Był na niej numer 783. List trafił do stacji badania ptaków w Rossitten na Mierzei Kurońskiej, 288 kilometrów stąd. Tam sprawdzono numer. Wronę zaobrączkowano 21 października 1905 roku, razem z 35 innymi. Minęło ponad sześć lat. [73](https://archive.org/details/journalfrornit61deut/page/n760)
 
 ![Wrona numer 783](assets/wrona1912.webp)
 
-Historia wrony z Pieniężnicy w sprawozdaniu stacji ptaków. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+Historia wrony z Pieniężnicy w sprawozdaniu stacji ptaków. [73](https://archive.org/details/journalfrornit61deut/page/n760)
 
-W marcu Gehrke wysłał uczonym ptaka razem z obrączką. Był już tak zepsuty, że nie dało się go wypchać. Badacz zapisał, że obrączka mocno się starła, a noga była zdrowa. Nie miał wątpliwości: wrona co roku jesienią i wiosną leciała przez mierzeję tam i z powrotem. W Pieniężnicy pewnie zimowała albo była w drodze. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+W marcu Gehrke wysłał uczonym ptaka razem z obrączką. Był już tak zepsuty, że nie dało się go wypchać. Badacz zapisał, że obrączka mocno się starła, a noga była zdrowa. Nie miał wątpliwości: wrona co roku jesienią i wiosną leciała przez mierzeję tam i z powrotem. W Pieniężnicy pewnie zimowała albo była w drodze. [73](https://archive.org/details/journalfrornit61deut/page/n760)
+
+### Pieniądze na drogę
+
+3 czerwca 1912 roku władze prowincji obiecały 4500 marek na poprawę drogi z Pieniężnicy do [Brzezia](https://adamzorib.github.io/brzezie/#droga1912). [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1) Czy i kiedy ją poprawiono, nie wiemy.
 
 ### Wiatrak Taubego
 
 W grudniu 1898 roku spłonął wiatrak młynarza Taubego, stojący za wsią. Razem z nim spaliło się zboże, które ludzie przywieźli do zmielenia. Młyn był ubezpieczony nisko, więc strata była duża. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
+
+Potem sąd w Białym Borze dwa razy wyznaczał przymusową licytację ziemi młynarza Taubego i jego żony. Za pierwszym razem, we wrześniu 1899 roku, chodziło o ponad sześć hektarów. Za drugim, w sierpniu 1900 roku, o niecały hektar. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5) [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_166_260843/page/n6) To najpewniej właściciel spalonego wiatraka. Czy ktoś tę ziemię kupił, nie wiemy.
 
 ### Kosze z korzeni
 
@@ -194,11 +218,11 @@ W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chr
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 196 wpisów z miejscem Penkuhl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peukuhl. To 135 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 43 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [88](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 196 wpisów z miejscem Penkuhl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peukuhl. To 135 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 43 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Franz Michalke, Johann Karau, Hans Boch. Z 1915 roku: Otto Blank, Otto Klagge, August Bankau, Albert Prill, Franz Wollschläger, Otto Prillwitz, Karl Tesch, Albert Arndt, Theodor Moldenhauer, Hermann Bansemer, Fritz Schulz, Hermann Robert Grönke, Albert Krause, Otto Schulz, Peter Wollschläger. Z 1916 roku: Paul Proch, Emil Roeschke, Franz Dorau, August Wollschläger, August Arndt II. Z 1917 roku: Johann Kanthak, Albert Blank, Johann Fritz, Johann Mausolf, Paul Rudnick, Paul Gregor, Otto Braun, Richard Braun. Z 1918 roku: Franz Kanthak, August Mausolf, Emil Conrad, Paul Rudnik, Johann Prill, Franz Pruski, Johann Ladwig, Hermann Wehner, Max Rutz, Paul Völz. Z 1919 roku: Franz Senkpiel, Johann Krause. Przy nazwisku Hermann Wehner w sierpniu 1918 roku stoi „tot”, ale trzy tygodnie później podano, że jest ranny. Najpewniej przeżył. Przy nazwiskach Franz Wollschläger i Albert Arndt późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [88](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Franz Michalke, Johann Karau, Hans Boch. Z 1915 roku: Otto Blank, Otto Klagge, August Bankau, Albert Prill, Franz Wollschläger, Otto Prillwitz, Karl Tesch, Albert Arndt, Theodor Moldenhauer, Hermann Bansemer, Fritz Schulz, Hermann Robert Grönke, Albert Krause, Otto Schulz, Peter Wollschläger. Z 1916 roku: Paul Proch, Emil Roeschke, Franz Dorau, August Wollschläger, August Arndt II. Z 1917 roku: Johann Kanthak, Albert Blank, Johann Fritz, Johann Mausolf, Paul Rudnick, Paul Gregor, Otto Braun, Richard Braun. Z 1918 roku: Franz Kanthak, August Mausolf, Emil Conrad, Paul Rudnik, Johann Prill, Franz Pruski, Johann Ladwig, Hermann Wehner, Max Rutz, Paul Völz. Z 1919 roku: Franz Senkpiel, Johann Krause. Przy nazwisku Hermann Wehner w sierpniu 1918 roku stoi „tot”, ale trzy tygodnie później podano, że jest ranny. Najpewniej przeżył. Przy nazwiskach Franz Wollschläger i Albert Arndt późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [89](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Otto Klagge miał to samo nazwisko co nauczyciel. Czy był z jego rodziny, nie wiemy. August Arndt jest na listach pięć razy, zawsze jako ranny. Pierwsze trzy razy w tym samym 149. pułku piechoty. [88](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Otto Klagge miał to samo nazwisko co nauczyciel. Czy był z jego rodziny, nie wiemy. August Arndt jest na listach pięć razy, zawsze jako ranny. Pierwsze trzy razy w tym samym 149. pułku piechoty. [89](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Ostatnie lata Penkuhl
 
@@ -214,13 +238,13 @@ Szkoła w Penkuhl w urzędowym spisie. [38](https://archive.org/details/dlibra
 
 Domy stały w dwóch rzędach, po obu stronach rzeki. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Przed wojną było tu 75 gospodarstw. Najwięcej, bo czterdzieści, miało od 20 do 100 hektarów. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Ziemia była jednak słaba, a mniejsi gospodarze musieli dorabiać. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
-W 1935 roku badacz gwary zapisał, jak mówiono w Pieniężnicy po niemiecku. Dom to był „hous”, kciuk „doume”, a na dworze mówiło się „bouten”. Tak samo mówiono w kilku wsiach koło Szczecinka. [76](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
+W 1935 roku badacz gwary zapisał, jak mówiono w Pieniężnicy po niemiecku. Dom to był „hous”, kciuk „doume”, a na dworze mówiło się „bouten”. Tak samo mówiono w kilku wsiach koło Szczecinka. [77](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
 
-Zamiast „a” wymawiano tu „au”. Ojciec, po niemiecku „Vater”, to był „faudä”. Woda, „Wasser”, to „wautä”. [76](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
+Zamiast „a” wymawiano tu „au”. Ojciec, po niemiecku „Vater”, to był „faudä”. Woda, „Wasser”, to „wautä”. [77](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
 
 ### Luty 1945 roku
 
-27 lutego 1945 roku wieś zajęła radziecka 19. Armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Wtedy przyszedł nowy rozkaz: skręcić na Miastko. Od strony [Przechlewa](https://adamzorib.github.io/przechlewo/) zbierały się niemieckie czołgi i mogły uderzyć z boku. Generał Chariton Chudałow przyjechał do Pieniężnicy z jednym oficerem i stąd przez radio obracał swoje pułki na wschód. Był zły, że sztab został w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). W końcu dojechał i sztab. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Dwaj mężczyźni z Pieniężnicy, urodzeni w 1901 i 1903 roku, zaginęli w Volkssturmie. Do tych oddziałów wcielano pod koniec wojny starszych mężczyzn i chłopców. [40](https://archive.org/details/vc-vermiss)
+27 lutego 1945 roku wieś zajęła radziecka 19. Armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Wtedy przyszedł nowy rozkaz: skręcić na Miastko. Od strony Przechlewa zbierały się niemieckie czołgi i mogły uderzyć z boku. Generał Chariton Chudałow przyjechał do Pieniężnicy z jednym oficerem i stąd przez radio obracał swoje pułki na wschód. Był zły, że sztab został w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). W końcu dojechał i sztab. [66](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Dwaj mężczyźni z Pieniężnicy, urodzeni w 1901 i 1903 roku, zaginęli w Volkssturmie. Do tych oddziałów wcielano pod koniec wojny starszych mężczyzn i chłopców. [40](https://archive.org/details/vc-vermiss)
 
 ## 1945–1989 · Myśliwce i tysiąc świń
 
@@ -236,7 +260,7 @@ Przed wojną we wsi była olejarnia Hedwig Tede. W 1947 roku trafiła na list�
 
 Koło wsi było zapasowe lotnisko wojskowe. Betonowy pas miał dwa kilometry. Znali go też Amerykanie. Wywiad CIA opisał go na podstawie zdjęć jako „Penkuhl Airfield”. [44](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5)
 
-Według strony miłośników lotnictwa lotnisko powstało w połowie lat pięćdziesiątych. Około 1955 roku doprowadzono do niego tory z Łękini, długie na mniej więcej cztery kilometry. Przylatywały tu na jakiś czas pułki z innych lotnisk, między innymi z Piły i Zegrza Pomorskiego. [77](https://polot.net/?p=2725)
+Według strony miłośników lotnictwa lotnisko powstało w połowie lat pięćdziesiątych. Około 1955 roku doprowadzono do niego tory z Łękini, długie na mniej więcej cztery kilometry. Przylatywały tu na jakiś czas pułki z innych lotnisk, między innymi z Piły i Zegrza Pomorskiego. [78](https://polot.net/?p=2725)
 
 Wiosną 1969 roku w Redzikowie pod Słupskiem remontowano pas. 28. Pułk Lotnictwa Myśliwskiego musiał się wyprowadzić. W pięć dni zapakowano go na wagony kolejowe i przewieziono do Pieniężnicy. Wrócił w październiku. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857)
 
@@ -260,41 +284,45 @@ W 1982 roku mieszkańcy prosili, żeby wrócił niedzielny autobus. Uczniowie,
 
 Po upadku PGR-u wieś została bez pracy. Jesienią 2001 roku reporter zajrzał do zeszytu w wiejskim sklepie. Był zapisany drobnym pismem. Ludzie brali chleb i mleko na kredyt. Zarabiali głównie latem, na jagodach i grzybach. W dniu wizyty nie było prądu, więc kiełbasę ważono na zwykłej wadze. „Tu jest największa dziura w okolicy. Świat zabity dechami”, powiedziała jedna z mieszkanek. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
 
+### Spalarnia, której nie chciano
+
+Warszawska firma chciała postawić w okolicach Pieniężnicy spalarnię odpadów po pestycydach, czyli środkach do zwalczania szkodników i chwastów. Gmina Rzeczenica była przeciw. Mimo to w sąsiedniej [Koczale](https://adamzorib.github.io/koczala/) ludzie się niepokoili. Pojawiły się tam ulotki z pytaniem: „Czy pozwolimy na to?”. Gazeta napisała o tym na początku stycznia 2002 roku. Miejsce, które wybrała firma, leżało kilkaset metrów od granicy ich gminy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377) Czy firma dalej starała się o budowę, nie wiemy.
+
 ### Gorzej niż w BBC
 
-Kilka rodzin dostało telefony, które działały przez nadajnik radiowy. Jesienią 2002 roku okazało się, że ich rozmowy słychać w radiach i telewizorach sąsiadów. Zakładano się, ile razy ktoś przeklnie. „Po mojej rozmowie telefonicznej zdarza mi się słyszeć komentarze w autobusie czy pod sklepem, o czym rozmawiałam. Jest gorzej niż w BBC”, mówiła jedna z mieszkanek. Pracownicy telekomunikacji przyjechali, posłuchali, pośmiali się i pojechali. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
+Kilka rodzin dostało telefony, które działały przez nadajnik radiowy. Jesienią 2002 roku okazało się, że ich rozmowy słychać w radiach i telewizorach sąsiadów. Zakładano się, ile razy ktoś przeklnie. „Po mojej rozmowie telefonicznej zdarza mi się słyszeć komentarze w autobusie czy pod sklepem, o czym rozmawiałam. Jest gorzej niż w BBC”, mówiła jedna z mieszkanek. Pracownicy telekomunikacji przyjechali, posłuchali, pośmiali się i pojechali. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
 
 ### Sto dziewięć lat
 
-Najstarszym człowiekiem w powiecie był Eugeniusz Baranowski z Pieniężnicy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Zmarł w 2006 roku. Miał 109 lat. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
+Najstarszym człowiekiem w powiecie był Eugeniusz Baranowski z Pieniężnicy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Zmarł w 2006 roku. Miał 109 lat. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
 ### „Tego to znam”
 
-Nieczynnego lotniska ktoś nadal pilnował. Kiedyś strażnik zatrzymał tam dwóch ludzi z gazety: fotografa Jana Maziejuka i reportera Konrada Remelskiego. Pokazał na Remelskiego, wziął go za Maziejuka i zameldował przełożonemu: „Tego Maziejuka to znam, a tego drugiego na oczy nie widziałem”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69200) W którym roku to było, reporter nie powiedział.
+Nieczynnego lotniska ktoś nadal pilnował. Kiedyś strażnik zatrzymał tam dwóch ludzi z gazety: fotografa Jana Maziejuka i reportera Konrada Remelskiego. Pokazał na Remelskiego, wziął go za Maziejuka i zameldował przełożonemu: „Tego Maziejuka to znam, a tego drugiego na oczy nie widziałem”. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69200) W którym roku to było, reporter nie powiedział.
 
 ### Pieczarki zamiast samolotów
 
-W 2006 roku na dawnym lotnisku miały stanąć hale z pieczarkami i siedemset miejsc pracy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Rok później pieczarki już wożono, ale obijały się na dziurawej drodze. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) W 2020 roku sąd dzielił majątek po upadłej firmie. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
+W 2006 roku na dawnym lotnisku miały stanąć hale z pieczarkami i siedemset miejsc pracy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Rok później pieczarki już wożono, ale obijały się na dziurawej drodze. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) W 2020 roku sąd dzielił majątek po upadłej firmie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
 
-Ostatni cywilny samolot wylądował tu prawdopodobnie w 2004 roku. Dwa lata później rozebrano tory, a w 2019 roku resztę pasa i betonowe schrony na samoloty. [77](https://polot.net/?p=2725)
+Ostatni cywilny samolot wylądował tu prawdopodobnie w 2004 roku. Dwa lata później rozebrano tory, a w 2019 roku resztę pasa i betonowe schrony na samoloty. [78](https://polot.net/?p=2725)
 
 ### Wóz na flakach
 
-Strażacy z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) dostali od Rafinerii Gdańskiej wielki wóz gaśniczy, Steyra z 1979 roku. Nie mieli go gdzie trzymać. Na zimę 2006/2007 wcisnęli go do remizy w Pieniężnicy. Żeby się zmieścił, musieli spuścić powietrze z kół. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82275)
+Strażacy z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) dostali od Rafinerii Gdańskiej wielki wóz gaśniczy, Steyra z 1979 roku. Nie mieli go gdzie trzymać. Na zimę 2006/2007 wcisnęli go do remizy w Pieniężnicy. Żeby się zmieścił, musieli spuścić powietrze z kół. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82275)
 
 ### Szkoła w ogniu
 
-22 grudnia 2008 roku o 16.56 zapaliła się szkoła. Ratowało ją 77 strażaków. Spłonęły biblioteka, kuchnia i stołówka. Małżeństwo, które mieszkało na górze, straciło dom. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321) Winny był nieszczelny komin. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82344) Po feriach dzieci uczyły się w domu myśliwych i w świetlicy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82325)
+22 grudnia 2008 roku o 16.56 zapaliła się szkoła. Ratowało ją 77 strażaków. Spłonęły biblioteka, kuchnia i stołówka. Małżeństwo, które mieszkało na górze, straciło dom. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321) Winny był nieszczelny komin. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82344) Po feriach dzieci uczyły się w domu myśliwych i w świetlicy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82325)
 
 ### Siedemdziesiąt przyczep
 
-Wiosną 2009 roku około trzydziestu mieszkańców wzięło się za gruz. Pracowali siedem dni, po kilka godzin. Wywieźli 70 przyczep, razem 350 ton, i uratowali ponad tysiąc cegieł. Gruzem zasypali stary zbiornik przeciwpożarowy. „Niektórzy nie wierzyli, że się uda”, mówił sołtys Bogdan Karepin. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) Dzieci wróciły do swojej szkoły 26 października. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
+Wiosną 2009 roku około trzydziestu mieszkańców wzięło się za gruz. Pracowali siedem dni, po kilka godzin. Wywieźli 70 przyczep, razem 350 ton, i uratowali ponad tysiąc cegieł. Gruzem zasypali stary zbiornik przeciwpożarowy. „Niektórzy nie wierzyli, że się uda”, mówił sołtys Bogdan Karepin. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) Dzieci wróciły do swojej szkoły 26 października. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
 
-Niecałe siedem miesięcy po powrocie szkolny kabaret pokazał w Rzeczenicy „Drzwi”. Zajął pierwsze miejsce wśród podstawówek. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
+Niecałe siedem miesięcy po powrocie szkolny kabaret pokazał w Rzeczenicy „Drzwi”. Zajął pierwsze miejsce wśród podstawówek. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
 
 ### Dziś
 
-W 2025 roku Pieniężnica miała 306 mieszkańców. [1](https://pl.wikipedia.org/wiki/Pieni%C4%99%C5%BCnica) Odpust jest tu 11 listopada, w dzień świętego Marcina. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) Bagno, od którego poszło imię, w dużej części osuszono. Czy Kakusz się wyprowadził, źródła nie mówią.
+W 2025 roku Pieniężnica miała 306 mieszkańców. [1](https://pl.wikipedia.org/wiki/Pieni%C4%99%C5%BCnica) Odpust jest tu 11 listopada, w dzień świętego Marcina. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) Bagno, od którego poszło imię, w dużej części osuszono. Czy Kakusz się wyprowadził, źródła nie mówią.
 
 ## Kalendarium
 
@@ -316,7 +344,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1814** — Staje dzisiejszy kościół. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
-**1823** — Szkoła w Pieniężnicy zamawia kronikę wydaną w Królewcu. [84](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
+**1823** — Szkoła w Pieniężnicy zamawia kronikę wydaną w Królewcu. [85](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **1828** — Joseph Arndt gubi pozwolenie na handel. [13](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=698)
 
@@ -328,11 +356,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1861** — Morderstwo po jarmarku. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67608840)
 
-**12 VII 1862** — Hardtke skazany na śmierć za morderstwo na drodze. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
+**12 VII 1862** — Hardtke skazany na śmierć za morderstwo na drodze. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
 
-**28 X 1873** — Cztery głosy z ośmiu uznano za większość. [83](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+**28 X 1873** — Cztery głosy z ośmiu uznano za większość. [84](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
 
-**24 IV 1874** — Order dla nauczyciela Rooka. [73](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
+**24 IV 1874** — Order dla nauczyciela Rooka. [74](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976)
+
+**1 I 1877** — Koniec ewangelickiej szkoły wędrownej. [91](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5)
 
 **III 1885** — Szkarlatyna zamyka szkołę. [22](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331155)
 
@@ -346,17 +376,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1896** — Dwa kamienne dzbany znalezione przy torfowisku. [32](https://www.digitale-sammlungen.de/de/view/bsb11786153?page=334)
 
-**20 IX 1896** — Gimnastycy poświęcają sztandar. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2)
+**20 IX 1896** — Gimnastycy poświęcają sztandar. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2)
 
 **XII 1898** — Płonie wiatrak Taubego. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
 
+**23 IX 1899** — Termin licytacji ziemi młynarza Taubego. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5)
+
+**XI 1906** — 300 marek dla ewangelików z Pieniężnicy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4)
+
 **12 XII 1911** — Handlarz na rowerze zderza się z jeleniem. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_299_166461)
 
-**I 1912** — Wrona z obrączką numer 783. [72](https://archive.org/details/journalfrornit61deut/page/n760)
+**I 1912** — Wrona z obrączką numer 783. [73](https://archive.org/details/journalfrornit61deut/page/n760)
 
-**XI 1913** — Gazeta podaje, że nauczyciel Karl Klagge dostał order. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
+**3 VI 1912** — Prowincja obiecuje pieniądze na drogę do Brzezia. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1)
 
-**1914–1919** — Listy strat z wojny. Przy 43 nazwiskach słowo „nie żyje”. [88](https://doi.org/10.5281/zenodo.18330751)
+**XI 1913** — Gazeta podaje, że nauczyciel Karl Klagge dostał order. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 43 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — 101 dzieci w szkole. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -366,7 +402,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 59 rodzin polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10)
 
-**Około 1955** — Tory z Łękini na lotnisko. [77](https://polot.net/?p=2725)
+**Około 1955** — Tory z Łękini na lotnisko. [78](https://polot.net/?p=2725)
 
 **II 1968** — Załoga PGR-u chce zbudować łaźnię. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68087)
 
@@ -380,13 +416,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XI 2001** — Reportaż „Świat zabity dechami”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
 
-**20 XII 2002** — Rozmowy telefoniczne w radiu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
+**20 XII 2002** — Rozmowy telefoniczne w radiu. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
 
-**22 XII 2008** — Płonie szkoła. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321)
+**22 XII 2008** — Płonie szkoła. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321)
 
-**III 2009** — Mieszkańcy wywieźli 350 ton gruzu. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348)
+**III 2009** — Mieszkańcy wywieźli 350 ton gruzu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348)
 
-**26 X 2009** — Dzieci wracają do szkoły. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
+**26 X 2009** — Dzieci wracają do szkoły. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
 
 ## Liczby, nazwy, osoby
 
@@ -398,20 +434,20 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1818 | 277 | 49 dymów. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) |
 | przed 1867 | 715 | 87 domów. 545 katolików, 163 ewangelików. Druk z 1868 roku. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
-| 1867 | 733 | Spis powszechny. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 748 | 95 domów. 559 katolików, 189 ewangelików. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1867 | 733 | Spis powszechny. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 748 | 95 domów. 559 katolików, 189 ewangelików. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 889 | 106 domów. 521 katolików, 260 ewangelików, 108 „innych chrześcijan”. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1890 | 871 | 637 katolików, 223 ewangelików, 11 Żydów. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) |
 | 1895 | 891 | 101 domów. 658 katolików, 219 ewangelików, 14 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 833 | 114 domów. 642 katolików, 183 ewangelików, 7 Żydów. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 850 | 123 domy. 659 katolików, 186 ewangelików, 5 Żydów. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 762 | 577 katolików, 185 ewangelików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) |
-| 1933 | 684 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 684 | Spis powszechny. Cała gmina. [69](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 620 | 157 gospodarstw domowych. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) |
 | 1947 | 140 rodzin | 59 polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) |
-| 2002 | 384 | Spis powszechny. [69](https://www.polskawliczbach.pl/wies_Pienieznica) |
-| 2010 | 395 | Bez osady Knieja. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) |
-| 2021 | 306 | Spis powszechny. [69](https://www.polskawliczbach.pl/wies_Pienieznica) |
+| 2002 | 384 | Spis powszechny. [70](https://www.polskawliczbach.pl/wies_Pienieznica) |
+| 2010 | 395 | Bez osady Knieja. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) |
+| 2021 | 306 | Spis powszechny. [70](https://www.polskawliczbach.pl/wies_Pienieznica) |
 | 2025 | 306 | Wieś. [1](https://pl.wikipedia.org/wiki/Pieni%C4%99%C5%BCnica) |
 
 ### Imiona i nazwiska
@@ -448,7 +484,7 @@ W niemieckich wykazach szukaj zestawu *Penkuhl, Kreis Schlochau*. Nazwa jest rz
 
 W 1910 roku katolicy należeli do parafii w Brzeziu, po niemiecku Eickfier. Tam był też urząd stanu cywilnego. Ewangelicy należeli do Białego Boru, po niemiecku Baldenburg. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Starszych katolików, sprzed 1864 roku, szukaj w parafii Koczała, po niemiecku Flötenstein. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [71](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -546,7 +582,7 @@ Pieniężnica, bis 1945 Penkuhl, wurde 1590 gegründet. Hauptmann Stanislaus Lat
 
 1895 berichteten Zeitungen bis nach Bayern über einen Sohn, der aus Aberglauben das Grab seines Vaters öffnete. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_199_257491) [28](https://www.digitale-sammlungen.de/de/view/bsb11482750?page=210) Am 27. Februar 1945 besetzte die Rote Armee das Dorf. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-Einwohner: 277 im Jahr 1818, 748 im Jahr 1871, 891 im Jahr 1895, 850 im Jahr 1910, 620 im Jahr 1939. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+Einwohner: 277 im Jahr 1818, 748 im Jahr 1871, 891 im Jahr 1895, 850 im Jahr 1910, 620 im Jahr 1939. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
 Zur Familienforschung: 1910 katholisches Kirchspiel und Standesamt Eickfier, evangelisches Kirchspiel Baldenburg. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Vor 1864 katholisch zu Flötenstein. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
@@ -710,113 +746,137 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 52. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617) · PL  
    „Pieniężnica. Lepiej już było. Świat zabity dechami”: wieś po likwidacji PGR, zakupy na zeszyt. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 XII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450) · PL  
+53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377) · PL  
+   Nowe samochody dla straży w Rzeczenicy i Pieniężnicy; obawy przed spalarnią odpadów. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 XII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450) · PL  
    „Telekomunikacyjny podsłuch”: rozmowy telefoniczne słychać w radiach i telewizorach. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
+55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
    Eugeniusz Baranowski z Pieniężnicy najstarszym mieszkańcem powiatu. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493) · PL  
+56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493) · PL  
    Baranowski zmarł w 2006 r. w wieku 109 lat. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
    Plan hal pieczarkowych na dawnym lotnisku. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
+58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
    Pieczarki i dziurawa droga. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321) · PL  
+59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321) · PL  
    Pożar szkoły 22 XII 2008: przebieg akcji, straty, ocalone archiwum od 1946 r. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82325) · PL  
+60. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82325) · PL  
    Lekcje w domu myśliwych i w świetlicy. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 III 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82344) · PL  
+61. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 III 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82344) · PL  
    Przyczyna pożaru: nieszczelny komin. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 IV 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) · PL  
+62. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 IV 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) · PL  
    „Ludzie uprzątnęli aż 350 ton gruzu!” — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) · PL  
+63. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) · PL  
    Parafia Brzezie i kościół w Pieniężnicy: wyposażenie, dzwon (za M. Frydą). — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 V 2010, „Sołectwo pod lupą”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) · PL  
+64. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 V 2010, „Sołectwo pod lupą”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) · PL  
    S. 9: Pieniężnica 395 osób, Knieja 5; szkoła, drogi, koło gospodyń, cmentarz, plan kaplicy. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Głos Pomorza, I 2020, obwieszczenie sądu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594) · PL  
+65. [Głos Pomorza, I 2020, obwieszczenie sądu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594) · PL  
    Końcowy podział masy upadłości Pomeranian Mushrooms sp. z o.o. w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
+66. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
    S. 224–227. Relacja dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej: punkt obserwacyjny i sztab dywizji w Pieniężnicy. — Sprawdzono ze źródłem · XII 2026
 
-66. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+67. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 69 „Penkuhl”: 748 osób, 95 domów, 563 urodzone na miejscu; w 1867 roku 733 osoby. — Odczyt ze skanu · XII 2026
 
-67. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+68. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
    S. 125, nr 35: szkoła wspólna dla wyznań, 3 klasy, 2 nauczycieli, 203 uczniów; Thomas Klatetzki, ur. 17 XII 1832, i Karl Klagge, ur. 8 VIII 1855. — Odczyt ze skanu · XII 2026
 
-68. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+69. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Penkuhl: 1925: 770, 1933: 684, 1939: 620. — Sprawdzono ze źródłem · XII 2026
 
-69. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Pienieznica) · PL  
+70. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Pienieznica) · PL  
    Mieszkańcy w spisach powszechnych: 384 w 2002 roku i 306 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+71. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-71. [Thorner Wochenblatt (Toruń), nr 95, 14 VIII 1862](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) · DE  
+72. [Thorner Wochenblatt (Toruń), nr 95, 14 VIII 1862](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) · DE  
    „Von der westpreußisch-pommerschen Grenze”, 7 sierpnia: robotnik dniówkowy Hardtke z Georgendorfu skazany w Chojnicach na śmierć za mord rabunkowy między Brzeziem a Pieniężnicą z sierpnia 1861 roku. Tę samą wiadomość podała Danziger Zeitung nr 1436, 9 VIII 1862. — Odczyt ze skanu · XII 2026
 
-72. [J. Thienemann, XI. Jahresbericht der Vogelwarte Rossitten, Journal für Ornithologie 61, 1913](https://archive.org/details/journalfrornit61deut/page/n760) · DE  
+73. [J. Thienemann, XI. Jahresbericht der Vogelwarte Rossitten, Journal für Ornithologie 61, 1913](https://archive.org/details/journalfrornit61deut/page/n760) · DE  
    S. 5–6: wrona z obrączką nr 783, zaobrączkowana 21 X 1905 koło Rossitten, zastrzelona przez W. Gehrkego z Penkuhl; list z 20 I 1912, ptak przysłany 4 III 1912. — Odczyt ze skanu · XII 2026
 
-73. [Königlich Preussische Ordensliste 1886, t. 1, s. 966](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) · DE  
+74. [Königlich Preussische Ordensliste 1886, t. 1, s. 966](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=976) · DE  
    Order domowy Hohenzollernów, orzeł posiadaczy: 24 IV 1874 „Rook (m. 50) Schullehrer zu Penkuhl, Kr. Schlochau”. — Odczyt ze skanu · XII 2026
 
-74. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1851](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=308) · DE  
+75. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1851](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=308) · DE  
    23 IX 1851: zgubione zezwolenie Johanna Arendta z Penkuhl na obwoźny handel bydłem unieważniono. — Tekst rozpoznany maszynowo · XII 2026
 
-75. [Oeffentlicher Anzeiger (dodatek do Amtsblatt, Kwidzyn), nr 8, luty 1863](https://archive.org/details/pbc.gda.pl.Nr_08_74603) · DE  
+76. [Oeffentlicher Anzeiger (dodatek do Amtsblatt, Kwidzyn), nr 8, luty 1863](https://archive.org/details/pbc.gda.pl.Nr_08_74603) · DE  
    Sąd w Białym Borze wzywa „nieznanych spadkobierców handlarza bydłem Johanna Arndta z Penkuhl”. — Tekst rozpoznany maszynowo · XII 2026
 
-76. [F. Tita, Die Bublitzer Mundart, Unser Pommerland, 1935, z. 3/4, s. 124–126](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262) · DE  
+77. [F. Tita, Die Bublitzer Mundart, Unser Pommerland, 1935, z. 3/4, s. 124–126](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262) · DE  
    Gwara okolic Bobolic. Pieniężnica (Penkuhl) leży na jej południowo-wschodnim skraju. — Tekst rozpoznany maszynowo · XII 2026
 
-77. [Polot.net, Lotnisko Pieniężnica, 2021](https://polot.net/?p=2725) · PL  
+78. [Polot.net, Lotnisko Pieniężnica, 2021](https://polot.net/?p=2725) · PL  
    Lotnisko z połowy lat 50. XX wieku, bocznica z Łękini około 1955 roku, pułki z Piły, Zegrza Pomorskiego i Słupska, ostatnie lądowanie pewnie w 2004 roku, rozbiórka pasa i hangarów w 2019 roku. — Opracowanie wtórne · odczyt XII 2026
 
-78. [Głos Pomorza / Głos Koszaliński, 6 XI 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69200) · PL  
+79. [Głos Pomorza / Głos Koszaliński, 6 XI 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69200) · PL  
    Rozmowa z reporterem Konradem Remelskim o wyjazdach w teren z fotoreporterem Janem Maziejukiem. — Tekst rozpoznany maszynowo · XII 2026
 
-79. [Dziennik Bałtycki, dodatek człuchowski, 21 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82275) · PL  
+80. [Dziennik Bałtycki, dodatek człuchowski, 21 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82275) · PL  
    Wóz strażacki z Rzeczenicy w garażu w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-80. [Dziennik Bałtycki, dodatek człuchowski, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
+81. [Dziennik Bałtycki, dodatek człuchowski, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
    Steyr z 1979 roku, dar Rafinerii Gdańskiej; zima 2006/2007 w remizie w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-81. [Dziennik Bałtycki, dodatek człuchowski, 21 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627) · PL  
+82. [Dziennik Bałtycki, dodatek człuchowski, 21 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627) · PL  
    V Regionalny Przegląd Form Kabaretowych „Kabarettooni” w Rzeczenicy: pierwsze miejsce szkół podstawowych dla kabaretu z Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1863](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44) · DE  
+83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1863](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44) · DE  
    S. 43: dalszy ciąg tabeli maturzystów z 20 i 21 lipca 1863. — Odczyt ze skanu · XII 2026
 
-83. [Verhandlungen des Hauses der Abgeordneten, sesja 1873–1874, druk nr 220 (23 I 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424) · DE  
+84. [Verhandlungen des Hauses der Abgeordneten, sesja 1873–1874, druk nr 220 (23 I 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424) · DE  
    S. 2: wybory w okręgu Penkuhl. Druk przypisał go przez pomyłkę do powiatu chojnickiego, poprawiono to w sejmie 11 II 1874. — Odczyt ze skanu · XII 2026
 
-84. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+85. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Penkuhl”. — Odczyt ze skanu · XII 2026
 
-85. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+86. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
-86. [„Der Gesellige”, Grudziądz, nr 225, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2) · DE  
+87. [„Der Gesellige”, Grudziądz, nr 225, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2) · DE  
    Wiadomość z Człuchowa z 21 września: sztandar gimnastyków z Pieniężnicy — Odczyt ze skanu · XII 2026
 
-87. [„Die Presse”, Toruń, nr 278, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1) · DE  
+88. [„Die Presse”, Toruń, nr 278, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1) · DE  
    Odznaczenia, 26 listopada 1913: nauczyciel Karl Klagge — Odczyt ze skanu · XII 2026
 
-88. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+89. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 196 wpisów z miejscem Penkuhl, Kreis Schlochau, 135 różnych nazwisk z imieniem, 43 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peukuhl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+90. [Paul Dahms o łosiach w Prusach Zachodnich, „Globus”, t. 74, 1898](https://www.digitale-sammlungen.de/de/view/bsb11852998?page=259) · DE  
+   S. 241: miejsca, z których szczątki łosi pokazywało muzeum w Gdańsku. W powiecie człuchowskim „Moor bei Demmin” i „Torfwiese bei Penkuhl”. — Odczyt ze skanu · XII 2026
+
+91. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 5, 31 stycznia 1877](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5) · DE  
+   Koniec ewangelickiej szkoły wędrownej w Penkuhl i nowy nadzór nad szkołą. — Odczyt ze skanu · XII 2026
+
+92. [„Der Gesellige”, Grudziądz, nr 192, 17 sierpnia 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5) · DE  
+   Wykaz przymusowych licytacji: młynarz Taube i żona, Penkuhl, sąd w Białym Borze, 23 września, 6,3931 ha. — Odczyt ze skanu · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 166, 19 lipca 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_166_260843/page/n6) · DE  
+   Wykaz przymusowych licytacji: młynarz Mart. Taube i żona, Penkuhl, 10 sierpnia, 0,8521 ha. — Odczyt ze skanu · XII 2026
+
+94. [„Thorner Zeitung”, nr 282, 2 grudnia 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) · DE  
+   Towarzystwo Gustawa Adolfa rozdziela pieniądze. Penkuhl 300 marek, Sampohl 300, Prechlau 250. — Odczyt ze skanu · XII 2026
+
+95. [„Die Presse”, Toruń, nr 285, 5 grudnia 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) · DE  
+   Pieniądze Towarzystwa Gustawa Adolfa: Penkuhl 100 marek. — Odczyt ze skanu · XII 2026
+
+96. [„Die Presse”, Toruń, nr 133, 9 czerwca 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1) · DE  
+   Posiedzenie wydziału prowincji: „Penkuhl–Eickfier im Kreise Schlochau 4500 Mark” na przebudowę drogi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
