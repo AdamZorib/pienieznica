@@ -366,6 +366,8 @@ Dzieci przyszło więcej niż dawniej. Na początku roku szkolnego było ich osi
 
 Najstarszym człowiekiem w powiecie był Eugeniusz Baranowski z Pieniężnicy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Zmarł w 2006 roku. Miał 109 lat. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
+W styczniu 2001 roku miał za miesiąc skończyć 104 lata. Artykuł o nim i innych stulatkach nosił tytuł „Życzenia stu lat są nietaktem”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Cztery lata później miał 107 lat i był nadal najstarszy w powiecie. Gazeta zauważyła wtedy, że gmina Rzeczenica jest jedną z najmniejszych, ale to w niej „żyje się najdłużej”. Mieszkanka [Gwieździna](https://adamzorib.github.io/gwiezdzin/) miała wiosną skończyć 102 lata. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767)
+
 ### „Tego to znam”
 
 Nieczynnego lotniska ktoś nadal pilnował. Kiedyś strażnik zatrzymał tam dwóch ludzi z gazety: fotografa Jana Maziejuka i reportera Konrada Remelskiego. Pokazał na Remelskiego, wziął go za Maziejuka i zameldował przełożonemu: „Tego Maziejuka to znam, a tego drugiego na oczy nie widziałem”. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69200) W którym roku to było, reporter nie powiedział.
@@ -390,11 +392,19 @@ W grudniu gazeta opisała otwarcie świetlicy po remoncie. Miała nowy dach, ok
 
 22 grudnia 2008 roku o 16.56 zapaliła się szkoła. Ratowało ją 77 strażaków. Spłonęły biblioteka, kuchnia i stołówka. Małżeństwo, które mieszkało na górze, straciło dom. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321) Winny był nieszczelny komin. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82344) Po feriach dzieci uczyły się w domu myśliwych i w świetlicy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82325)
 
+Zaraz po pożarze, jeszcze w grudniu 2008 roku, rada sołecka kupiła kuchenkę gazową. Miał to być prezent do kuchni w odbudowanej szkole. „Niewielu wierzyło w to, że szkoła zostanie odbudowana”, mówił później sołtys. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
+
 ### Siedemdziesiąt przyczep
 
 Wiosną 2009 roku około trzydziestu mieszkańców wzięło się za gruz. Pracowali siedem dni, po kilka godzin. Wywieźli 70 przyczep, razem 350 ton, i uratowali ponad tysiąc cegieł. Gruzem zasypali stary zbiornik przeciwpożarowy. „Niektórzy nie wierzyli, że się uda”, mówił sołtys Bogdan Karepin. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) Dzieci wróciły do swojej szkoły 26 października. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Przez pierwszy miesiąc uczyły się tylko na parterze. Oficjalne otwarcie było 20 listopada. Wstęgę przecinali uczniowie. Odbudowa kosztowała 1,2 miliona złotych. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 Niecałe siedem miesięcy po powrocie szkolny kabaret pokazał w Rzeczenicy „Drzwi”. Zajął pierwsze miejsce wśród podstawówek. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
+
+### Autobus w jedną stronę
+
+Wiosną 2009 roku do Pieniężnicy zajeżdżał tylko autobus z Koszalina do Człuchowa. Starsi ludzie jeździli nim na przykład do lekarza w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Autobusu z powrotem przez wieś nie było. Do głównej szosy w [Brzeziu](https://adamzorib.github.io/brzezie/) są trzy kilometry. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353)
+
+Mieszkańcy poprosili, żeby zajeżdżał też jeden autobus w drugą stronę. Firma z Koszalina nie widziała przeszkód. Musiała tylko wystąpić o zmianę zezwolenia do dwóch urzędów, w Szczecinie i w Gdańsku. Miało to potrwać około trzech miesięcy. Pierwszy taki kurs zapowiedziano na wrzesień. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353) Czy przyjechał, nie wiemy.
 
 ### Kościół na liście
 
@@ -526,6 +536,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2003** — Przedszkole przenosi się do szkoły. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
 
+**I 2005** — Najstarszy człowiek w powiecie ma 107 lat i mieszka w Pieniężnicy. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767)
+
 **IX 2007** — Pieniężnica wygrywa turniej na dożynkach. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262)
 
 **XII 2007** — Gazeta opisuje otwarcie świetlicy po remoncie. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
@@ -533,6 +545,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 XII 2008** — Płonie szkoła. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321)
 
 **III 2009** — Mieszkańcy wywieźli 350 ton gruzu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348)
+
+**V 2009** — Gazeta zapowiada autobus przez wieś w stronę Koszalina. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353)
 
 **VII 2009** — Gazeta opisuje plan remontu kościoła. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420)
 
@@ -1100,6 +1114,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W dziewiątym Eickfier (Brzezie), Pieniężnica i Koczała. — Odczyt ze skanu · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 I 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) · PL  
+   S. 2: „Recepta na długowieczność”, najstarsi mieszkańcy powiatu. — Odczyt ze skanu · XII 2026
+
+133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353) · PL  
+   S. 2: „Będzie dodatkowy kurs autobusu przez Pieniężnicę”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
