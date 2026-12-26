@@ -200,7 +200,7 @@ Cała wiadomość z 30 maja 1903 roku. „Penkuhl” to Pieniężnica, „Kreu
 
 ### Siedemdziesiąt osiem głosów
 
-W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. W Pieniężnicy 78 głosów dostał Otto Böckler z partii antysemitów. Kandydat katolików miał ich 20, liberał jeden, a kandydat związku rolników ani jednego. Tak podała gazeta antysemitów. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2) Böckler wszedł potem do parlamentu. Jego partia powtarzała kłamstwo, że Żydzi zabili ucznia w Chojnicach. Jesienią 1903 roku w sąsiedniej [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) pobito żydowskiego podróżnego i ten człowiek umarł.
+W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. W Pieniężnicy 78 głosów dostał Otto Böckler z partii antysemitów. Kandydat katolików miał ich 20, liberał jeden, a kandydat związku rolników ani jednego. Tak podała gazeta antysemitów. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2) Böckler wygrał w drugiej turze i wszedł do parlamentu. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) Jego partia powtarzała kłamstwo, że Żydzi zabili ucznia w Chojnicach. Jesienią 1903 roku w sąsiedniej [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#levy) pobito żydowskiego podróżnego, Abrahama Levy’ego, i ten człowiek umarł. Napastnik przyznał w sądzie, że przedtem wypytywał go właśnie o Chojnice. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
 
 ### Podoficer Kanthack
 
@@ -264,7 +264,7 @@ Początek ogłoszenia sądu w Białym Borze o upadłości spółdzielni dawnyc
 
 W maju 1926 roku sąd wpisał do rejestru nowy zarząd kasy oszczędności i pożyczek w Pieniężnicy. Odeszli karczmarz Martin Hackert i trzej gospodarze, w tym jeden z [Brzezia](https://adamzorib.github.io/brzezie/). Na ich miejsce wybrano nauczyciela Johannesa Schwanitza, kowala Reinholda Böltera oraz gospodarzy Franza Krausego i Augusta Blanka. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=30)
 
-Kasa działała we wsi już dwadzieścia lat wcześniej. Pod koniec 1905 roku odszedł z zarządu nauczyciel Andreas Wollschläger. Zastąpił go gospodarz, który nazywał się tak samo. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQCXRECP6P2VRHRUWOHWIKCC6RI76U4U?issuepage=22) W lutym 1906 roku nauczyciel wrócił. Zajął miejsce Reinholda Gehrkego, właściciela majątku. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCOWDP743UWDX4YLQXCFP3BJNXCFHBG?issuepage=38)
+Kasa była dużo starsza. Sąd w Białym Borze wpisał ją do rejestru 3 lutego 1903 roku. Członkowie mieli razem kupować to, co potrzebne w gospodarstwie, i korzystnie sprzedawać plony. Na czele stał właściciel majątku Reinhold Gehrke. W zarządzie był też nauczyciel Andreas Wollschläger. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CB7VTKEHJTXXQILFJUDGF57AO5FTL7Y2?issuepage=27) Pod koniec 1905 roku nauczyciel odszedł. Zastąpił go gospodarz, który nazywał się tak samo. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQCXRECP6P2VRHRUWOHWIKCC6RI76U4U?issuepage=22) W lutym 1906 roku nauczyciel wrócił. Zajął miejsce Reinholda Gehrkego, właściciela majątku. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCOWDP743UWDX4YLQXCFP3BJNXCFHBG?issuepage=38)
 
 ### Szkoła dla wszystkich
 
@@ -460,6 +460,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 IX 1899** — Termin licytacji ziemi młynarza Taubego. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5)
 
+**3 II 1903** — Sąd wpisuje do rejestru wiejską kasę. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CB7VTKEHJTXXQILFJUDGF57AO5FTL7Y2?issuepage=27)
+
 **V 1903** — Woźnica zabija pięć żmij naraz. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4)
 
 **VI 1903** — Większość głosów dostaje kandydat antysemitów. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2)
@@ -504,7 +506,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1971** — Tuczarnia na tysiąc świń. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71079)
 
-**IX 1972** — Setki grzybiarzy w lasach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
+**koniec lata 1972** — Setki grzybiarzy w lasach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
 
 **X 1982** — Prośba o niedzielny autobus. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
@@ -512,7 +514,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XI 2001** — Reportaż „Świat zabity dechami”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
 
-**20 XII 2002** — Rozmowy telefoniczne w radiu. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
+**jesień 2002** — Rozmowy telefoniczne w radiu. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
 
 **IX 2003** — Przedszkole przenosi się do szkoły. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
 
@@ -577,6 +579,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Wilhelm Gehrke** — rolnik, zbierał znaleziska z torfowisk
 
 **Taube** — młynarz, jego wiatrak spłonął w 1898 roku
+
+**Reinhold Gehrke** — właściciel majątku, stał na czele kasy w 1903 roku
 
 **Hedwig Tede** — miała olejarnię przed 1945 rokiem
 
@@ -1070,6 +1074,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Deutscher Reichsanzeiger, 6 III 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCOWDP743UWDX4YLQXCFP3BJNXCFHBG?issuepage=38) · DE  
    S. 38, rejestr spółdzielni sądu w Białym Borze, 26 II 1906: nauczyciel Andreas Wollschläger zastąpił Reinholda Gehrkego. — Odczyt ze skanu · XII 2026
+
+126. [Deutscher Reichsanzeiger, 17 II 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CB7VTKEHJTXXQILFJUDGF57AO5FTL7Y2?issuepage=27) · DE  
+   S. 27, rejestr spółdzielni sądu w Białym Borze: 3 II 1903 wpisano kasę z Penkuhl — Odczyt ze skanu · XII 2026
+
+127. [„Die Presse”, Toruń, nr 150, 30 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) · DE  
+   Wynik drugiej tury w okręgu Człuchów-Złotów — Odczyt ze skanu · XII 2026
+
+128. [Berliner Tageblatt, 19 I 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) · DE  
+   S. 6: wyrok i sprawozdanie z procesu w Chojnicach 18 stycznia 1904 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
