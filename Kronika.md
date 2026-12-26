@@ -134,6 +134,10 @@ Po polsku: ewangelicka szkoła wędrowna w Pieniężnicy. Ogłoszenie o jej ko
 
 W marcu 1885 roku na dzieci spadła szkarlatyna. Zamknięto obie klasy. Gdy pisała o tym gazeta, nie żyło już ponad piętnaścioro. [22](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331155)
 
+### Zagadka ze spisu
+
+W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chrześcijan”, ani katolików, ani ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później nie było ani jednego. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Jakaś wspólnota religijna, która się wyprowadziła? Najpewniej ktoś po prostu pomylił kolumny. W 1890 roku katolików było 637, a „innych chrześcijan” już ani jednego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) W 1885 roku katolicy i „inni” dawali razem 629.
+
 ### Zabójca dziewięciu
 
 W marcu 1895 roku zmarł we wsi gospodarz. Wkrótce zaczął chorować jego dorosły syn. „Mądrzy ludzie” wytłumaczyli mu dlaczego. Ojciec jest *Neuntödter*, zabójcą dziewięciu. Pociągnie do grobu dziewięciu krewnych, a syna pierwszego. Ratunek jest jeden. Ktoś z najbliższych musi zmarłemu odciąć głowę. [28](https://www.digitale-sammlungen.de/de/view/bsb11482750?page=210)
@@ -176,6 +180,12 @@ Mężczyźni z Pieniężnicy mieli własny związek gimnastyczny. Przewodniczy�
 
 W 1898 roku telefon miała już poczta w Pieniężnicy. Można było stąd zadzwonić do Białego Boru, Człuchowa i ponad trzydziestu wsi. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
+### Wiatrak Taubego
+
+W grudniu 1898 roku spłonął wiatrak młynarza Taubego, stojący za wsią. Razem z nim spaliło się zboże, które ludzie przywieźli do zmielenia. Młyn był ubezpieczony nisko, więc strata była duża. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
+
+Potem sąd w Białym Borze dwa razy wyznaczał przymusową licytację ziemi młynarza Taubego i jego żony. Za pierwszym razem, we wrześniu 1899 roku, chodziło o ponad sześć hektarów. Za drugim, w sierpniu 1900 roku, o niecały hektar. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5) [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_166_260843/page/n6) To najpewniej właściciel spalonego wiatraka. Czy ktoś tę ziemię kupił, nie wiemy.
+
 ### Siedemdziesiąt osiem głosów
 
 W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. W Pieniężnicy 78 głosów dostał Otto Böckler z partii antysemitów. Kandydat katolików miał ich 20, liberał jeden, a kandydat związku rolników ani jednego. Tak podała gazeta antysemitów. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2) Böckler wszedł potem do parlamentu. Jego partia powtarzała kłamstwo, że Żydzi zabili ucznia w Chojnicach. Jesienią 1903 roku w sąsiedniej [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) pobito żydowskiego podróżnego i ten człowiek umarł.
@@ -183,10 +193,6 @@ W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. W Pieniężnicy
 ### Podoficer Kanthack
 
 W styczniu 1905 roku telegram z Afryki podał nazwiska żołnierzy zabitych w niemieckiej kolonii, dzisiejszej Namibii. Był wśród nich podoficer Hermann Kanthack. Urodził się w 1879 roku na wybudowaniach koło Pieniężnicy. Zginął 5 stycznia pod Gochas, trafiony w serce. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65XEY4SKDTTJAXYS2CJZ4E6GJGX3G3OI?issuepage=6) Była to wojna, w której Niemcy zabijali Herero i Nama, mieszkańców tej ziemi. Zginęły dziesiątki tysięcy ludzi. Dziś nazywa się to ludobójstwem. [98](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama)
-
-### Zagadka ze spisu
-
-W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chrześcijan”, ani katolików, ani ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później nie było ani jednego. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Jakaś wspólnota religijna, która się wyprowadziła? Najpewniej ktoś po prostu pomylił kolumny. W 1890 roku katolików było 637, a „innych chrześcijan” już ani jednego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) W 1885 roku katolicy i „inni” dawali razem 629.
 
 ### Trzysta marek z Gdańska
 
@@ -213,12 +219,6 @@ W marcu Gehrke wysłał uczonym ptaka razem z obrączką. Był już tak zepsut
 ### Pieniądze na drogę
 
 3 czerwca 1912 roku władze prowincji obiecały 4500 marek na poprawę drogi z Pieniężnicy do [Brzezia](https://adamzorib.github.io/brzezie/#droga1912). [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1) Czy i kiedy ją poprawiono, nie wiemy.
-
-### Wiatrak Taubego
-
-W grudniu 1898 roku spłonął wiatrak młynarza Taubego, stojący za wsią. Razem z nim spaliło się zboże, które ludzie przywieźli do zmielenia. Młyn był ubezpieczony nisko, więc strata była duża. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
-
-Potem sąd w Białym Borze dwa razy wyznaczał przymusową licytację ziemi młynarza Taubego i jego żony. Za pierwszym razem, we wrześniu 1899 roku, chodziło o ponad sześć hektarów. Za drugim, w sierpniu 1900 roku, o niecały hektar. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5) [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_166_260843/page/n6) To najpewniej właściciel spalonego wiatraka. Czy ktoś tę ziemię kupił, nie wiemy.
 
 ### 39 600 marek do podziału
 
