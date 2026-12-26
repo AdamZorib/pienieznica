@@ -264,6 +264,8 @@ Początek ogłoszenia sądu w Białym Borze o upadłości spółdzielni dawnyc
 
 W maju 1926 roku sąd wpisał do rejestru nowy zarząd kasy oszczędności i pożyczek w Pieniężnicy. Odeszli karczmarz Martin Hackert i trzej gospodarze, w tym jeden z [Brzezia](https://adamzorib.github.io/brzezie/). Na ich miejsce wybrano nauczyciela Johannesa Schwanitza, kowala Reinholda Böltera oraz gospodarzy Franza Krausego i Augusta Blanka. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=30)
 
+Kasa działała we wsi już dwadzieścia lat wcześniej. Pod koniec 1905 roku odszedł z zarządu nauczyciel Andreas Wollschläger. Zastąpił go gospodarz, który nazywał się tak samo. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQCXRECP6P2VRHRUWOHWIKCC6RI76U4U?issuepage=22) W lutym 1906 roku nauczyciel wrócił. Zajął miejsce Reinholda Gehrkego, właściciela majątku. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCOWDP743UWDX4YLQXCFP3BJNXCFHBG?issuepage=38)
+
 ### Szkoła dla wszystkich
 
 W 1927 roku do szkoły chodziło 101 dzieci: 75 katolickich i 26 ewangelickich. Uczyły się razem. Miały trzech nauczycieli. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
@@ -1062,6 +1064,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [„Die Presse”, Toruń, nr 127, 3 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4) · DE  
    Wiadomość z 30 maja: woźnica z Pieniężnicy zabił pięć żmij — Odczyt ze skanu · XII 2026
+
+124. [Deutscher Reichsanzeiger, 4 I 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQCXRECP6P2VRHRUWOHWIKCC6RI76U4U?issuepage=22) · DE  
+   S. 22, rejestr spółdzielni sądu w Białym Borze, 27 XII 1905: w zarządzie kasy z Penkuhl zmienił się jeden człowiek, ale nazwisko zostało to samo. — Odczyt ze skanu · XII 2026
+
+125. [Deutscher Reichsanzeiger, 6 III 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCOWDP743UWDX4YLQXCFP3BJNXCFHBG?issuepage=38) · DE  
+   S. 38, rejestr spółdzielni sądu w Białym Borze, 26 II 1906: nauczyciel Andreas Wollschläger zastąpił Reinholda Gehrkego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
