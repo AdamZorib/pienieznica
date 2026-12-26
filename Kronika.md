@@ -851,7 +851,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 43. [Szczeciński Dziennik Wojewódzki, 29 III 1947, nr 6](https://polona.pl/preview/833673eb-99a1-4063-981c-8fc87b95c08c) · PL  
    S. 224, poz. 5892: „Oelanstalt in Penkul, gem. Eickfier. Pieniężnica, gm. Wołowe Lasy”, olejarnia, właścicielka Hedwig Tede. — Odczyt ze skanu · XII 2026
 
-44. [CIA, opracowanie zdjęć lotniska „Penkuhl Airfield” (po angielsku, odtajnione)](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5) · DE  
+44. [CIA, opracowanie zdjęć lotniska „Penkuhl Airfield” (po angielsku, odtajnione)](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5) · EN  
    Lotnisko 1,5 mili morskiej od wsi, betonowy pas 6628 na 258 stóp. — Tekst rozpoznany maszynowo · XII 2026
 
 45. [Głos Koszaliński nr 47, II 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68087) · PL  
