@@ -78,7 +78,7 @@ To samo spotkało Johanna Arendta z Pieniężnicy. Handlował bydłem, chodząc
 
 W styczniu 1834 roku wolny sołtys Trabant z Pieniężnicy był na liście odznaczonych przez króla. Dostał Powszechną Odznakę Honorową. Obok niego są na tej liście głównie żandarmi i niżsi urzędnicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HKKLY2VJVJ7LKPI4YVS4KU2G3KL3KB6S?issuepage=4) Za co ją dostał, gazeta nie podała.
 
-### Z powodu okoliczności
+### Sołtys chce sprzedać
 
 9 marca 1844 roku sołtys Vierke dał ogłoszenie do gazety. „Z powodu okoliczności” chce sprzedać sołectwo i świeżo zbudowany folwark. Jakie to były okoliczności, nie napisał. [15](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=167) Czy znalazł kupca, nie wiemy. Czternaście lat później sołtysem był już Albert Wittstock. [16](https://www.digitale-sammlungen.de/de/view/bsb10014930?page=63) W tym samym 1858 roku Pieniężnica i Brzezie założyły spółkę, żeby osuszać bagna. [17](https://www.digitale-sammlungen.de/de/view/bsb11001852?page=528)
 
@@ -86,7 +86,7 @@ W styczniu 1834 roku wolny sołtys Trabant z Pieniężnicy był na liście od
 
 Ogłoszenie sołtysa Vierkego w urzędowej gazecie z Koszalina. [15](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=167)
 
-### Osiemdziesiąt pięć talarów
+### Morderstwo po jarmarku
 
 19 sierpnia 1861 roku w [Czarnem](https://adamzorib.github.io/czarne/miasto/) był jarmark. Machalski, dzierżawca z powiatu miasteckiego, sprzedał tam parę wołów i ruszył do domu z 85 talarami. Rano znaleziono go koło Pieniężnicy. Był zabity i okradziony. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67608840)
 
@@ -100,9 +100,13 @@ Gazeta z Torunia o skazaniu Hardtkego, 14 sierpnia 1862 roku. [72](https://ar
 
 11 i 12 lipca 1862 roku stanął przed sądem przysięgłych w Chojnicach. Nie było ani jednego świadka zbrodni. Mimo to przysięgli po dwóch dniach uznali go za winnego. Sąd skazał go na śmierć. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) Czy wyrok wykonano, nie wiemy.
 
+### Peter Rook
+
+W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49) Nazywał się Peter Rook i miał dwadzieścia dwa lata. [83](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44)
+
 ### Siedmiuset ludzi
 
-W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W 1863 roku jeden z tutejszych chłopaków zdał maturę w Chojnicach i pojechał do Wrocławia uczyć się na księdza. [19](https://www.digitale-sammlungen.de/de/view/bsb10681124?page=49) Nazywał się Peter Rook i miał dwadzieścia dwa lata. [83](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n44)
+W grudniu 1867 roku wieś miała 733 mieszkańców, a cztery lata później 748, w 95 domach. Trzy czwarte mieszkańców było katolikami. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 ## 1871–1918 · Wieś, o której czytano w Bawarii
 
@@ -134,13 +138,13 @@ Do końca 1876 roku dzieci ewangelickie miały w Pieniężnicy osobną szkoł�
 
 Po polsku: ewangelicka szkoła wędrowna w Pieniężnicy. Ogłoszenie o jej końcu. [91](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5)
 
-### Puste ławki
+### Szkarlatyna w szkole
 
 W marcu 1885 roku na dzieci spadła szkarlatyna. Zamknięto obie klasy. Gdy pisała o tym gazeta, nie żyło już ponad piętnaścioro. [22](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331155)
 
 ### Zagadka ze spisu
 
-W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chrześcijan”, ani katolików, ani ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później nie było ani jednego. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Jakaś wspólnota religijna, która się wyprowadziła? Najpewniej ktoś po prostu pomylił kolumny. W 1890 roku katolików było 637, a „innych chrześcijan” już ani jednego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) W 1885 roku katolicy i „inni” dawali razem 629.
+W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chrześcijan”, ani katolików, ani ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później wieś miała 891 mieszkańców, a „innych chrześcijan” ani jednego. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Jakaś wspólnota religijna, która się wyprowadziła? Najpewniej ktoś po prostu pomylił kolumny. Już w 1890 roku katolików było 637, a „innych” nie zapisano wcale. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) W 1885 roku katolicy i „inni” dawali razem 629.
 
 ### Nawóz na spółkę
 
@@ -156,7 +160,7 @@ Syn uwierzył. Poszedł nocą na cmentarz, odkopał trumnę i zrobił to łopat
 
 Gazeta z Kempten, ponad osiemset kilometrów od wsi. [28](https://www.digitale-sammlungen.de/de/view/bsb11482750?page=210)
 
-W sierpniu historia trafiła do gazet, od Grudziądza po Bawarię. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_199_257491) [28](https://www.digitale-sammlungen.de/de/view/bsb11482750?page=210) Gazeta z Monachium miała używanie. „Prusacy są daleko przed nami w wykształceniu, oświeceniu i inteligencji!”, napisała. [29](https://www.digitale-sammlungen.de/de/view/bsb11483513?page=257) Rok później trafiła do książki o magii jako przykład wampiryzmu. [30](https://www.digitale-sammlungen.de/de/view/bsb11795918?page=27) Gazety, które czytaliśmy, nie podały nazwiska. Nie wiemy też, czy syn wyzdrowiał.
+W sierpniu historia trafiła do gazet, od Grudziądza po Bawarię. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_199_257491) [28](https://www.digitale-sammlungen.de/de/view/bsb11482750?page=210) Gazeta z Monachium miała używanie. „Prusacy są daleko przed nami w wykształceniu, oświeceniu i inteligencji!”, napisała. [29](https://www.digitale-sammlungen.de/de/view/bsb11483513?page=257) Rok później ta historia trafiła do książki o magii jako przykład wampiryzmu. [30](https://www.digitale-sammlungen.de/de/view/bsb11795918?page=27) Gazety, które czytaliśmy, nie podały nazwiska. Nie wiemy też, czy syn wyzdrowiał.
 
 ![„Czego to nie bywa w oświeconych Prusach!”](assets/monachium1895.webp)
 
@@ -184,7 +188,7 @@ Wiadomość w gazecie dla zbieraczy starożytności. [32](https://www.digitale-
 
 Mężczyźni z Pieniężnicy mieli własny związek gimnastyczny. Przewodniczył mu nauczyciel Wollschläger. 20 września 1896 roku związek poświęcił sztandar. Przemówił Wollschläger, a potem gimnastycy pokazali ćwiczenia. Na koniec były pieśni, mowy i taniec. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_225_257788/page/n2)
 
-### Ktoś po pana poszedł
+### Telefon na poczcie
 
 W 1898 roku telefon miała już poczta w Pieniężnicy. Można było stąd zadzwonić do Białego Boru, Człuchowa i ponad trzydziestu wsi. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
@@ -194,6 +198,10 @@ W grudniu 1898 roku spłonął wiatrak młynarza Taubego, stojący za wsią. R
 
 Potem sąd w Białym Borze dwa razy wyznaczał przymusową licytację ziemi młynarza Taubego i jego żony. Za pierwszym razem, we wrześniu 1899 roku, chodziło o ponad sześć hektarów. Za drugim, w sierpniu 1900 roku, o niecały hektar. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5) [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_166_260843/page/n6) To najpewniej właściciel spalonego wiatraka. Czy ktoś tę ziemię kupił, nie wiemy.
 
+### Kasa we wsi
+
+3 lutego 1903 roku sąd w Białym Borze wpisał do rejestru kasę z Pieniężnicy. Członkowie mieli razem kupować to, co potrzebne w gospodarstwie, i korzystnie sprzedawać plony. Na czele stał właściciel majątku Reinhold Gehrke. W zarządzie był też nauczyciel Andreas Wollschläger. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CB7VTKEHJTXXQILFJUDGF57AO5FTL7Y2?issuepage=27) Pod koniec 1905 roku nauczyciel odszedł. Zastąpił go gospodarz, który nazywał się tak samo. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQCXRECP6P2VRHRUWOHWIKCC6RI76U4U?issuepage=22) W lutym 1906 roku nauczyciel wrócił, tym razem na miejsce Reinholda Gehrkego. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCOWDP743UWDX4YLQXCFP3BJNXCFHBG?issuepage=38)
+
 ### Pięć żmij w kłębie
 
 Wiosną 1903 roku w powiecie było bardzo dużo żmij. Woźnica z Pieniężnicy zobaczył na drodze do państwowego lasu Lindenberg pięć naraz, splątanych w jeden kłąb. Zabił je kijem. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4) Gazeta podała to pod datą 30 maja.
@@ -202,7 +210,7 @@ Wiosną 1903 roku w powiecie było bardzo dużo żmij. Woźnica z Pieniężni
 
 Cała wiadomość z 30 maja 1903 roku. „Penkuhl” to Pieniężnica, „Kreuzottern” to żmije. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4)
 
-### Siedemdziesiąt osiem głosów
+### Głosy na antysemitę
 
 W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. W Pieniężnicy 78 głosów dostał Otto Böckler z partii antysemitów. Kandydat katolików miał ich 20, liberał jeden, a kandydat związku rolników ani jednego. Tak podała gazeta antysemitów. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2) Böckler wygrał w drugiej turze i wszedł do parlamentu. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) Jego partia powtarzała kłamstwo, że Żydzi zabili ucznia w Chojnicach. Jesienią 1903 roku w sąsiedniej [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#levy) pobito żydowskiego podróżnego, Abrahama Levy’ego, i ten człowiek umarł. Napastnik przyznał w sądzie, że przedtem wypytywał go właśnie o Chojnice. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
 
@@ -254,7 +262,7 @@ Otto Klagge miał to samo nazwisko co nauczyciel. Czy był z jego rodziny, nie 
 
 ## 1918–1945 · Ostatnie lata Penkuhl
 
-### Żołnierze idą do lasu
+### Spółdzielnia drwali
 
 W czerwcu 1920 roku dawni żołnierze założyli w Pieniężnicy spółdzielnię. Chcieli razem ścinać drzewa i wozić drewno. Każdy odpowiadał za jej długi do trzystu marek. Zarządzali nią architekt Friedrich Ludwig i brygadzista robót ziemnych Anton Budzinski. Spółdzielnię wpisał do rejestru sąd w Białym Borze. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBU4UTN7PAVAUDBVFGHBODCHJQARWXTF?issuepage=30) Ilu miała członków, nie wiemy.
 
@@ -266,9 +274,7 @@ Początek ogłoszenia sądu w Białym Borze o upadłości spółdzielni dawnyc
 
 ### Nowi ludzie w kasie
 
-W maju 1926 roku sąd wpisał do rejestru nowy zarząd kasy oszczędności i pożyczek w Pieniężnicy. Odeszli karczmarz Martin Hackert i trzej gospodarze, w tym jeden z [Brzezia](https://adamzorib.github.io/brzezie/). Na ich miejsce wybrano nauczyciela Johannesa Schwanitza, kowala Reinholda Böltera oraz gospodarzy Franza Krausego i Augusta Blanka. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=30)
-
-Kasa była dużo starsza. Sąd w Białym Borze wpisał ją do rejestru 3 lutego 1903 roku. Członkowie mieli razem kupować to, co potrzebne w gospodarstwie, i korzystnie sprzedawać plony. Na czele stał właściciel majątku Reinhold Gehrke. W zarządzie był też nauczyciel Andreas Wollschläger. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CB7VTKEHJTXXQILFJUDGF57AO5FTL7Y2?issuepage=27) Pod koniec 1905 roku nauczyciel odszedł. Zastąpił go gospodarz, który nazywał się tak samo. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQCXRECP6P2VRHRUWOHWIKCC6RI76U4U?issuepage=22) W lutym 1906 roku nauczyciel wrócił. Zajął miejsce Reinholda Gehrkego, właściciela majątku. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCOWDP743UWDX4YLQXCFP3BJNXCFHBG?issuepage=38)
+W maju 1926 roku sąd wpisał do rejestru nowy zarząd kasy oszczędności i pożyczek w Pieniężnicy. Odeszli karczmarz Martin Hackert i trzej gospodarze, w tym jeden z [Brzezia](https://adamzorib.github.io/brzezie/). Na ich miejsce wybrano nauczyciela Johannesa Schwanitza, kowala Reinholda Böltera oraz gospodarzy Franza Krausego i Augusta Blanka. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=30) O początkach kasy opowiada rozdział Kasa we wsi.
 
 ### Szkoła dla wszystkich
 
@@ -292,27 +298,29 @@ Od 1920 roku na wschód od powiatu biegła granica z Polską. Wzdłuż niej wy
 
 Domy stały w dwóch rzędach, po obu stronach rzeki. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Przed wojną było tu 75 gospodarstw. Najwięcej, bo czterdzieści, miało od 20 do 100 hektarów. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Ziemia była jednak słaba, a mniejsi gospodarze musieli dorabiać. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
+### Jak mówiono po niemiecku
+
 W 1935 roku badacz gwary zapisał, jak mówiono w Pieniężnicy po niemiecku. Dom to był „hous”, kciuk „doume”, a na dworze mówiło się „bouten”. Tak samo mówiono w kilku wsiach koło Szczecinka. [77](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
 
 Zamiast „a” wymawiano tu „au”. Ojciec, po niemiecku „Vater”, to był „faudä”. Woda, „Wasser”, to „wautä”. [77](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262)
 
-### Luty 1945 roku
+### Front w Pieniężnicy
 
 27 lutego 1945 roku wieś zajęła radziecka 19. Armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Wtedy przyszedł nowy rozkaz: skręcić na Miastko. Od strony Przechlewa zbierały się niemieckie czołgi i mogły uderzyć z boku. Generał Chariton Chudałow przyjechał do Pieniężnicy z jednym oficerem i stąd przez radio obracał swoje pułki na wschód. Był zły, że sztab został w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). W końcu dojechał i sztab. [66](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Dwaj mężczyźni z Pieniężnicy, urodzeni w 1901 i 1903 roku, zaginęli w Volkssturmie. Do tych oddziałów wcielano pod koniec wojny starszych mężczyzn i chłopców. [40](https://archive.org/details/vc-vermiss)
 
 ## 1945–1989 · Myśliwce i tysiąc świń
-
-### Wieś w większości ukraińska
-
-14 września 1947 roku mieszkało tu 59 rodzin polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Ukraińców przywieziono przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja).
-
-Na 5 sierpnia 1966 roku gazeta zapowiedziała w Pieniężnicy ukraińskie kino objazdowe. Dzień wcześniej miało być w [Międzyborzu](https://adamzorib.github.io/miedzyborz/#zespol1966). [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Czy przyjechało, nie wiemy.
 
 ### Olejarnia pani Tede
 
 Przed wojną we wsi była olejarnia Hedwig Tede. W 1947 roku trafiła na listę zakładów, które przejęło państwo. Brzezie, dokąd należała Pieniężnica, nazwano w tym spisie Wołowymi Lasami. [43](https://polona.pl/preview/833673eb-99a1-4063-981c-8fc87b95c08c)
 
 Na wykazach z marca 1947 roku są jeszcze trzy zakłady z Pieniężnicy: cegielnia, wiatrak i stolarnia, przy której zapisano „Kontakt Albert”. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [130](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) „Kontakt” to może przekręcony Kanthack. Tak nazywał się podoficer, który urodził się koło wsi w 1879 roku. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65XEY4SKDTTJAXYS2CJZ4E6GJGX3G3OI?issuepage=6) Właściciel wiatraka to według wykazu „Penkul Johann”. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Penkuhl to niemiecka nazwa wsi. Prawdziwego nazwiska młynarza najpewniej więc brakuje. Podobnie zapisano piekarza w [Koczale](https://adamzorib.github.io/koczala/#wykaz1947). [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
+
+### Wieś w większości ukraińska
+
+14 września 1947 roku mieszkało tu 59 rodzin polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Ukraińców przywieziono przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja).
+
+Na 5 sierpnia 1966 roku gazeta zapowiedziała w Pieniężnicy ukraińskie kino objazdowe. Dzień wcześniej miało być w [Międzyborzu](https://adamzorib.github.io/miedzyborz/#zespol1966). [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Czy przyjechało, nie wiemy.
 
 ### Pułk przyjeżdża pociągiem
 
@@ -350,11 +358,11 @@ Po upadku PGR-u wieś została bez pracy. Jesienią 2001 roku reporter zajrzał
 
 Warszawska firma chciała postawić w okolicach Pieniężnicy spalarnię odpadów po pestycydach, czyli środkach do zwalczania szkodników i chwastów. Gmina Rzeczenica była przeciw. Mimo to w sąsiedniej [Koczale](https://adamzorib.github.io/koczala/) ludzie się niepokoili. Pojawiły się tam ulotki z pytaniem: „Czy pozwolimy na to?”. Gazeta napisała o tym na początku stycznia 2002 roku. Miejsce, które wybrała firma, leżało kilkaset metrów od granicy ich gminy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377) Czy firma dalej starała się o budowę, nie wiemy.
 
-### Gorzej niż w BBC
+### Cudze rozmowy w radiu
 
 Kilka rodzin dostało telefony, które działały przez nadajnik radiowy. Jesienią 2002 roku okazało się, że ich rozmowy słychać w radiach i telewizorach sąsiadów. Zakładano się, ile razy ktoś przeklnie. „Po mojej rozmowie telefonicznej zdarza mi się słyszeć komentarze w autobusie czy pod sklepem, o czym rozmawiałam. Jest gorzej niż w BBC”, mówiła jedna z mieszkanek. Pracownicy telekomunikacji przyjechali, posłuchali, pośmiali się i pojechali. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450)
 
-### Mniej miejsca, więcej dzieci
+### Przedszkole w szkole
 
 Wiosną 2003 roku rada gminy spierała się o przedszkole. Chodziło o przeniesienie go do budynku szkoły. W uchwale znalazło się słowo „likwidacja” i radny z Pieniężnicy bał się, że przedszkole naprawdę zniknie. Po dyskusji uchwałę przyjęto. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) Gmina tłumaczyła, że dzieci jest tylko od dziewięciu do jedenastu, a stary budynek trzeba remontować. Wójt uważał, że bez przeprowadzki przedszkole najpewniej przestałoby istnieć. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
 
@@ -364,9 +372,9 @@ Dzieci przyszło więcej niż dawniej. Na początku roku szkolnego było ich osi
 
 ### Sto dziewięć lat
 
-Najstarszym człowiekiem w powiecie był Eugeniusz Baranowski z Pieniężnicy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Zmarł w 2006 roku. Miał 109 lat. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
+W styczniu 2001 roku najstarszym człowiekiem w powiecie był Eugeniusz Baranowski z Pieniężnicy. Za miesiąc miał skończyć 104 lata. Artykuł o nim i innych stulatkach nosił tytuł „Życzenia stu lat są nietaktem”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Cztery lata później miał 107 lat i był nadal najstarszy w powiecie. Gazeta zauważyła wtedy, że gmina Rzeczenica jest jedną z najmniejszych, ale to w niej „żyje się najdłużej”. Mieszkanka [Gwieździna](https://adamzorib.github.io/gwiezdzin/) miała wiosną skończyć 102 lata. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767)
 
-W styczniu 2001 roku miał za miesiąc skończyć 104 lata. Artykuł o nim i innych stulatkach nosił tytuł „Życzenia stu lat są nietaktem”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Cztery lata później miał 107 lat i był nadal najstarszy w powiecie. Gazeta zauważyła wtedy, że gmina Rzeczenica jest jedną z najmniejszych, ale to w niej „żyje się najdłużej”. Mieszkanka [Gwieździna](https://adamzorib.github.io/gwiezdzin/) miała wiosną skończyć 102 lata. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767)
+Eugeniusz Baranowski zmarł w 2006 roku. Miał 109 lat. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
 ### „Tego to znam”
 
@@ -374,9 +382,9 @@ Nieczynnego lotniska ktoś nadal pilnował. Kiedyś strażnik zatrzymał tam dw�
 
 ### Pieczarki zamiast samolotów
 
-W 2006 roku na dawnym lotnisku miały stanąć hale z pieczarkami i siedemset miejsc pracy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Rok później pieczarki już wożono, ale obijały się na dziurawej drodze. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) W 2020 roku sąd dzielił majątek po upadłej firmie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
-
 Ostatni cywilny samolot wylądował tu prawdopodobnie w 2004 roku. Dwa lata później rozebrano tory, a w 2019 roku resztę pasa i betonowe schrony na samoloty. [78](https://polot.net/?p=2725)
+
+W 2006 roku na dawnym lotnisku miały stanąć hale z pieczarkami i siedemset miejsc pracy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Rok później pieczarki już wożono, ale obijały się na dziurawej drodze. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) W 2020 roku sąd dzielił majątek po upadłej firmie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
 
 ### Wóz na flakach
 
@@ -398,7 +406,7 @@ Zaraz po pożarze, jeszcze w grudniu 2008 roku, rada sołecka kupiła kuchenk�
 
 Wiosną 2009 roku około trzydziestu mieszkańców wzięło się za gruz. Pracowali siedem dni, po kilka godzin. Wywieźli 70 przyczep, razem 350 ton, i uratowali ponad tysiąc cegieł. Gruzem zasypali stary zbiornik przeciwpożarowy. „Niektórzy nie wierzyli, że się uda”, mówił sołtys Bogdan Karepin. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) Dzieci wróciły do swojej szkoły 26 października. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Przez pierwszy miesiąc uczyły się tylko na parterze. Oficjalne otwarcie było 20 listopada. Wstęgę przecinali uczniowie. Odbudowa kosztowała 1,2 miliona złotych. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
-Niecałe siedem miesięcy po powrocie szkolny kabaret pokazał w Rzeczenicy „Drzwi”. Zajął pierwsze miejsce wśród podstawówek. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
+Wiosną 2010 roku szkolny kabaret pokazał w Rzeczenicy przedstawienie „Drzwi”. Zajął pierwsze miejsce wśród podstawówek. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
 
 ### Autobus w jedną stronę
 
@@ -410,11 +418,13 @@ Mieszkańcy poprosili, żeby zajeżdżał też jeden autobus w drugą stronę. 
 
 Pod koniec 2009 roku gminy powiatu podpisały umowę na 3,4 miliona złotych z Unii Europejskiej. Były to pieniądze na remont jedenastu kościołów, także tego w Pieniężnicy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Plan obejmował między innymi fundament, okna, wieżę, osiemnastowieczny ołtarz i ambonę. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) W gminie Rzeczenica prace miały trwać najdłużej, do 2012 roku. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Broszura województwa z 2014 roku wymienia Pieniężnicę wśród miejscowości, w których kościoły odnowiono, i pokazuje zdjęcie tego kościoła. Według niej cały projekt kosztował 4,2 miliona złotych, a Unia dała z tego 3,2 miliona. [120](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf)
 
-Pod koniec 2009 roku gazeta pisała też, że w całej gminie firmy stawiające wiatraki najbardziej interesują się okolicami Pieniężnicy. Wójt zapowiadał, że w 2010 roku gmina wyznaczy dla nich tereny. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Co z tego wyszło, nie ustaliliśmy.
+### Wiatraki koło wsi
+
+Pod koniec 2009 roku gazeta pisała, że w całej gminie firmy stawiające wiatraki najbardziej interesują się okolicami Pieniężnicy. Wójt zapowiadał, że w 2010 roku gmina wyznaczy dla nich tereny. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Co z tego wyszło, nie ustaliliśmy.
 
 ### Dziś
 
-W 2025 roku Pieniężnica miała 306 mieszkańców. [1](https://pl.wikipedia.org/wiki/Pieni%C4%99%C5%BCnica) Odpust jest tu 11 listopada, w dzień świętego Marcina. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) Bagno, od którego poszło imię, w dużej części osuszono. Czy Kakusz się wyprowadził, źródła nie mówią.
+W 2025 roku Pieniężnica miała 306 mieszkańców. [1](https://pl.wikipedia.org/wiki/Pieni%C4%99%C5%BCnica) Odpust jest tu 11 listopada, w dzień świętego Marcina. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) Bagno, od którego poszło imię, w dużej części osuszono.
 
 ## Kalendarium
 
@@ -430,15 +440,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1672** — Umowa z zamkiem na dziesięć lat. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**15 VII 1696** — Umowa bez wpisanej kwoty. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
-
 **1789** — Wieś królewska, 38 dymów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314)
 
 **1814** — Staje dzisiejszy kościół. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica.html)
 
 **1823** — Szkoła w Pieniężnicy zamawia kronikę wydaną w Królewcu. [85](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
-
-**1828** — Joseph Arndt gubi pozwolenie na handel. [13](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=698)
 
 **1833** — Wieś w podręczniku o złej ziemi. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243)
 
@@ -476,8 +482,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1898** — Płonie wiatrak Taubego. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
 
-**23 IX 1899** — Termin licytacji ziemi młynarza Taubego. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5)
-
 **3 II 1903** — Sąd wpisuje do rejestru wiejską kasę. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CB7VTKEHJTXXQILFJUDGF57AO5FTL7Y2?issuepage=27)
 
 **V 1903** — Woźnica zabija pięć żmij naraz. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4)
@@ -493,8 +497,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1912** — Wrona z obrączką numer 783. [73](https://archive.org/details/journalfrornit61deut/page/n760)
 
 **3 VI 1912** — Prowincja obiecuje pieniądze na drogę do Brzezia. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1)
-
-**IX 1913** — Urząd szuka uprawnionych do 39 600 marek. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5PRO3FOF4UZ7GRFZIKANTMNFMFX4I6V?issuepage=10)
 
 **XI 1913** — Gazeta podaje, że nauczyciel Karl Klagge dostał order. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
 
@@ -518,15 +520,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Około 1955** — Tory z Łękini na lotnisko. [78](https://polot.net/?p=2725)
 
-**II 1968** — Załoga PGR-u chce zbudować łaźnię. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68087)
-
 **wiosna 1969** — Pułk myśliwców przyjeżdża pociągiem. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857)
 
 **VI 1971** — Tuczarnia na tysiąc świń. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71079)
-
-**koniec lata 1972** — Setki grzybiarzy w lasach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
-
-**X 1982** — Prośba o niedzielny autobus. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
 **III 1983** — Gazeta pisze o likwidacji przedszkola w pegeerze. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3784)
 
@@ -536,7 +532,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2003** — Przedszkole przenosi się do szkoły. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
 
-**I 2005** — Najstarszy człowiek w powiecie ma 107 lat i mieszka w Pieniężnicy. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767)
+**2006** — Umiera Eugeniusz Baranowski. Miał 109 lat. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
 **IX 2007** — Pieniężnica wygrywa turniej na dożynkach. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262)
 
@@ -546,13 +542,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 2009** — Mieszkańcy wywieźli 350 ton gruzu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348)
 
-**V 2009** — Gazeta zapowiada autobus przez wieś w stronę Koszalina. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353)
-
-**VII 2009** — Gazeta opisuje plan remontu kościoła. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420)
-
 **26 X 2009** — Dzieci wracają do szkoły. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
 
 **20 XI 2009** — Oficjalne otwarcie odbudowanej szkoły. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
+
+**XII 2009** — Gazeta podaje, że umowę na remont jedenastu kościołów podpisano. Jest wśród nich kościół w Pieniężnicy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+**2019** — Rozbiórka reszty pasa i schronów na dawnym lotnisku. [78](https://polot.net/?p=2725)
 
 ## Liczby, nazwy, osoby
 
