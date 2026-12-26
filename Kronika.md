@@ -74,6 +74,10 @@ W 1833 roku ukazał się podręcznik dla rzeczoznawców od ziemi. Pieniężnic
 
 To samo spotkało Johanna Arendta z Pieniężnicy. Handlował bydłem, chodząc od wsi do wsi. We wrześniu 1851 roku zgubił pozwolenie, które wydano mu 12 września. [75](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=308) W 1863 roku handlarz bydłem Johann Arndt z Pieniężnicy, najpewniej ten sam człowiek, już nie żył. Sąd szukał przez gazetę jego „nieznanych spadkobierców”. [76](https://archive.org/details/pbc.gda.pl.Nr_08_74603) Czy był krewnym Josepha, nie wiemy.
 
+### Odznaka dla sołtysa
+
+W styczniu 1834 roku wolny sołtys Trabant z Pieniężnicy był na liście odznaczonych przez króla. Dostał Powszechną Odznakę Honorową. Obok niego są na tej liście głównie żandarmi i niżsi urzędnicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HKKLY2VJVJ7LKPI4YVS4KU2G3KL3KB6S?issuepage=4) Za co ją dostał, gazeta nie podała.
+
 ### Z powodu okoliczności
 
 9 marca 1844 roku sołtys Vierke dał ogłoszenie do gazety. „Z powodu okoliczności” chce sprzedać sołectwo i świeżo zbudowany folwark. Jakie to były okoliczności, nie napisał. [15](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=167) Czy znalazł kupca, nie wiemy. Czternaście lat później sołtysem był już Albert Wittstock. [16](https://www.digitale-sammlungen.de/de/view/bsb10014930?page=63) W tym samym 1858 roku Pieniężnica i Brzezie założyły spółkę, żeby osuszać bagna. [17](https://www.digitale-sammlungen.de/de/view/bsb11001852?page=528)
@@ -185,6 +189,14 @@ W 1898 roku telefon miała już poczta w Pieniężnicy. Można było stąd za
 W grudniu 1898 roku spłonął wiatrak młynarza Taubego, stojący za wsią. Razem z nim spaliło się zboże, które ludzie przywieźli do zmielenia. Młyn był ubezpieczony nisko, więc strata była duża. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
 
 Potem sąd w Białym Borze dwa razy wyznaczał przymusową licytację ziemi młynarza Taubego i jego żony. Za pierwszym razem, we wrześniu 1899 roku, chodziło o ponad sześć hektarów. Za drugim, w sierpniu 1900 roku, o niecały hektar. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5) [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_166_260843/page/n6) To najpewniej właściciel spalonego wiatraka. Czy ktoś tę ziemię kupił, nie wiemy.
+
+### Pięć żmij w kłębie
+
+Wiosną 1903 roku w powiecie było bardzo dużo żmij. Woźnica z Pieniężnicy zobaczył na drodze do państwowego lasu Lindenberg pięć naraz, splątanych w jeden kłąb. Zabił je kijem. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4) Gazeta podała to pod datą 30 maja.
+
+![Żmije na drodze do lasu](assets/u_zmije1903.webp)
+
+Cała wiadomość z 30 maja 1903 roku. „Penkuhl” to Pieniężnica, „Kreuzottern” to żmije. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4)
 
 ### Siedemdziesiąt osiem głosów
 
@@ -412,6 +424,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1833** — Wieś w podręczniku o złej ziemi. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243)
 
+**I 1834** — Sołtys Trabant dostaje odznaczenie. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HKKLY2VJVJ7LKPI4YVS4KU2G3KL3KB6S?issuepage=4)
+
 **9 III 1844** — Sołtys Vierke chce sprzedać sołectwo. [15](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=167)
 
 **12 VII 1858** — Spółka do osuszania bagien. [17](https://www.digitale-sammlungen.de/de/view/bsb11001852?page=528)
@@ -443,6 +457,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1898** — Płonie wiatrak Taubego. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_296_259361)
 
 **23 IX 1899** — Termin licytacji ziemi młynarza Taubego. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n5)
+
+**V 1903** — Woźnica zabija pięć żmij naraz. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4)
 
 **VI 1903** — Większość głosów dostaje kandydat antysemitów. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2)
 
@@ -1040,6 +1056,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
    S. 6: plany budowy wiatraków w powiecie, gmina Rzeczenica, wypowiedź wójta. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Berlinische Nachrichten, 21 I 1834](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HKKLY2VJVJ7LKPI4YVS4KU2G3KL3KB6S?issuepage=4) · DE  
+   lista odznaczonych w styczniu 1834 roku — Odczyt ze skanu · XII 2026
+
+123. [„Die Presse”, Toruń, nr 127, 3 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_127_164314/page/n4) · DE  
+   Wiadomość z 30 maja: woźnica z Pieniężnicy zabił pięć żmij — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
