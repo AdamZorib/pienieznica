@@ -541,7 +541,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1818 | 277 | 49 dymów. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) |
-| przed 1867 | 715 | 87 domów. 545 katolików, 163 ewangelików. Druk z 1868 roku. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
+| 1864 | 715 | 87 domów. 545 katolików, 163 ewangelików. Druk z 1868 roku. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
 | 1867 | 733 | Spis powszechny. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 748 | 95 domów. 559 katolików, 189 ewangelików. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 889 | 106 domów. 521 katolików, 260 ewangelików, 108 „innych chrześcijan”. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
