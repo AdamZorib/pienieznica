@@ -192,6 +192,14 @@ Przed pierwszą wojną światową w wielu domach pleciono kobiałki i kosze na
 
 W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chrześcijan”, ani katolików, ani ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później nie było ani jednego. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Jakaś wspólnota religijna, która się wyprowadziła? Najpewniej ktoś po prostu pomylił kolumny. W 1890 roku katolików było 637, a „innych chrześcijan” już ani jednego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pienieznica-cmentarz.html) W 1885 roku katolicy i „inni” dawali razem 629.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 196 wpisów z miejscem Penkuhl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peukuhl. To 135 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 43 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [88](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Franz Michalke, Johann Karau, Hans Boch. Z 1915 roku: Otto Blank, Otto Klagge, August Bankau, Albert Prill, Franz Wollschläger, Otto Prillwitz, Karl Tesch, Albert Arndt, Theodor Moldenhauer, Hermann Bansemer, Fritz Schulz, Hermann Robert Grönke, Albert Krause, Otto Schulz, Peter Wollschläger. Z 1916 roku: Paul Proch, Emil Roeschke, Franz Dorau, August Wollschläger, August Arndt II. Z 1917 roku: Johann Kanthak, Albert Blank, Johann Fritz, Johann Mausolf, Paul Rudnick, Paul Gregor, Otto Braun, Richard Braun. Z 1918 roku: Franz Kanthak, August Mausolf, Emil Conrad, Paul Rudnik, Johann Prill, Franz Pruski, Johann Ladwig, Hermann Wehner, Max Rutz, Paul Völz. Z 1919 roku: Franz Senkpiel, Johann Krause. Przy nazwiskach Franz Wollschläger i Albert Arndt późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [88](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Otto Klagge miał to samo nazwisko co nauczyciel. Czy był z jego rodziny, nie wiemy. August Arndt jest na listach pięć razy, zawsze jako ranny. Pierwsze trzy razy w tym samym 149. pułku piechoty. [88](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Ostatnie lata Penkuhl
 
 ### Szkoła dla wszystkich
@@ -347,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1912** — Wrona z obrączką numer 783. [72](https://archive.org/details/journalfrornit61deut/page/n760)
 
 **XI 1913** — Gazeta podaje, że nauczyciel Karl Klagge dostał order. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 43 nazwiskach słowo „nie żyje”. [88](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — 101 dzieci w szkole. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -804,6 +814,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [„Die Presse”, Toruń, nr 278, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_278_168524/page/n1) · DE  
    Odznaczenia, 26 listopada 1913: nauczyciel Karl Klagge — Odczyt ze skanu · XII 2026
+
+88. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 196 wpisów z miejscem Penkuhl, Kreis Schlochau, 135 różnych nazwisk z imieniem, 43 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peukuhl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
