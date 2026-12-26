@@ -288,6 +288,8 @@ Zamiast „a” wymawiano tu „au”. Ojciec, po niemiecku „Vater”, to był
 
 14 września 1947 roku mieszkało tu 59 rodzin polskich i 81 ukraińskich. [42](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Ukraińców przywieziono przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja).
 
+Na 5 sierpnia 1966 roku gazeta zapowiedziała w Pieniężnicy ukraińskie kino objazdowe. Dzień wcześniej miało być w [Międzyborzu](https://adamzorib.github.io/miedzyborz/#zespol1966). [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Czy przyjechało, nie wiemy.
+
 ### Olejarnia pani Tede
 
 Przed wojną we wsi była olejarnia Hedwig Tede. W 1947 roku trafiła na listę zakładów, które przejęło państwo. Brzezie, dokąd należała Pieniężnica, nazwano w tym spisie Wołowymi Lasami. [43](https://polona.pl/preview/833673eb-99a1-4063-981c-8fc87b95c08c)
@@ -373,6 +375,12 @@ W grudniu gazeta opisała otwarcie świetlicy po remoncie. Miała nowy dach, ok
 Wiosną 2009 roku około trzydziestu mieszkańców wzięło się za gruz. Pracowali siedem dni, po kilka godzin. Wywieźli 70 przyczep, razem 350 ton, i uratowali ponad tysiąc cegieł. Gruzem zasypali stary zbiornik przeciwpożarowy. „Niektórzy nie wierzyli, że się uda”, mówił sołtys Bogdan Karepin. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348) Dzieci wróciły do swojej szkoły 26 października. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Przez pierwszy miesiąc uczyły się tylko na parterze. Oficjalne otwarcie było 20 listopada. Wstęgę przecinali uczniowie. Odbudowa kosztowała 1,2 miliona złotych. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 Niecałe siedem miesięcy po powrocie szkolny kabaret pokazał w Rzeczenicy „Drzwi”. Zajął pierwsze miejsce wśród podstawówek. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
+
+### Kościół na liście
+
+Pod koniec 2009 roku gminy powiatu podpisały umowę na 3,4 miliona złotych z Unii Europejskiej. Były to pieniądze na remont jedenastu kościołów, także tego w Pieniężnicy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Plan obejmował między innymi fundament, okna, wieżę, osiemnastowieczny ołtarz i ambonę. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) W gminie Rzeczenica prace miały trwać najdłużej, do 2012 roku. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Broszura województwa z 2014 roku wymienia Pieniężnicę wśród miejscowości, w których kościoły odnowiono, i pokazuje zdjęcie tego kościoła. [120](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf)
+
+Pod koniec 2009 roku gazeta pisała też, że w całej gminie firmy stawiające wiatraki najbardziej interesują się okolicami Pieniężnicy. Wójt zapowiadał, że w 2010 roku gmina wyznaczy dla nich tereny. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Co z tego wyszło, nie ustaliliśmy.
 
 ### Dziś
 
@@ -497,6 +505,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 XII 2008** — Płonie szkoła. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82321)
 
 **III 2009** — Mieszkańcy wywieźli 350 ton gruzu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82348)
+
+**VII 2009** — Gazeta opisuje plan remontu kościoła. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420)
 
 **26 X 2009** — Dzieci wracają do szkoły. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628)
 
@@ -1015,6 +1025,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6EPNX24QT4ZNNKYG73EA2DYUYXWSJBJ?issuepage=9) · DE  
    S. 9, rejestr handlowy, 28 X: siedziba firmy tylko w Białym Borze, wykaz towarów i usług. — Odczyt ze skanu · XII 2026
+
+117. [Głos Koszaliński, 31 VII 1966, nr 181 (4317)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) · PL  
+   S. 9: trasa kina objazdowego Ukraińskiego Towarzystwa Społeczno-Kulturalnego, Pieniężnica 5 sierpnia. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) · PL  
+   S. 6: plan remontu jedenastu kościołów powiatu. Pieniężnica: fundament, ściany, okna, wieża, ołtarz i ambona. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) · PL  
+   S. 4: podpisana umowa na remont kościołów i terminy prac. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [„Skarby Pomorza”, broszura samorządu województwa pomorskiego z 2014 roku](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf) · PL  
+   S. 18: lista miejscowości, w których odnowiono kościoły, i zdjęcie kościoła w Pieniężnicy. — Strona internetowa · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   S. 6: plany budowy wiatraków w powiecie, gmina Rzeczenica, wypowiedź wójta. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
