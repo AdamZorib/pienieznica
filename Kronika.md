@@ -70,7 +70,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [85](https://w
 
 ### Przykład z podręcznika
 
-W 1833 roku ukazał się podręcznik dla rzeczoznawców od ziemi. Pieniężnica i Brzezie trafiły do niego jako przykład „najnędzniejszej gleby”. Całą słomę zjadało tu bydło. Pod nogi ścielono mu torf i mech. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243) Ludzie dorabiali więc w lesie. Chłop Joseph Arndt miał pozwolenie na handel smołą, deskami i gontem. W 1828 roku zgubił je na szosie między Koszalinem a Białym Borem. Kosztowało cztery talary. Urząd wystawił mu nowe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=698)
+W 1833 roku ukazał się podręcznik dla rzeczoznawców od ziemi. Pieniężnica i Brzezie trafiły do niego jako przykład „najnędzniejszej gleby”. Całą słomę zjadało tu bydło. Pod nogi ścielono mu torf i mech. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243) Ludzie dorabiali więc w lesie. Chłop Joseph Arndt miał pozwolenie na handel smołą, deskami i gontem. W 1828 roku zgubił je na drodze między Koszalinem a Białym Borem. Kosztowało cztery talary. Urząd wystawił mu nowe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=698)
 
 To samo spotkało Johanna Arendta z Pieniężnicy. Handlował bydłem, chodząc od wsi do wsi. We wrześniu 1851 roku zgubił pozwolenie, które wydano mu 12 września. [75](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=308) W 1863 roku handlarz bydłem Johann Arndt z Pieniężnicy, najpewniej ten sam człowiek, już nie żył. Sąd szukał przez gazetę jego „nieznanych spadkobierców”. [76](https://archive.org/details/pbc.gda.pl.Nr_08_74603) Czy był krewnym Josepha, nie wiemy.
 
@@ -149,6 +149,10 @@ W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chr
 ### Nawóz na spółkę
 
 24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Pieniężnicę połączono z [Brzeziem](https://adamzorib.github.io/brzezie/#zwiazki1889) i [Koczałą](https://adamzorib.github.io/koczala/#zwiazki1889). Zastępcą przewodniczącego został Gehrke z Pieniężnicy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+### Były sołtys przed sądem
+
+We wtorek 2 lipca 1889 roku przed sądem w Chojnicach stanął były sołtys Pieniężnicy, który zbierał też podatki. Sześć razy wziął dla siebie urzędowe pieniądze. Dostał osiem miesięcy więzienia. Za coś podobnego miał już wcześniejszy wyrok. [135](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1) Jego nazwisko ginie w zgięciu gazety. Ile brakowało w kasie, nie wiemy.
 
 ### Co siódmy na saksy
 
@@ -471,6 +475,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1885** — Szkarlatyna zamyka szkołę. [22](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331155)
 
 **24 I 1889** — Rolnicy z Pieniężnicy, Brzezia i Koczały mają razem kupować nawozy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+**2 VII 1889** — Wyrok na byłego sołtysa. [135](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1)
 
 **1 X 1889** — Jelenie wracają do lasów koło wsi. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431)
 
@@ -1123,6 +1129,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Penkuhl, 889 mieszkańców, 120 wyjeżdżających, 13,5 procent. — Odczyt ze skanu · XII 2026
+
+135. [„Thorner Presse”, Toruń, nr 155, lipiec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1) · DE  
+   Wiadomość z Chojnic z 3 lipca: „Verurtheilung”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
