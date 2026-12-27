@@ -34,7 +34,7 @@ Wieś leży po obu stronach rzeki. Bagno zaznaczono na zachodzie. [12](http://ma
 
 ### Dwa wieprze co roku
 
-Mleć jeżdżono do młyna Hammer. W 1635 roku młynarz Nicolauß Hinze umówił się z zamkiem. Od ludzi z Pieniężnicy, Brzezia i [Łękini](https://adamzorib.github.io/lekinia/), po niemiecku Lanken, brał za mielenie o połowę mniej niż od innych. Za to każdy z nich dawał zboże zamkowi. Młynarz płacił jeszcze 30 złotych i musiał utuczyć dwa wieprze. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Mleć jeżdżono do młyna Hammer. W 1635 roku młynarz Nicolauß Hinze umówił się z zamkiem. Od ludzi z Pieniężnicy, Brzezia i Łękini, po niemiecku Lanken, brał za mielenie o połowę mniej niż od innych. Za to każdy z nich dawał zboże zamkowi. Młynarz płacił jeszcze 30 złotych i musiał utuczyć dwa wieprze. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Pusty kościół
 
@@ -149,6 +149,10 @@ W 1885 roku spisano we wsi 889 osób. 108 z nich zapisano jako „innych chr
 ### Nawóz na spółkę
 
 24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Pieniężnicę połączono z [Brzeziem](https://adamzorib.github.io/brzezie/#zwiazki1889) i [Koczałą](https://adamzorib.github.io/koczala/#zwiazki1889). Zastępcą przewodniczącego został Gehrke z Pieniężnicy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+### Co siódmy na saksy
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Pieniężnicy jeździło 120 osób na 889 mieszkańców, czyli co siódma. Większą część mieszkańców wysyłała tylko jedna wieś na tej liście, [Łękinia](https://adamzorib.github.io/lekinia/#saksonia). [134](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
 
 ### Zabójca dziewięciu
 
@@ -1116,6 +1120,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353) · PL  
    S. 2: „Będzie dodatkowy kurs autobusu przez Pieniężnicę”. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Penkuhl, 889 mieszkańców, 120 wyjeżdżających, 13,5 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
