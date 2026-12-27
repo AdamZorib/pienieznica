@@ -234,7 +234,7 @@ Na co poszły te pieniądze, gazety nie podały. W Pieniężnicy mieszkało wte
 
 ### Rower i jeleń
 
-W 1889 roku gazeta cieszyła się, że do lasów koło Pieniężnicy wróciły jelenie. W następnym zdaniu podała, że Gehrke jednego ustrzelił. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431)
+W 1889 roku gazeta cieszyła się, że w lasach koło Pieniężnicy przybywa jeleni i że zostały tu na stałe. W następnym zdaniu podała, że Gehrke jednego ustrzelił. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431)
 
 Inny jeleń wyrównał rachunki. W grudniu 1911 roku handlarz maszyn do szycia wracał wieczorem z Pieniężnicy do Rzeczenicy. Jechał rowerem i miał jasną latarnię. Jeleń wybiegł z ciemności prosto na światło. Handlarz spadł z roweru. Jelenia słychać było potem jeszcze kilka razy, jak krzyczał w ciemnym lesie. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_299_166461)
 
@@ -478,7 +478,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 VII 1889** — Wyrok na byłego sołtysa. [135](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1)
 
-**1 X 1889** — Jelenie wracają do lasów koło wsi. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431)
+**1 X 1889** — W lasach koło wsi przybywa jeleni. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431)
 
 **1895** — 891 mieszkańców, najwięcej w spisach. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
@@ -804,7 +804,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Petycja emerytowanego głównego nauczyciela Klateckiego z Penkuhl o wyższą emeryturę, II 269; odrzucona. — Tekst rozpoznany maszynowo · XII 2026
 
 26. [Altpreussische Zeitung, Elbląg, nr 229, 1 X 1889](https://archive.org/details/dlibra.bibliotekaelblaska.pl.229.9663431) · DE  
-   Jelenie wracają do lasów koło Penkuhl; Gehrke ustrzelił dwunastaka. — Tekst rozpoznany maszynowo · XII 2026
+   W lasach koło Penkuhl przybywa jeleni; Gehrke ustrzelił dwunastaka. — Tekst rozpoznany maszynowo · XII 2026
 
 27. [Der Gesellige, Grudziądz, nr 199, 25 VIII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_199_257491) · DE  
    S. 3 (obraz n2), wiadomość z Baldenburga z 23 sierpnia: syn odciął głowę zmarłemu ojcu, bo ten miał być „Neuntödter”. — Odczyt ze skanu · XII 2026
@@ -1135,4 +1135,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Dokumenty z lat 1590–1696 znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Umowa z 1672 roku ma w wydaniu dwie daty, październik i listopad. Opowieść z 1895 roku znamy tylko z gazet. Akt sprawy nie szukaliśmy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Dokumenty z lat 1590–1696 znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Umowa z 1672 roku ma w wydaniu dwie daty, październik i listopad. Opowieść z 1895 roku znamy tylko z gazet. Akt sprawy nie szukaliśmy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Pieniężnicy, w: Ziemia Czarne, https://adamzorib.github.io/pienieznica/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
